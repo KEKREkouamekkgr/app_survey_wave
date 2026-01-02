@@ -1,0 +1,6 @@
+{
+  "cmake.sourceDirectory": "/Users/rolandkekre/Documents/Vscode/flutter/wave_center/linux/flutter",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "dart.flutterSdkPath": ".fvm/versions/3.27.2",
+  "cmake.ignoreCMakeListsMissing": true
+}
