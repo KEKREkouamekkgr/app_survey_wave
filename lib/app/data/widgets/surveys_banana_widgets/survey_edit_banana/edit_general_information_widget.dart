@@ -5,6 +5,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_farm.dart';
+import '../../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
 import '../../../../utils/functions.dart';
 
 class EditGeneralInformationWidgetBanana extends StatelessWidget {
@@ -45,8 +46,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 45.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.tmController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.tmController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
                       return 'tm'.tr;
@@ -65,8 +66,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   onChanged: (val) {
                     // Sauvegarde à chaque modification
-                    singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .saveTmController();
                   },
                   decoration: InputDecoration(
@@ -82,8 +83,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.lfssController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.lfssController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
                       return 'lead_field_empty'.tr;
@@ -119,8 +120,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   enabled: true,
                   focusNode: _focusNode2,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.lfsfController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.lfsfController,
                   decoration: InputDecoration(
                     labelText: 'lead_field_forename'.tr,
                     prefixIcon: Icon(FontAwesomeIcons.penToSquare),
@@ -139,8 +140,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   enabled: true,
                   focusNode: _focusNode3,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.dciController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.dciController,
                   decoration: InputDecoration(
                     labelText: 'dataCi'.tr,
                     prefixIcon: Icon(FontAwesomeIcons.penToSquare),
@@ -153,8 +154,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   enabled: true,
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.fnController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.fnController,
                   decoration: InputDecoration(
                     labelText: 'field_number'.tr,
                     prefixIcon: Icon(FontAwesomeIcons.penToSquare),
@@ -176,8 +177,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       hintText: 'date_of_survey_hint'.tr,
                     ),
                     controller: TextEditingController(
-                      text: singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      text: editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .formattedDatePage1, // Affiche la date formatée
                     ),
                   ),
@@ -196,8 +197,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       hintText: 'time_of_survey_hint'.tr,
                     ),
                     controller: TextEditingController(
-                      text: singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      text: editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .formattedTime, // Affiche l'heure formatée
                     ),
                   ),
@@ -233,7 +234,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.spaGPSAutoController.value}'),
+                                '${editGestionSurveysBananaController.editGeneralInformationBananaController.spaGPSAutoController.value}'),
                         decoration: InputDecoration(
                           labelText: 'place_or_address'.tr,
                           prefixIcon: Icon(Icons.location_on),
@@ -248,7 +249,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.latGPSAutoController.value}'),
+                                '${editGestionSurveysBananaController.editGeneralInformationBananaController.latGPSAutoController.value}'),
                         keyboardType: TextInputType.text,
                         readOnly: true,
                         decoration: InputDecoration(
@@ -264,7 +265,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.longGPSAutoController.value}'),
+                                '${editGestionSurveysBananaController.editGeneralInformationBananaController.longGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
@@ -280,7 +281,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.altGPSAutoController.value}'),
+                                '${editGestionSurveysBananaController.editGeneralInformationBananaController.altGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
@@ -296,7 +297,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.accGPSAutoController.value}'),
+                                '${editGestionSurveysBananaController.editGeneralInformationBananaController.accGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
@@ -358,14 +359,14 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("north".tr),
                     value: "North",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedOptionNorthSouth
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .selectOptionNorthSouth(value);
                       }
                     },
@@ -375,14 +376,14 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("south".tr),
                     value: "South",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedOptionNorthSouth
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .selectOptionNorthSouth(value);
                       }
                     },
@@ -390,8 +391,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.dlaController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.dlaController,
                   enabled: true,
                   decoration: InputDecoration(
                       labelText: 'degrees_latitude'.tr,
@@ -427,14 +428,14 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("west".tr),
                     value: "West",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedOptionEastWest
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .selectOptionEastWest(value);
                       }
                     },
@@ -444,14 +445,14 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("east".tr),
                     value: "East",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedOptionEastWest
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .selectOptionEastWest(value);
                       }
                     },
@@ -459,8 +460,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.dloController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.dloController,
                   enabled: true,
                   decoration: InputDecoration(
                       labelText: 'degrees_longitude'.tr,
@@ -504,43 +505,43 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   child: Obx(() {
                     return DropdownButton<String>(
                       hint: Text('sui'.tr),
-                      value: singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                      value: editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedInstitution
                               .value
                               .isEmpty
                           ? null
-                          : singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          : editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedInstitution
                               .value,
                       onChanged: (newValue) {
                         if (newValue != null) {
                           // Met à jour l'institution sélectionnée
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedInstitution
                               .value = newValue;
 
                           // Réinitialise les champs dépendants
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedCountry
                               .value = '';
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedRegion
                               .value = '';
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectedDistrict
                               .value = '';
                         }
                       },
                       isExpanded: true,
                       underline: SizedBox(),
-                      items: singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      items: editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .institutionList
                           .map((institution) {
                         return DropdownMenuItem<String>(
@@ -555,8 +556,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 // Dropdown pour le pays
                 Obx(() {
                   String selectedInstitution =
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectedInstitution
                           .value;
 
@@ -564,8 +565,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                     return SizedBox.shrink(); // Ne rien afficher
                   }
 
-                  List<String> countries = singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                  List<String> countries = editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .countryList[selectedInstitution] ??
                       [];
 
@@ -584,24 +585,24 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                           'sup'.tr,
                           style: TextStyle(color: Colors.black),
                         ),
-                        value: singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                        value: editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .selectedCountry
                                 .value
                                 .isEmpty
                             ? null
-                            : singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            : editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .selectedCountry
                                 .value,
                         onChanged: (newValue) {
                           if (newValue != null) {
-                            singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .selectedCountry
                                 .value = newValue;
-                            singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .resetRegionDistrict();
                           }
                         },
@@ -623,8 +624,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
 
                 // Dropdown pour les Régions
                 Obx(() {
-                  if (singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  if (editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .selectedCountry
                       .value
                       .isNotEmpty) {
@@ -640,20 +641,20 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                         ),
                         child: Obx(() {
                           String? selectedRegion =
-                              singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                              editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .selectedCountry
                                   .value;
 
                           List<String>? regions =
-                              singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                              editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .regionList[selectedRegion];
 
                           // Vérifier si la région sélectionné est valide, sinon le réinitialiser
                           String? selectedRegionValue =
-                              singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                              editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .selectedRegion
                                   .value;
                           if (regions == null ||
@@ -668,23 +669,23 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                             ),
                             // Utiliser null si aucune Région n'est valide
                             value: regions!.contains(
-                                    singleGestionSurveysBananaController
-                                        .singleGeneralInformationControllerBanana
+                                    editGestionSurveysBananaController
+                                        .editGeneralInformationBananaController
                                         .selectedRegion
                                         .value)
-                                ? singleGestionSurveysBananaController
-                                    .singleGeneralInformationControllerBanana
+                                ? editGestionSurveysBananaController
+                                    .editGeneralInformationBananaController
                                     .selectedRegion
                                     .value
                                 : null,
                             onChanged: (newValue) {
                               if (newValue != null) {
-                                singleGestionSurveysBananaController
-                                    .singleGeneralInformationControllerBanana
+                                editGestionSurveysBananaController
+                                    .editGeneralInformationBananaController
                                     .selectedRegion
                                     .value = newValue;
-                                singleGestionSurveysBananaController
-                                    .singleGeneralInformationControllerBanana
+                                editGestionSurveysBananaController
+                                    .editGeneralInformationBananaController
                                     .resetDistrict(); // Réinitialiser la Région et le district sélectionnés
                               }
                             },
@@ -710,8 +711,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
 
                 //Dropdown District
                 Obx(() {
-                  if (singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  if (editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .selectedRegion
                       .value
                       .isNotEmpty) {
@@ -726,19 +727,19 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       ),
                       child: Obx(() {
                         String? selectedRegion =
-                            singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .selectedRegion
                                 .value;
                         List<String>? districts =
-                            singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .districtList[selectedRegion];
 
                         // Vérifier si le district sélectionné est valide, sinon le réinitialiser
                         String? selectedDistrictValue =
-                            singleGestionSurveysBananaController
-                                .singleGeneralInformationControllerBanana
+                            editGestionSurveysBananaController
+                                .editGeneralInformationBananaController
                                 .selectedDistrict
                                 .value;
                         if (districts == null ||
@@ -752,20 +753,20 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                             style: TextStyle(color: Colors.black),
                           ),
                           // Utiliser null si aucun district n'est valide
-                          value: singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                          value: editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .selectedDistrict
                                   .value
                                   .isNotEmpty
-                              ? singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                              ? editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .selectedDistrict
                                   .value
                               : null,
                           onChanged: (newValue) {
                             if (newValue != null) {
-                              singleGestionSurveysBananaController
-                                  .singleGeneralInformationControllerBanana
+                              editGestionSurveysBananaController
+                                  .editGeneralInformationBananaController
                                   .selectedDistrict
                                   .value = newValue;
                             }
@@ -793,8 +794,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .locationVillageController,
                   enabled: true,
                   decoration: InputDecoration(
@@ -822,104 +823,104 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("1".tr),
                         value: 1,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("2"),
                         value: 2,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("3"),
                         value: 3,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("4"),
                         value: 4,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("5"),
                         value: 5,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("6"),
                         value: 6,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("7"),
                         value: 7,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
                       RadioListTile<int>(
                         title: Text("8"),
                         value: 8,
-                        groupValue: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        groupValue: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .agroZone
                             .value,
                         onChanged: (value) {
-                          singleGestionSurveysBananaController
-                              .singleGeneralInformationControllerBanana
+                          editGestionSurveysBananaController
+                              .editGeneralInformationBananaController
                               .selectAgroZone(value!);
                         },
                       ),
@@ -930,9 +931,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
-                      .falGPSController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.falGPSController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
                   inputFormatters: [
@@ -950,9 +950,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
-                      .dtslfsController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.dtslfsController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
                   inputFormatters: [
@@ -968,8 +967,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .ncfpslfsController,
                   enabled: true,
                   keyboardType: TextInputType.number,
@@ -1007,8 +1006,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .interWithinFieldController,
                   enabled: true,
                   decoration: InputDecoration(
@@ -1023,8 +1022,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   maxLines:
                       null, // Permet au champ de texte de s'agrandir dynamiquement
                   keyboardType: TextInputType.multiline,
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController
                       .cropAroundFieldController,
                   enabled: true,
                   decoration: InputDecoration(
@@ -1047,13 +1046,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Managed".tr),
                     value: 1,
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .managedUnmanaged
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectManagedUnmanaged(value!);
                     },
                   ),
@@ -1062,13 +1061,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Unmanaged".tr),
                     value: 0,
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .managedUnmanaged
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectManagedUnmanaged(value!);
                     },
                   ),
@@ -1087,13 +1086,11 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Yes".tr),
                     value: 1,
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
-                        .weediness
-                        .value,
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController.weediness.value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectWeediness(value!);
                     },
                   ),
@@ -1102,13 +1099,11 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("No".tr),
                     value: 0,
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
-                        .weediness
-                        .value,
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController.weediness.value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectWeediness(value!);
                     },
                   ),
@@ -1127,13 +1122,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("Smallholder Farm (intercropped)".tr),
                     value: "Smallholder Farm (intercropped)",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .productionType
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectProductionType(value!);
                     },
                   ),
@@ -1142,13 +1137,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("Smallholder Farm (monoculture)".tr),
                     value: "Smallholder Farm (monoculture)",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .productionType
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectProductionType(value!);
                     },
                   ),
@@ -1157,13 +1152,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("Home Garden (intercropped)".tr),
                     value: "Home Garden (intercropped)",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .productionType
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectProductionType(value!);
                     },
                   ),
@@ -1172,13 +1167,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("Plantation/Commercial Farm (monoculture)"),
                     value: "Plantation/Commercial Farm (monoculture)",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .productionType
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectProductionType(value!);
                     },
                   ),
@@ -1187,29 +1182,29 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text('Other'.tr),
                     value: "Other",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .productionType
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectProductionType(value!);
                     },
                   ),
                 ),
                 Obx(
                   () => Visibility(
-                    visible: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                    visible: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .productionType
                             .value ==
                         "Other",
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
-                        controller: singleGestionSurveysBananaController
-                            .singleGeneralInformationControllerBanana
+                        controller: editGestionSurveysBananaController
+                            .editGeneralInformationBananaController
                             .otherProductionTypeController,
                         enabled: true,
                         decoration: InputDecoration(
@@ -1224,9 +1219,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana
-                      .cropAgeController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.cropAgeController,
                   keyboardType: TextInputType.number,
                   inputFormatters: [
                     FilteringTextInputFormatter.digitsOnly,
@@ -1252,8 +1246,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: singleGestionSurveysBananaController
-                      .singleGeneralInformationControllerBanana.afsController,
+                  controller: editGestionSurveysBananaController
+                      .editGeneralInformationBananaController.afsController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
                   inputFormatters: [
@@ -1282,13 +1276,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text('hectares'.tr),
                     value: "Hectares",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectFieldAreaUnit(value!);
                     },
                   ),
@@ -1297,13 +1291,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text('acres'.tr),
                     value: "Acres",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectFieldAreaUnit(value!);
                     },
                   ),
@@ -1312,13 +1306,13 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("square_meters".tr),
                     value: "Square meters",
-                    groupValue: singleGestionSurveysBananaController
-                        .singleGeneralInformationControllerBanana
+                    groupValue: editGestionSurveysBananaController
+                        .editGeneralInformationBananaController
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      singleGestionSurveysBananaController
-                          .singleGeneralInformationControllerBanana
+                      editGestionSurveysBananaController
+                          .editGeneralInformationBananaController
                           .selectFieldAreaUnit(value!);
                     },
                   ),
@@ -1354,8 +1348,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 //   mainAxisAlignment: MainAxisAlignment.center,
                 //   children: [
                 //     SizedBox(height: 25.0),
-                //     Obx(() => singleGestionSurveysBananaController
-                //                 .singleGeneralInformationControllerBanana
+                //     Obx(() => editGestionSurveysBananaController
+                //                 .editGeneralInformationBananaController
                 //                 .selectedImageFarmPath
                 //                 .value ==
                 //             ''
@@ -1370,20 +1364,20 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 //             ),
                 //           )
                 //         : Image.file(
-                //             File(singleGestionSurveysBananaController
-                //                 .singleGeneralInformationControllerBanana
+                //             File(editGestionSurveysBananaController
+                //                 .editGeneralInformationBananaController
                 //                 .selectedImageFarmPath
                 //                 .value),
                 //             fit: BoxFit.cover,
                 //           )),
                 //     SizedBox(height: 10.0),
-                //     Obx(() => singleGestionSurveysBananaController
-                //                 .singleGeneralInformationControllerBanana
+                //     Obx(() => editGestionSurveysBananaController
+                //                 .editGeneralInformationBananaController
                 //                 .selectedImageFarmPath
                 //                 .value !=
                 //             ''
                 //         ? Text(
-                //             'Image Size: ${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.selectedImageFarmSize.value}',
+                //             'Image Size: ${editGestionSurveysBananaController.editGeneralInformationBananaController.selectedImageFarmSize.value}',
                 //             style: TextStyle(
                 //               fontSize: 14.0, // Taille de police
                 //               color:

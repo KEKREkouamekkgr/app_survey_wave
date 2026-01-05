@@ -144,7 +144,7 @@ class SurveyControllerBanana extends GetxController {
             generalInformationControllerBanana.selectedDistrict.value,
         locationVillageController:
             generalInformationControllerBanana.locationVillageController.text,
-        agroZone: generalInformationControllerBanana.agroZone.value,
+        agroZone: generalInformationControllerBanana.agroZone.value ?? 0,
         falGPSController:
             generalInformationControllerBanana.falGPSController.text,
         dtslfsController:
@@ -158,8 +158,8 @@ class SurveyControllerBanana extends GetxController {
         cropAroundFieldController:
             generalInformationControllerBanana.cropAroundFieldController.text,
         managedUnmanaged:
-            generalInformationControllerBanana.managedUnmanaged.value,
-        weediness: generalInformationControllerBanana.weediness.value,
+            generalInformationControllerBanana.managedUnmanaged.value ?? 0,
+        weediness: generalInformationControllerBanana.weediness.value ?? 0,
         productionType: generalInformationControllerBanana.productionType.value,
         otherProductionTypeController: generalInformationControllerBanana.otherProductionTypeController.text,
         afsController: generalInformationControllerBanana.afsController.text,
@@ -168,26 +168,28 @@ class SurveyControllerBanana extends GetxController {
         //Plant 01
         totalSuckerNumberPlant1Controller: int.parse(plant1ControllerBanana.totalSuckerNumberPlant1Controller.text),
         surveyedSuckerPlant1Controller: int.parse(plant1ControllerBanana.surveyedSuckerPlant1Controller.text),
-        selectedOptionDiseaseStatePlant1: plant1ControllerBanana.selectedOptionDiseaseStatePlant1.value,
+        selectedOptionDiseaseStatePlant1: plant1ControllerBanana.selectedOptionDiseaseStatePlant1.value ?? '',
         no_symptomsPlant1: (plant1ControllerBanana.no_symptomsPlant1.value).toString(),
         bunchingPlant1: (plant1ControllerBanana.bunchingPlant1.value).toString(),
         dotDashSymptomsOnLeavesPlant1: (plant1ControllerBanana.dotDashSymptomsOnLeavesPlant1.value).toString(),
         dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked: (plant1ControllerBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked.value).toString(),
-        selectedOptionSeverityScorePlant1: plant1ControllerBanana.selectedOptionSeverityScorePlant1.value,
-        selectedOptionVarietyPlant1: plant1ControllerBanana.selectedOptionVarietyPlant1.value,
+        selectedOptionSeverityScorePlant1: plant1ControllerBanana.selectedOptionSeverityScorePlant1.value ?? '',
+        selectedOptionVarietyPlant1: plant1ControllerBanana.selectedOptionVarietyPlant1.value ?? '',
         localVarietyOtherPlant1Controller: plant1ControllerBanana.localVarietyOtherPlant1Controller.text,
         selectedImagePlant1Path: imagePickerPlant1Controller.selectedImagePlant1Path.value,
+        selectedImagePlant1Size: imagePickerPlant1Controller.selectedImagePlant1Size.value,
+        imagePath1: imagePickerPlant1Controller.selectedImagePlant1Path.value,
         numberOfWinglessColoniesLeafSheathPlant1: int.parse(plant1ControllerBanana.numberOfWinglessColoniesLeafSheathPlant1.text),
         numberOfWingedColoniesLeafSheathPlant1: int.parse(plant1ControllerBanana.numberOfWingedColoniesLeafSheathPlant1.text),
         numberOfWinglessColoniesNeckPlant1: int.parse(plant1ControllerBanana.numberOfWinglessColoniesNeckPlant1.text),
         numberOfWingedColoniesNeckPlant1: int.parse(plant1ControllerBanana.numberOfWingedColoniesNeckPlant1.text),
         numberOfWinglessColoniesBaseOfPseudostemPlant1: int.parse(plant1ControllerBanana.numberOfWinglessColoniesBaseOfPseudostemPlant1.text),
         numberOfWingedColoniesBaseOfPseudostemPlant1: int.parse(plant1ControllerBanana.numberOfWingedColoniesBaseOfPseudostemPlant1.text),
-        selectedOptionCMVPlant1: plant1ControllerBanana.selectedOptionCMVPlant1.value,
-        selectedOptionBSVPlant1: plant1ControllerBanana.selectedOptionBSVPlant1.value,
-        selectedOptionBXWPlant1: plant1ControllerBanana.selectedOptionBXWPlant1.value,
-        selectedOptionSigatokaPlant1: plant1ControllerBanana.selectedOptionSigatokaPlant1.value,
-        selectedOptionFusariumWiltPlant1: plant1ControllerBanana.selectedOptionFusariumWiltPlant1.value,
+        selectedOptionCMVPlant1: plant1ControllerBanana.selectedOptionCMVPlant1.value ?? "",
+        selectedOptionBSVPlant1: plant1ControllerBanana.selectedOptionBSVPlant1.value ?? "",
+        selectedOptionBXWPlant1: plant1ControllerBanana.selectedOptionBXWPlant1.value ?? "",
+        selectedOptionSigatokaPlant1: plant1ControllerBanana.selectedOptionSigatokaPlant1.value ?? "",
+        selectedOptionFusariumWiltPlant1: plant1ControllerBanana.selectedOptionFusariumWiltPlant1.value ?? "",
         sampleCollectedPlant1Controller: plant1ControllerBanana.sampleCollectedPlant1Controller.text);
     print('****************************************');
     print('pendant la creation de l\'objet');

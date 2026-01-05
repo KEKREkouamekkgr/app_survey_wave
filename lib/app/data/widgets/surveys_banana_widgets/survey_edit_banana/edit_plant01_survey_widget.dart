@@ -10,8 +10,8 @@ import 'package:wave_center/app/modules/surveys_cassava_modules/editSurveysCassa
 
 import '../../../databases/Helpers/ImagePath/EditImagePickers/edit_image_picker_plant01.dart';
 
-class EditPlant01SurveyGuineeWidget extends StatelessWidget {
-  const EditPlant01SurveyGuineeWidget({super.key});
+class EditPlant01SurveyBananaWidget extends StatelessWidget {
+  const EditPlant01SurveyBananaWidget({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -3,138 +3,140 @@ class SurveyBananaModel {
   int? id;
   bool isSynced; //Sync
 // Clé Etrangère
-  int? user_id;
+  int user_id;
   int crop_id;
   int disease_id;
   String tmController;
-  String? lfssController;
-  String? lfsfController;
-  String? dciController;
-  String? fnController;
-  String? formattedDatePage1;
-  String? formattedTime;
-  String? spaGPSAutoController;
-  String? latGPSAutoController;
-  String? longGPSAutoController;
-  String? altGPSAutoController;
-  String? accGPSAutoController;
+  String lfssController;
+  String lfsfController;
+  String dciController;
+  String fnController;
+  String formattedDatePage1;
+  String formattedTime;
+  String spaGPSAutoController;
+  String latGPSAutoController;
+  String longGPSAutoController;
+  String altGPSAutoController;
+  String accGPSAutoController;
   String? selectedOptionNorthSouth;
-  String? dlaController;
+  String dlaController;
   String? selectedOptionEastWest;
-  String? dloController;
+  String dloController;
   String selectedInstitution;
-  String? selectedCountry;
-  String? selectedRegion;
-  String? selectedDistrict;
-  String? locationVillageController;
-  int? agroZone;
-  String? falGPSController;
-  String? dtslfsController;
-  String? ncfpslfsController;
-  String? cropAgeController;
-  String? interWithinFieldController;
-  String? cropAroundFieldController;
-  int? managedUnmanaged;
-  int? weediness;
-  String? productionType;
-  String? otherProductionTypeController;
-  String? afsController;
-  String? selectedFieldAreaUnit;
-  String? imageFarmPath;
+  String selectedCountry;
+  String selectedRegion;
+  String selectedDistrict;
+  String locationVillageController;
+  int agroZone;
+  String falGPSController;
+  String dtslfsController;
+  String ncfpslfsController;
+  String cropAgeController;
+  String interWithinFieldController;
+  String cropAroundFieldController;
+  int managedUnmanaged;
+  int weediness;
+  String productionType;
+  String otherProductionTypeController;
+  String afsController;
+  String selectedFieldAreaUnit;
+  String imageFarmPath;
 
   //Plant01
-  int? totalSuckerNumberPlant1Controller;
-  int? surveyedSuckerPlant1Controller;
-  String? selectedOptionDiseaseStatePlant1;
-  String? no_symptomsPlant1;
-  String? bunchingPlant1;
-  String? dotDashSymptomsOnLeavesPlant1;
-  String? dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked;
-  String? selectedOptionSeverityScorePlant1;
-  String? selectedOptionVarietyPlant1;
-  String? localVarietyOtherPlant1Controller;
-  String? selectedImagePlant1Path;
-  String? selectedImagePlant1Size;
-  int? numberOfWinglessColoniesLeafSheathPlant1;
-  int? numberOfWingedColoniesLeafSheathPlant1;
-  int? numberOfWinglessColoniesNeckPlant1;
-  int? numberOfWingedColoniesNeckPlant1;
-  int? numberOfWinglessColoniesBaseOfPseudostemPlant1;
-  int? numberOfWingedColoniesBaseOfPseudostemPlant1;
-  String? selectedOptionCMVPlant1;
-  String? selectedOptionBSVPlant1;
-  String? selectedOptionBXWPlant1;
-  String? selectedOptionSigatokaPlant1;
-  String? selectedOptionFusariumWiltPlant1;
-  String? sampleCollectedPlant1Controller;
+  int totalSuckerNumberPlant1Controller;
+  int surveyedSuckerPlant1Controller;
+  String selectedOptionDiseaseStatePlant1;
+  String no_symptomsPlant1;
+  String bunchingPlant1;
+  String dotDashSymptomsOnLeavesPlant1;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked;
+  String selectedOptionSeverityScorePlant1;
+  String selectedOptionVarietyPlant1;
+  String localVarietyOtherPlant1Controller;
+  String selectedImagePlant1Path;
+  String selectedImagePlant1Size;
+  int numberOfWinglessColoniesLeafSheathPlant1;
+  int numberOfWingedColoniesLeafSheathPlant1;
+  int numberOfWinglessColoniesNeckPlant1;
+  int numberOfWingedColoniesNeckPlant1;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant1;
+  int numberOfWingedColoniesBaseOfPseudostemPlant1;
+  String selectedOptionCMVPlant1;
+  String selectedOptionBSVPlant1;
+  String selectedOptionBXWPlant1;
+  String selectedOptionSigatokaPlant1;
+  String selectedOptionFusariumWiltPlant1;
+  String sampleCollectedPlant1Controller;
+  String imagePath1;
   //Constructor
   SurveyBananaModel({
     //InfoGeneral
     this.id,
     this.isSynced = false, // Valeur par défaut à false
-    this.user_id,
+    required this.user_id,
     required this.tmController,
-    this.lfssController,
-    this.lfsfController,
-    this.dciController,
-    this.fnController,
-    this.formattedDatePage1,
-    this.formattedTime,
-    this.spaGPSAutoController,
-    this.latGPSAutoController,
-    this.longGPSAutoController,
-    this.altGPSAutoController,
-    this.accGPSAutoController,
+    required this.lfssController,
+    required this.lfsfController,
+    required this.dciController,
+    required this.fnController,
+    required this.formattedDatePage1,
+    required this.formattedTime,
+    required this.spaGPSAutoController,
+    required this.latGPSAutoController,
+    required this.longGPSAutoController,
+    required this.altGPSAutoController,
+    required this.accGPSAutoController,
     this.selectedOptionNorthSouth,
-    this.dlaController,
-    this.selectedOptionEastWest,
-    this.dloController,
+    required this.dlaController,
+    required this.selectedOptionEastWest,
+    required this.dloController,
     required this.selectedInstitution,
-    this.selectedCountry,
-    this.selectedRegion,
-    this.selectedDistrict,
-    this.locationVillageController,
-    this.agroZone,
-    this.falGPSController,
-    this.dtslfsController,
-    this.ncfpslfsController,
-    this.cropAgeController,
-    this.interWithinFieldController,
-    this.cropAroundFieldController,
-    this.managedUnmanaged,
-    this.weediness,
-    this.productionType,
-    this.afsController,
-    this.selectedFieldAreaUnit,
-    this.otherProductionTypeController,
-    this.imageFarmPath,
+    required this.selectedCountry,
+    required this.selectedRegion,
+    required this.selectedDistrict,
+    required this.locationVillageController,
+    required this.agroZone,
+    required this.falGPSController,
+    required this.dtslfsController,
+    required this.ncfpslfsController,
+    required this.cropAgeController,
+    required this.interWithinFieldController,
+    required this.cropAroundFieldController,
+    required this.managedUnmanaged,
+    required this.weediness,
+    required this.productionType,
+    required this.afsController,
+    required this.selectedFieldAreaUnit,
+    required this.otherProductionTypeController,
+    required this.imageFarmPath,
     required this.crop_id,
     required this.disease_id,
     // Plant01
-    this.totalSuckerNumberPlant1Controller,
-    this.surveyedSuckerPlant1Controller,
-    this.selectedOptionDiseaseStatePlant1,
-    this.no_symptomsPlant1,
-    this.bunchingPlant1,
-    this.dotDashSymptomsOnLeavesPlant1,
-    this.dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked,
-    this.selectedOptionSeverityScorePlant1,
-    this.selectedOptionVarietyPlant1,
-    this.localVarietyOtherPlant1Controller,
-    this.selectedImagePlant1Path,
-    this.selectedImagePlant1Size,
-    this.numberOfWinglessColoniesLeafSheathPlant1,
-    this.numberOfWingedColoniesLeafSheathPlant1,
-    this.numberOfWinglessColoniesNeckPlant1,
-    this.numberOfWingedColoniesNeckPlant1,
-    this.numberOfWinglessColoniesBaseOfPseudostemPlant1,
-    this.numberOfWingedColoniesBaseOfPseudostemPlant1,
-    this.selectedOptionCMVPlant1,
-    this.selectedOptionBSVPlant1,
-    this.selectedOptionBXWPlant1,
-    this.selectedOptionSigatokaPlant1,
-    this.selectedOptionFusariumWiltPlant1,
-    this.sampleCollectedPlant1Controller,
+    required this.totalSuckerNumberPlant1Controller,
+    required this.surveyedSuckerPlant1Controller,
+    required this.selectedOptionDiseaseStatePlant1,
+    required this.no_symptomsPlant1,
+    required this.bunchingPlant1,
+    required this.dotDashSymptomsOnLeavesPlant1,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked,
+    required this.selectedOptionSeverityScorePlant1,
+    required this.selectedOptionVarietyPlant1,
+    required this.localVarietyOtherPlant1Controller,
+    required this.selectedImagePlant1Path,
+    required this.selectedImagePlant1Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant1,
+    required this.numberOfWingedColoniesLeafSheathPlant1,
+    required this.numberOfWinglessColoniesNeckPlant1,
+    required this.numberOfWingedColoniesNeckPlant1,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant1,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant1,
+    required this.selectedOptionCMVPlant1,
+    required this.selectedOptionBSVPlant1,
+    required this.selectedOptionBXWPlant1,
+    required this.selectedOptionSigatokaPlant1,
+    required this.selectedOptionFusariumWiltPlant1,
+    required this.sampleCollectedPlant1Controller,
+    required this.imagePath1,
   });
 
   // Convertir un SurveyBananaModel en Map
@@ -214,6 +216,7 @@ class SurveyBananaModel {
       'selectedOptionSigatokaPlant1': selectedOptionSigatokaPlant1,
       'selectedOptionFusariumWiltPlant1': selectedOptionFusariumWiltPlant1,
       'sampleCollectedPlant1Controller': sampleCollectedPlant1Controller,
+      'imagePath1': imagePath1
     };
   }
 
@@ -297,7 +300,7 @@ class SurveyBananaModel {
         selectedOptionSigatokaPlant1: map['selectedOptionSigatokaPlant1'],
         selectedOptionFusariumWiltPlant1:
             map['selectedOptionFusariumWiltPlant1'],
-        sampleCollectedPlant1Controller:
-            map['sampleCollectedPlant1Controller']);
+        sampleCollectedPlant1Controller: map['sampleCollectedPlant1Controller'],
+        imagePath1: map['imagePath1']);
   }
 }

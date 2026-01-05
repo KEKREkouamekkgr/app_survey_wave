@@ -5,9 +5,10 @@ import 'package:get/get.dart';
 import '../../../../data/constants/app_colors.dart';
 import '../../../../data/models/banana/survey_banana_model.dart';
 import '../../../../data/partials/surveys_banana_partials/edit_formulaire_banana.dart';
-import '../controllers/edit_surveys_banana_controller.dart';
+import '../controllers/edit_gestion_surveys_banana_controller.dart';
 
-class EditSurveysBananaView extends GetView<EditSurveysBananaController> {
+class EditSurveysBananaView
+    extends GetView<EditGestionSurveysBananaController> {
   const EditSurveysBananaView({super.key});
   @override
   Widget build(BuildContext context) {
@@ -19,8 +20,8 @@ class EditSurveysBananaView extends GetView<EditSurveysBananaController> {
         body: const Center(child: Text("Aucun sondage trouvé")),
       );
     }
-    final EditSurveysBananaController editSurveyController =
-        Get.find<EditSurveysBananaController>();
+    final EditGestionSurveysBananaController editSurveyController =
+        Get.find<EditGestionSurveysBananaController>();
     return FutureBuilder<SurveyBananaModel?>(
       future: editSurveyController.getSurveyById(surveyId),
       builder: (context, snapshot) {

@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-
-import 'package:wave_center/app/modules/surveys_cassava_modules/editSurveysCassava/controllers/edit_survey_controller.dart';
-
+import '../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
 import '../../models/banana/survey_banana_model.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_general_information_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant01_survey_widget.dart';
 
 class EditViewSurveyBananaPagination extends StatelessWidget {
   final SurveyBananaModel editCurrentSurvey;
   EditViewSurveyBananaPagination({super.key, required this.editCurrentSurvey});
-  final EditSurveyController editSurveyController =
-      Get.put(EditSurveyController());
+  final EditGestionSurveysBananaController editSurveyController =
+      Get.put(EditGestionSurveysBananaController());
 
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
   @override
@@ -27,8 +27,9 @@ class EditViewSurveyBananaPagination extends StatelessWidget {
                 },
                 children: [
                   //Page 1
-
+                  EditGeneralInformationWidgetBanana(),
                   // Page 2
+                  EditPlant01SurveyBananaWidget(),
                 ],
               ),
             ),
@@ -54,7 +55,6 @@ class EditViewSurveyBananaPagination extends StatelessWidget {
                         if (formKey.currentState!.validate()) {
                           // Valider le formulaire
                           editSurveyController.editSubmitForm();
-                          // surveyController.editSubmitForm;
                         }
                       },
                       child: Text("send".tr),
