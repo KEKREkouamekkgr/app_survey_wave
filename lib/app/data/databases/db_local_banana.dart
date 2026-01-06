@@ -93,6 +93,7 @@ class DatabaseLocalBanana {
       -- Correction booléens en INTEGER (1 = true, 0 = false)
       isLoading INTEGER,
       imageFarmPath TEXT,
+      imageFarmSize TEXT,
       -- Plant1
       totalSuckerNumberPlant1Controller INTEGER,
       surveyedSuckerPlant1Controller INTEGER,

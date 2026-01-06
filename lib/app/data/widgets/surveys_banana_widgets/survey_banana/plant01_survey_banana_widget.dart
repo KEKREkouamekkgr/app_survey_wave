@@ -6,15 +6,16 @@ import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_plant01.dart';
-import 'package:wave_center/app/modules/surveys_banana_modules/addSurveysBanana/controllers/surveys_banana_controller.dart';
+import 'package:wave_center/app/data/widgets/surveys_banana_widgets/widget_banana.dart';
+import 'package:wave_center/app/modules/surveys_banana_modules/addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 
 class Plant01SurveyBananaWidget extends StatelessWidget {
   const Plant01SurveyBananaWidget({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final SurveyControllerBanana surveyControllerBanana =
-        Get.find<SurveyControllerBanana>();
+    final AddSurveyControllerBanana addSurveyControllerBanana =
+        Get.find<AddSurveyControllerBanana>();
     ImagePickerPlant1Controller imagePickerPlant1Controller =
         Get.find<ImagePickerPlant1Controller>();
 
@@ -37,38 +38,36 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
             SizedBox(
               height: 20.0,
             ),
-            TextFormField(
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
-              inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
-              ],
-              controller: surveyControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana
                   .plant1ControllerBanana.totalSuckerNumberPlant1Controller,
-              decoration: InputDecoration(
-                labelText: 't_Sucker_number'.tr,
-                prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                border: OutlineInputBorder(),
-                hintText: 't_Sucker_number'.tr,
-              ),
+              labelText: 't_Sucker_number'.tr,
+              hintText: 't_Sucker_number'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
+              inputFormatters: [
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
+              ],
             ),
             SizedBox(
               height: 20.0,
             ),
-            TextFormField(
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
-              inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
-              ],
-              controller: surveyControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana
                   .plant1ControllerBanana.surveyedSuckerPlant1Controller,
-              decoration: InputDecoration(
-                labelText: 's_sucker'.tr,
-                prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                border: OutlineInputBorder(),
-                hintText: 's_sucker'.tr,
-              ),
+              labelText: 's_sucker'.tr,
+              hintText: 's_sucker'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
+              inputFormatters: [
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
+              ],
             ),
             SizedBox(
               height: 20.0,
@@ -83,33 +82,21 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
               ),
             ),
             SizedBox(height: 10.0),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("asymptomatic".tr),
-                value: "Asymptomatic = A",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionDiseaseStatePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionDiseaseState(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "asymptomatic".tr,
+              value: "Asymptomatic = A",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionDiseaseStatePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionDiseaseState,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("symptomatic".tr),
-                value: "Symptomatic = S",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionDiseaseStatePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionDiseaseState(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "symptomatic".tr,
+              value: "Symptomatic = S",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionDiseaseStatePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionDiseaseState,
             ),
             SizedBox(height: 25),
             Text(
@@ -121,52 +108,34 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            SizedBox(
-              height: 20.0,
+            const SizedBox(height: 20),
+            WidgetBanana.customCheckboxTile(
+              title: 'No_symptoms'.tr,
+              value: addSurveyControllerBanana
+                  .plant1ControllerBanana.no_symptomsPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.toggleNoSymptomsPlant1Checkbox,
             ),
-            Obx(
-              () => CheckboxListTile(
-                title: Text('No symptoms'.tr),
-                value: surveyControllerBanana
-                    .plant1ControllerBanana.no_symptomsPlant1.value,
-                onChanged: (newValue) {
-                  surveyControllerBanana.plant1ControllerBanana
-                      .toggleNoSymptomsPlant1Checkbox();
-                },
-              ),
+            WidgetBanana.customCheckboxTile(
+              title: 'Bunching'.tr,
+              value: addSurveyControllerBanana
+                  .plant1ControllerBanana.bunchingPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.toggleBunchingSymptomsPlant1Checkbox,
             ),
-            Obx(
-              () => CheckboxListTile(
-                title: Text('Bunching'.tr),
-                value: surveyControllerBanana
-                    .plant1ControllerBanana.bunchingPlant1.value,
-                onChanged: (newValue) {
-                  surveyControllerBanana.plant1ControllerBanana
-                      .toggleBunchingSymptomsPlant1Checkbox();
-                },
-              ),
+            WidgetBanana.customCheckboxTile(
+              title: 'Dot-dash_symptoms_on_leaves'.tr,
+              value: addSurveyControllerBanana
+                  .plant1ControllerBanana.dotDashSymptomsOnLeavesPlant1,
+              onChanged: addSurveyControllerBanana.plant1ControllerBanana
+                  .toggledotDashSymptomsOnLeavesSymptomsPlant1Checkbox,
             ),
-            Obx(
-              () => CheckboxListTile(
-                title: Text('Dot-dash symptoms on leaves'.tr),
-                value: surveyControllerBanana
-                    .plant1ControllerBanana.dotDashSymptomsOnLeavesPlant1.value,
-                onChanged: (newValue) {
-                  surveyControllerBanana.plant1ControllerBanana
-                      .toggledotDashSymptomsOnLeavesSymptomsPlant1Checkbox();
-                },
-              ),
-            ),
-            Obx(
-              () => CheckboxListTile(
-                title: Text('Dot-dash symptoms on petioles or pseudostem'.tr),
-                value: surveyControllerBanana.plant1ControllerBanana
-                    .dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked.value,
-                onChanged: (newValue) {
-                  surveyControllerBanana.plant1ControllerBanana
-                      .toggledotDashSymptomsOnPetiolesOrPseudostemPlant1Checkbox();
-                },
-              ),
+            WidgetBanana.customCheckboxTile(
+              title: 'Dot-dash_symptoms_on_petioles_or_pseudostem'.tr,
+              value: addSurveyControllerBanana.plant1ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked,
+              onChanged: addSurveyControllerBanana.plant1ControllerBanana
+                  .toggledotDashSymptomsOnPetiolesOrPseudostemPlant1Checkbox,
             ),
             SizedBox(height: 10.0),
             Text(
@@ -178,89 +147,53 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("1 = no symptoms".tr),
-                value: "1 = no symptoms",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "1=no_symptoms".tr,
+              value: "1 = no symptoms",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("2 = dark green streaks on leaf lamina".tr),
-                value: "2 = dark green streaks on leaf lamina",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "2=dark_green_streaks_on_leaf_lamina".tr,
+              value: "2 = dark green streaks on leaf lamina",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("3 = dark green streaks on the petiole".tr),
-                value: "3 = dark green streaks on the petiole",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "3=dark_green_streaks_on_the_petiole".tr,
+              value: "3 = dark green streaks on the petiole",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("4 = chlorosis of leaf margin".tr),
-                value: "4 = chlorosis of leaf margin",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "4=chlorosis_of_leaf_margin".tr,
+              value: "4 = chlorosis of leaf margin",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("5 = reduction in leaf size".tr),
-                value: "5 = reduction in leaf size",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "5=reduction_in_leaf_size".tr,
+              value: "5 = reduction in leaf size",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("6 = bunchy top appearance".tr),
-                value: "6 = bunchy top appearance",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionSeverityScorePlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectOptionSeverityScore(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "6=bunchy_top_appearance".tr,
+              value: "6 = bunchy top appearance",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSeverityScorePlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectOptionSeverityScore,
             ),
             SizedBox(height: 25),
             Text(
@@ -272,76 +205,54 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("sweet bananas".tr),
-                value: "sweet banana",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionVarietyPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectVariety(value);
-                    if (value != "local variety") {
-                      surveyControllerBanana.plant1ControllerBanana
-                          .localVarietyOtherPlant1Controller
-                          .clear();
-                    }
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "sweet_bananas".tr,
+              value: "sweet banana",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionVarietyPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectVariety,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("banana plantain".tr),
-                value: "banana plantain",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionVarietyPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectVariety(value);
-                    if (value != "local variety") {
-                      surveyControllerBanana.plant1ControllerBanana
-                          .localVarietyOtherPlant1Controller
-                          .clear();
-                    }
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "banana_plantain".tr,
+              value: "banana plantain",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionVarietyPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectVariety,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text('Local variety'.tr),
-                value: "local variety",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionVarietyPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectVariety(value);
-                    // Rien à vider ici, car c'est le champ à remplir
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Local_variety".tr,
+              value: "local variety",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionVarietyPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectVariety,
             ),
+            const SizedBox(height: 25),
             Obx(
               () => Visibility(
-                visible: surveyControllerBanana.plant1ControllerBanana
+                visible: addSurveyControllerBanana.plant1ControllerBanana
                         .selectedOptionVarietyPlant1.value ==
                     "local variety",
                 child: Padding(
                   padding: const EdgeInsets.only(top: 8.0),
-                  child: TextFormField(
-                    controller: surveyControllerBanana.plant1ControllerBanana
+                  child: WidgetBanana.customTextFormField(
+                    controller: addSurveyControllerBanana.plant1ControllerBanana
                         .localVarietyOtherPlant1Controller,
-                    enabled: true,
-                    decoration: InputDecoration(
-                      labelText: 'other'.tr,
-                      prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                      border: OutlineInputBorder(),
-                      hintText: 'other'.tr,
-                    ),
+                    labelText: 'other'.tr,
+                    hintText: 'other'.tr,
+                    prefixIcon: FontAwesomeIcons.penToSquare,
+                    validator: (value) {
+                      if (addSurveyControllerBanana.plant1ControllerBanana
+                              .selectedOptionVarietyPlant1.value ==
+                          "local variety") {
+                        if (value == null || value.isEmpty) {
+                          return 'other'.tr;
+                        }
+                      }
+                      return null;
+                    },
                   ),
                 ),
               ),
@@ -350,7 +261,7 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
             Obx(() =>
                 imagePickerPlant1Controller.selectedImagePlant1Path.value == ''
                     ? Text(
-                        'Select image from Camera/Gallery'.tr,
+                        'Select_image_from_Camera/Gallery'.tr,
                         style: TextStyle(
                           fontSize: 16.0, // Taille de police
                           fontWeight: FontWeight.bold, // Style en gras
@@ -364,7 +275,7 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
             Obx(() =>
                 imagePickerPlant1Controller.selectedImagePlant1Path.value != ''
                     ? Text(
-                        'Image Size: ${imagePickerPlant1Controller.selectedImagePlant1Size.value}',
+                        'Image Size/Taille de l\'image: ${imagePickerPlant1Controller.selectedImagePlant1Size.value}',
                         style: TextStyle(
                           fontSize: 14.0, // Taille de police
                           color: AppColors.blackWaveColor, // Couleur du texte
@@ -438,34 +349,34 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
               ),
             ),
             SizedBox(height: 10.0),
-            TextFormField(
-              controller: surveyControllerBanana.plant1ControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana.plant1ControllerBanana
                   .numberOfWinglessColoniesLeafSheathPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_Wingless_Colonies'.tr,
+              hintText: 'number_of_Wingless_Colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_Wingless_Colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_Wingless_Colonies'.tr),
             ),
-            SizedBox(height: 20.0),
-            TextFormField(
-              controller: surveyControllerBanana.plant1ControllerBanana
+            const SizedBox(height: 20),
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana.plant1ControllerBanana
                   .numberOfWingedColoniesLeafSheathPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_winged_colonies'.tr,
+              hintText: 'number_of_winged_colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_winged_colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_winged_colonies'.tr),
             ),
             SizedBox(height: 20.0),
             Text(
@@ -478,34 +389,34 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
               ),
             ),
             SizedBox(height: 10.0),
-            TextFormField(
-              controller: surveyControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana
                   .plant1ControllerBanana.numberOfWinglessColoniesNeckPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_Wingless_Colonies'.tr,
+              hintText: 'number_of_Wingless_Colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_Wingless_Colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_Wingless_Coloniess'.tr),
             ),
-            SizedBox(height: 20.0),
-            TextFormField(
-              controller: surveyControllerBanana
+            const SizedBox(height: 20),
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana
                   .plant1ControllerBanana.numberOfWingedColoniesNeckPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_winged_colonies'.tr,
+              hintText: 'number_of_winged_colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_winged_colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_winged_colonies'.tr),
             ),
             SizedBox(height: 20.0),
             Text(
@@ -518,34 +429,34 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
               ),
             ),
             SizedBox(height: 10.0),
-            TextFormField(
-              controller: surveyControllerBanana.plant1ControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana.plant1ControllerBanana
                   .numberOfWinglessColoniesBaseOfPseudostemPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_Wingless_Colonies'.tr,
+              hintText: 'number_of_Wingless_Colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_Wingless_Colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_Wingless_Colonies'.tr),
             ),
-            SizedBox(height: 20.0),
-            TextFormField(
-              controller: surveyControllerBanana.plant1ControllerBanana
+            const SizedBox(height: 20),
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana.plant1ControllerBanana
                   .numberOfWingedColoniesBaseOfPseudostemPlant1,
-              enabled: true,
-              keyboardType: TextInputType.numberWithOptions(decimal: true),
+              labelText: 'number_of_winged_colonies'.tr,
+              hintText: 'number_of_winged_colonies'.tr,
+              prefixIcon: FontAwesomeIcons.listNumeric,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
               inputFormatters: [
-                FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
+                FilteringTextInputFormatter.allow(
+                  RegExp(r'^\d*[\.,]?\d*'),
+                ),
               ],
-              decoration: InputDecoration(
-                  labelText: 'number_of_winged_colonies'.tr,
-                  prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                  border: OutlineInputBorder(),
-                  hintText: 'number_of_winged_colonies'.tr),
             ),
             SizedBox(height: 20.0),
             Text(
@@ -567,33 +478,21 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Present = 1".tr),
-                value: "present = 1",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionCMVPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectedCMV(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Present = 1".tr,
+              value: "present = 1",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionCMVPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectedCMV,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Absent = 0".tr),
-                value: "absent = 0",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionCMVPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectedCMV(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Absent = 0".tr,
+              value: "absent = 0",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionCMVPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectedCMV,
             ),
             SizedBox(height: 20.0),
             Text(
@@ -605,33 +504,21 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Present = 1".tr),
-                value: "present = 1",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionBSVPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectBSV(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Present = 1".tr,
+              value: "present = 1",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionBSVPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectBSV,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Absent = 0".tr),
-                value: "absent = 0",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionBSVPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectBSV(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Absent = 0".tr,
+              value: "absent = 0",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionBSVPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectBSV,
             ),
             Text(
               'BXW'.tr,
@@ -642,33 +529,21 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Present = 1".tr),
-                value: "present = 1",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionBXWPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectBXW(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Present = 1".tr,
+              value: "present = 1",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionBXWPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectBXW,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Absent = 0".tr),
-                value: "absent = 0",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionBXWPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectBXW(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Absent = 0".tr,
+              value: "absent = 0",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionBXWPlant1,
+              onChanged:
+                  addSurveyControllerBanana.plant1ControllerBanana.selectBXW,
             ),
             Text(
               'Sigatoka'.tr,
@@ -679,33 +554,21 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Present = 1".tr),
-                value: "present = 1",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionSigatokaPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectSigatoka(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Present = 1".tr,
+              value: "present = 1",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSigatokaPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectSigatoka,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Absent = 0".tr),
-                value: "absent = 0",
-                groupValue: surveyControllerBanana
-                    .plant1ControllerBanana.selectedOptionSigatokaPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectSigatoka(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Absent = 0".tr,
+              value: "absent = 0",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionSigatokaPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectSigatoka,
             ),
             Text(
               'Fusarium wilt'.tr,
@@ -716,45 +579,29 @@ class Plant01SurveyBananaWidget extends StatelessWidget {
                 letterSpacing: 1.1,
               ),
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Present = 1".tr),
-                value: "present = 1",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionFusariumWiltPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectFusariumWilt(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Present = 1".tr,
+              value: "present = 1",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionFusariumWiltPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectFusariumWilt,
             ),
-            Obx(
-              () => RadioListTile<String>(
-                title: Text("Absent = 0".tr),
-                value: "absent = 0",
-                groupValue: surveyControllerBanana.plant1ControllerBanana
-                    .selectedOptionFusariumWiltPlant1.value,
-                onChanged: (value) {
-                  if (value != null) {
-                    surveyControllerBanana.plant1ControllerBanana
-                        .selectFusariumWilt(value);
-                  }
-                },
-              ),
+            WidgetBanana.customRadioTile(
+              title: "Absent = 0".tr,
+              value: "absent = 0",
+              groupValue: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectedOptionFusariumWiltPlant1,
+              onChanged: addSurveyControllerBanana
+                  .plant1ControllerBanana.selectFusariumWilt,
             ),
             SizedBox(height: 20.0),
-            TextFormField(
-              controller: surveyControllerBanana
+            WidgetBanana.customTextFormField(
+              controller: addSurveyControllerBanana
                   .plant1ControllerBanana.sampleCollectedPlant1Controller,
-              enabled: true,
-              decoration: InputDecoration(
-                labelText: 'Did you collect the sample ?'.tr,
-                prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                border: OutlineInputBorder(),
-                hintText: 'Did you collect the sample ?'.tr,
-              ),
+              labelText: 'collect_sample'.tr,
+              hintText: 'collect_sample'.tr,
+              prefixIcon: FontAwesomeIcons.penToSquare,
             ),
             SizedBox(height: 30.0),
           ],

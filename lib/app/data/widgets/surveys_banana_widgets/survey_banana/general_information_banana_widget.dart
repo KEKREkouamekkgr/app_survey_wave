@@ -6,17 +6,18 @@ import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_farm.dart';
-import '../../../../modules/surveys_banana_modules/addSurveysBanana/controllers/surveys_banana_controller.dart';
+import '../../../../modules/surveys_banana_modules/addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 import '../../../../utils/functions.dart';
+import '../widget_banana.dart';
 
 class GeneralInformationWidgetBanana extends StatelessWidget {
   const GeneralInformationWidgetBanana({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final SurveyControllerBanana surveyControllerBanana =
-        Get.find<SurveyControllerBanana>();
-    final ImagePickerFarmController imagePickerController =
+    final AddSurveyControllerBanana addSurveyControllerBanana =
+        Get.find<AddSurveyControllerBanana>();
+    final ImagePickerFarmController imagePickerFarmController =
         Get.put(ImagePickerFarmController());
     final FocusNode _focusNode = FocusNode();
     final FocusNode _focusNode1 = FocusNode();
@@ -28,6 +29,12 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
     final FocusNode _focusNode7 = FocusNode();
     final FocusNode _focusNode8 = FocusNode();
     final FocusNode _focusNode9 = FocusNode();
+    final FocusNode _focusNode10 = FocusNode();
+    final FocusNode _focusNode11 = FocusNode();
+    final FocusNode _focusNode12 = FocusNode();
+    final FocusNode _focusNode13 = FocusNode();
+    final FocusNode _focusNode14 = FocusNode();
+    final FocusNode _focusNode15 = FocusNode();
     return SingleChildScrollView(
       child: Column(children: [
         // Page 1
@@ -63,8 +70,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                     ),
                   ),
                 ),
-                TextFormField(
-                  controller: surveyControllerBanana
+                WidgetBanana.customTextFormField(
+                  readOnly: false, // ⬅️ faut le laisser éditable si vide
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.tmController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
@@ -79,159 +87,154 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       return null;
                     }
                   },
-                  readOnly: false, // ⬅️ faut le laisser éditable si vide
+                  labelText: 'tm'.tr,
+                  hintText: 'tm'.tr,
+                  prefixIcon: FontAwesomeIcons.penToSquare,
                   focusNode: _focusNode,
-                  autovalidateMode: AutovalidateMode.onUserInteraction,
-                  onChanged: (val) {
-                    // Sauvegarde à chaque modification
-                    surveyControllerBanana.generalInformationControllerBanana
-                        .saveTmController();
-                  },
-                  decoration: InputDecoration(
-                    labelText: 'tm'.tr,
-                    prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                    border: OutlineInputBorder(),
-                    hintText: 'tm'.tr,
-                    filled: true,
-                    fillColor: Colors.grey[300],
-                  ),
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
-                TextFormField(
-                  controller: surveyControllerBanana
+                WidgetBanana.customTextFormField(
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.lfssController,
+                  labelText: 'field_surname'.tr,
+                  hintText: 'field_surname_hint'.tr,
+                  prefixIcon: FontAwesomeIcons.penToSquare,
+                  readOnly: true,
+                  focusNode: _focusNode1,
+                  fillColor: Colors.grey.shade300,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
-                      return 'lead_field_empty'.tr;
+                      return 'field_empty'.tr;
                     }
                     if (value.contains('@') ||
                         value.contains('.') ||
                         value.contains('[') ||
                         value.contains(']')) {
-                      return 'lead_field_invalid'.tr;
-                    } else {
-                      return null;
+                      return 'field_invalid'.tr;
                     }
+                    return null;
                   },
-                  readOnly: true,
-                  focusNode: _focusNode1,
-                  autovalidateMode: AutovalidateMode.onUserInteraction,
-                  enabled: true,
-                  decoration: InputDecoration(
-                    labelText: 'lead_field_surname'.tr,
-                    prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                    border: OutlineInputBorder(),
-                    hintText: 'lead_field_surname_hint'.tr,
-                    // 🎨 FOND GRIS
-                    filled: true,
-                    fillColor: Colors.grey[
-                        300], // Tu peux essayer aussi Colors.grey.shade300
-                  ),
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
-                TextFormField(
+                WidgetBanana.customTextFormField(
                   enabled: true,
                   focusNode: _focusNode2,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.lfsfController,
-                  decoration: InputDecoration(
-                    labelText: 'lead_field_forename'.tr,
-                    prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                    border: OutlineInputBorder(),
-                    hintText: 'lead_field_forename_hint'.tr,
-                    // 🎨 FOND GRIS
-                    filled: true,
-                    fillColor: Colors.grey[
-                        300], // Tu peux essayer aussi Colors.grey.shade300
-                  ),
+                  labelText: 'lead_field_forename'.tr,
+                  hintText: 'lead_field_forename_hint'.tr,
+                  prefixIcon: FontAwesomeIcons.penToSquare,
+                  readOnly: true,
+                  fillColor: Colors.grey.shade300,
+                  validator: (value) {
+                    if (value == null || value.isEmpty) {
+                      return 'field_empty'.tr;
+                    }
+                    if (value.contains('@') ||
+                        value.contains('.') ||
+                        value.contains('[') ||
+                        value.contains(']')) {
+                      return 'field_invalid'.tr;
+                    }
+                    return null;
+                  },
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
-                TextFormField(
+                WidgetBanana.customTextFormField(
                   enabled: true,
                   focusNode: _focusNode3,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dciController,
-                  decoration: InputDecoration(
-                    labelText: 'dataCi'.tr,
-                    prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                    border: OutlineInputBorder(),
-                    hintText: 'dataCi'.tr,
-                  ),
+                  labelText: 'dataCi'.tr,
+                  hintText: 'dataCi'.tr,
+                  prefixIcon: FontAwesomeIcons.penToSquare,
+                  readOnly: false,
+                  validator: (value) {
+                    if (value == null || value.isEmpty) {
+                      return 'field_empty'.tr;
+                    }
+                    if (value.contains('@') ||
+                        value.contains('.') ||
+                        value.contains('[') ||
+                        value.contains(']')) {
+                      return 'field_invalid'.tr;
+                    }
+                    return null;
+                  },
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
-                TextFormField(
+                WidgetBanana.customTextFormField(
                   enabled: true,
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.fnController,
                   focusNode: _focusNode4,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
-                  decoration: InputDecoration(
-                    labelText: 'field_number'.tr,
-                    prefixIcon: Icon(FontAwesomeIcons.penToSquare),
-                    border: OutlineInputBorder(),
-                    hintText: 'field_number_hint'.tr,
-                  ),
+                  labelText: 'field_number'.tr,
+                  hintText: 'field_number_hint'.tr,
+                  prefixIcon: FontAwesomeIcons.penToSquare,
+                  readOnly: false,
+                  validator: (value) {
+                    if (value == null || value.isEmpty) {
+                      return 'field_empty'.tr;
+                    }
+                    if (value.contains('@') ||
+                        value.contains('.') ||
+                        value.contains('[') ||
+                        value.contains(']')) {
+                      return 'field_invalid'.tr;
+                    }
+                    return null;
+                  },
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
                 Obx(
-                  () => TextFormField(
-                    readOnly: true,
+                  () => WidgetBanana.customTextFormField(
+                    readOnly: false,
                     focusNode: _focusNode5,
-                    autovalidateMode: AutovalidateMode.onUserInteraction,
-                    onTap: () => Functions.selectDatePage1(context),
-                    decoration: InputDecoration(
-                      labelText: 'date_of_survey'.tr,
-                      prefixIcon: Icon(Icons.calendar_today),
-                      border: OutlineInputBorder(),
-                      hintText: 'date_of_survey_hint'.tr,
-                    ),
                     controller: TextEditingController(
-                      text: surveyControllerBanana
+                      text: addSurveyControllerBanana
                           .generalInformationControllerBanana
                           .formattedDatePage1, // Affiche la date formatée
                     ),
-                  ),
-                ),
-                SizedBox(
-                  height: 25.0,
-                ),
-                Obx(
-                  () => TextFormField(
-                    focusNode: _focusNode6,
                     autovalidateMode: AutovalidateMode.onUserInteraction,
-                    readOnly: true,
-                    onTap: () => Functions.selectTimePage1(context),
-                    decoration: InputDecoration(
-                      labelText: 'time_of_survey'.tr,
-                      prefixIcon: Icon(Icons.access_time),
-                      border: OutlineInputBorder(),
-                      hintText: 'time_of_survey_hint'.tr,
-                    ),
-                    controller: TextEditingController(
-                      text: surveyControllerBanana
-                          .generalInformationControllerBanana
-                          .formattedTime, // Affiche l'heure formatée
-                    ),
+                    onTap: () => Functions.selectDatePage1(context),
+                    labelText: 'date_of_survey'.tr,
+                    hintText: 'date_of_survey_hint'.tr,
+                    prefixIcon: Icons.calendar_today,
+                    fillColor: Colors.grey.shade300,
                   ),
                 ),
                 SizedBox(
                   height: 25.0,
                 ),
-                SizedBox(
-                  height: 25.0,
-                ),
+                Obx(() => WidgetBanana.customTextFormField(
+                      focusNode: _focusNode6,
+                      controller: TextEditingController(
+                        text: addSurveyControllerBanana
+                            .generalInformationControllerBanana
+                            .formattedTime, // Affiche l'heure formatée
+                      ),
+                      autovalidateMode: AutovalidateMode.onUserInteraction,
+                      readOnly: false,
+                      onTap: () => Functions.selectTimePage1(context),
+                      labelText: 'time_of_survey'.tr,
+                      hintText: 'time_of_survey_hint'.tr,
+                      prefixIcon: Icons.access_time,
+                      fillColor: Colors.grey.shade300,
+                    )),
+                SizedBox(height: 25.0),
                 Text('gps_coordinates_title'.tr,
                     style: TextStyle(
                       fontSize: 16.0, // Taille de police
@@ -254,7 +257,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                     () => Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        surveyControllerBanana
+                        addSurveyControllerBanana
                                 .generalInformationControllerBanana
                                 .isLoading
                                 .value
@@ -262,7 +265,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                             : Column(
                                 children: [
                                   ElevatedButton.icon(
-                                    onPressed: surveyControllerBanana
+                                    onPressed: addSurveyControllerBanana
                                         .generalInformationControllerBanana
                                         .getCurrentLocation,
                                     label: Text('get_current_location'.tr),
@@ -282,12 +285,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${surveyControllerBanana.generalInformationControllerBanana.spaGPSAutoController.value}'),
+                                '${addSurveyControllerBanana.generalInformationControllerBanana.spaGPSAutoController.value}'),
                         decoration: InputDecoration(
                           labelText: 'place_or_address'.tr,
                           prefixIcon: Icon(Icons.location_on),
                           border: OutlineInputBorder(),
                           hintText: 'search_for_place_or_address'.tr,
+                          fillColor: Colors.grey.shade300,
                         ),
                         readOnly: true, // Empêche la modification manuelle
                       ),
@@ -297,10 +301,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${surveyControllerBanana.generalInformationControllerBanana.latGPSAutoController.value}'),
+                                '${addSurveyControllerBanana.generalInformationControllerBanana.latGPSAutoController.value}'),
                         keyboardType: TextInputType.text,
                         readOnly: true,
                         decoration: InputDecoration(
+                            fillColor: Colors.grey.shade300,
                             labelText: 'latitude'.tr,
                             prefixIcon:
                                 Icon(FontAwesomeIcons.locationCrosshairs),
@@ -313,10 +318,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${surveyControllerBanana.generalInformationControllerBanana.longGPSAutoController.value}'),
+                                '${addSurveyControllerBanana.generalInformationControllerBanana.longGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
+                            fillColor: Colors.grey.shade300,
                             labelText: 'longitude'.tr,
                             prefixIcon:
                                 Icon(FontAwesomeIcons.locationCrosshairs),
@@ -329,10 +335,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${surveyControllerBanana.generalInformationControllerBanana.altGPSAutoController.value}'),
+                                '${addSurveyControllerBanana.generalInformationControllerBanana.altGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
+                            fillColor: Colors.grey.shade300,
                             labelText: 'Altitude'.tr,
                             prefixIcon:
                                 Icon(FontAwesomeIcons.locationCrosshairs),
@@ -345,10 +352,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       TextFormField(
                         controller: TextEditingController(
                             text:
-                                '${surveyControllerBanana.generalInformationControllerBanana.accGPSAutoController.value}'),
+                                '${addSurveyControllerBanana.generalInformationControllerBanana.accGPSAutoController.value}'),
                         readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
+                            fillColor: Colors.grey.shade300,
                             labelText: 'Précision'.tr,
                             prefixIcon:
                                 Icon(FontAwesomeIcons.locationCrosshairs),
@@ -407,13 +415,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("north".tr),
                     value: "North",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedOptionNorthSouth
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        surveyControllerBanana
+                        addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .selectOptionNorthSouth(value);
                       }
@@ -424,13 +432,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("south".tr),
                     value: "South",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedOptionNorthSouth
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        surveyControllerBanana
+                        addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .selectOptionNorthSouth(value);
                       }
@@ -439,7 +447,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dlaController,
                   enabled: true,
                   decoration: InputDecoration(
@@ -476,13 +484,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("west".tr),
                     value: "West",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedOptionEastWest
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        surveyControllerBanana
+                        addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .selectOptionEastWest(value);
                       }
@@ -493,13 +501,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("east".tr),
                     value: "East",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedOptionEastWest
                         .value,
                     onChanged: (value) {
                       if (value != null) {
-                        surveyControllerBanana
+                        addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .selectOptionEastWest(value);
                       }
@@ -508,7 +516,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dloController,
                   enabled: true,
                   decoration: InputDecoration(
@@ -553,34 +561,34 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   child: Obx(() {
                     return DropdownButton<String>(
                       hint: Text('sui'.tr),
-                      value: surveyControllerBanana
+                      value: addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedInstitution
                               .value
                               .isEmpty
                           ? null
-                          : surveyControllerBanana
+                          : addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedInstitution
                               .value,
                       onChanged: (newValue) {
                         if (newValue != null) {
                           // Met à jour l'institution sélectionnée
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedInstitution
                               .value = newValue;
 
                           // Réinitialise les champs dépendants
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedCountry
                               .value = '';
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedRegion
                               .value = '';
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedDistrict
                               .value = '';
@@ -588,7 +596,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       },
                       isExpanded: true,
                       underline: SizedBox(),
-                      items: surveyControllerBanana
+                      items: addSurveyControllerBanana
                           .generalInformationControllerBanana.institutionList
                           .map((institution) {
                         return DropdownMenuItem<String>(
@@ -599,10 +607,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                     );
                   }),
                 ),
-
                 // Dropdown pour le pays
                 Obx(() {
-                  String selectedInstitution = surveyControllerBanana
+                  String selectedInstitution = addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .selectedInstitution
                       .value;
@@ -611,11 +618,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                     return SizedBox.shrink(); // Ne rien afficher
                   }
 
-                  List<String> countries = surveyControllerBanana
+                  List<String> countries = addSurveyControllerBanana
                           .generalInformationControllerBanana
                           .countryList[selectedInstitution] ??
                       [];
-
                   return Padding(
                     padding: EdgeInsets.only(top: 25.0),
                     child: Container(
@@ -631,23 +637,23 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                           'sup'.tr,
                           style: TextStyle(color: Colors.black),
                         ),
-                        value: surveyControllerBanana
+                        value: addSurveyControllerBanana
                                 .generalInformationControllerBanana
                                 .selectedCountry
                                 .value
                                 .isEmpty
                             ? null
-                            : surveyControllerBanana
+                            : addSurveyControllerBanana
                                 .generalInformationControllerBanana
                                 .selectedCountry
                                 .value,
                         onChanged: (newValue) {
                           if (newValue != null) {
-                            surveyControllerBanana
+                            addSurveyControllerBanana
                                 .generalInformationControllerBanana
                                 .selectedCountry
                                 .value = newValue;
-                            surveyControllerBanana
+                            addSurveyControllerBanana
                                 .generalInformationControllerBanana
                                 .resetRegionDistrict();
                           }
@@ -670,8 +676,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
 
                 // Dropdown pour les Régions
                 Obx(() {
-                  if (surveyControllerBanana.generalInformationControllerBanana
-                      .selectedCountry.value.isNotEmpty) {
+                  if (addSurveyControllerBanana
+                      .generalInformationControllerBanana
+                      .selectedCountry
+                      .value
+                      .isNotEmpty) {
                     return Padding(
                       padding: EdgeInsets.only(top: 25.0, bottom: 25.0),
                       child: Container(
@@ -683,20 +692,21 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                           border: Border.all(color: Colors.blueAccent),
                         ),
                         child: Obx(() {
-                          String? selectedRegion = surveyControllerBanana
+                          String? selectedRegion = addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectedCountry
                               .value;
 
-                          List<String>? regions = surveyControllerBanana
+                          List<String>? regions = addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .regionList[selectedRegion];
 
                           // Vérifier si la région sélectionné est valide, sinon le réinitialiser
-                          String? selectedRegionValue = surveyControllerBanana
-                              .generalInformationControllerBanana
-                              .selectedRegion
-                              .value;
+                          String? selectedRegionValue =
+                              addSurveyControllerBanana
+                                  .generalInformationControllerBanana
+                                  .selectedRegion
+                                  .value;
                           if (regions == null ||
                               !regions.contains(selectedRegionValue)) {
                             selectedRegionValue = null;
@@ -708,22 +718,22 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                               style: TextStyle(color: Colors.black),
                             ),
                             // Utiliser null si aucune Région n'est valide
-                            value: regions!.contains(surveyControllerBanana
+                            value: regions!.contains(addSurveyControllerBanana
                                     .generalInformationControllerBanana
                                     .selectedRegion
                                     .value)
-                                ? surveyControllerBanana
+                                ? addSurveyControllerBanana
                                     .generalInformationControllerBanana
                                     .selectedRegion
                                     .value
                                 : null,
                             onChanged: (newValue) {
                               if (newValue != null) {
-                                surveyControllerBanana
+                                addSurveyControllerBanana
                                     .generalInformationControllerBanana
                                     .selectedRegion
                                     .value = newValue;
-                                surveyControllerBanana
+                                addSurveyControllerBanana
                                     .generalInformationControllerBanana
                                     .resetDistrict(); // Réinitialiser la Région et le district sélectionnés
                               }
@@ -750,8 +760,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
 
                 //Dropdown District
                 Obx(() {
-                  if (surveyControllerBanana.generalInformationControllerBanana
-                      .selectedRegion.value.isNotEmpty) {
+                  if (addSurveyControllerBanana
+                      .generalInformationControllerBanana
+                      .selectedRegion
+                      .value
+                      .isNotEmpty) {
                     // Dropdown pour le district
                     return Container(
                       padding:
@@ -762,19 +775,20 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                         border: Border.all(color: Colors.blueAccent),
                       ),
                       child: Obx(() {
-                        String? selectedRegion = surveyControllerBanana
+                        String? selectedRegion = addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .selectedRegion
                             .value;
-                        List<String>? districts = surveyControllerBanana
+                        List<String>? districts = addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .districtList[selectedRegion];
 
                         // Vérifier si le district sélectionné est valide, sinon le réinitialiser
-                        String? selectedDistrictValue = surveyControllerBanana
-                            .generalInformationControllerBanana
-                            .selectedDistrict
-                            .value;
+                        String? selectedDistrictValue =
+                            addSurveyControllerBanana
+                                .generalInformationControllerBanana
+                                .selectedDistrict
+                                .value;
                         if (districts == null ||
                             !districts.contains(selectedDistrictValue)) {
                           selectedDistrictValue = null;
@@ -786,19 +800,19 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                             style: TextStyle(color: Colors.black),
                           ),
                           // Utiliser null si aucun district n'est valide
-                          value: surveyControllerBanana
+                          value: addSurveyControllerBanana
                                   .generalInformationControllerBanana
                                   .selectedDistrict
                                   .value
                                   .isNotEmpty
-                              ? surveyControllerBanana
+                              ? addSurveyControllerBanana
                                   .generalInformationControllerBanana
                                   .selectedDistrict
                                   .value
                               : null,
                           onChanged: (newValue) {
                             if (newValue != null) {
-                              surveyControllerBanana
+                              addSurveyControllerBanana
                                   .generalInformationControllerBanana
                                   .selectedDistrict
                                   .value = newValue;
@@ -826,8 +840,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 SizedBox(
                   height: 25.0,
                 ),
+
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode7,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .locationVillageController,
                   enabled: true,
@@ -845,7 +861,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => Column(
                     children: [
                       Text(
-                        'Agro-ecology zone'.tr,
+                        'Agro_ecology_zone'.tr,
                         style: TextStyle(
                           fontSize: 17.0,
                           fontWeight: FontWeight.bold,
@@ -856,10 +872,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("1".tr),
                         value: 1,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -867,10 +883,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("2"),
                         value: 2,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -878,10 +894,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("3"),
                         value: 3,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -889,10 +905,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("4"),
                         value: 4,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -900,10 +916,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("5"),
                         value: 5,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -911,10 +927,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("6"),
                         value: 6,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -922,10 +938,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("7"),
                         value: 7,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -933,10 +949,10 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       RadioListTile<int>(
                         title: Text("8"),
                         value: 8,
-                        groupValue: surveyControllerBanana
+                        groupValue: addSurveyControllerBanana
                             .generalInformationControllerBanana.agroZone.value,
                         onChanged: (value) {
-                          surveyControllerBanana
+                          addSurveyControllerBanana
                               .generalInformationControllerBanana
                               .selectAgroZone(value!);
                         },
@@ -948,7 +964,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode8,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.falGPSController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
@@ -967,7 +984,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode9,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dtslfsController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
@@ -984,7 +1002,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode10,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.ncfpslfsController,
                   enabled: true,
                   keyboardType: TextInputType.number,
@@ -1022,7 +1041,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode11,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .interWithinFieldController,
                   enabled: true,
@@ -1034,11 +1054,12 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
+                  focusNode: _focusNode12,
                   minLines: 2, // ✅ Hauteur initiale (tu peux ajuster le nombre)
                   maxLines:
                       null, // Permet au champ de texte de s'agrandir dynamiquement
                   keyboardType: TextInputType.multiline,
-                  controller: surveyControllerBanana
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .cropAroundFieldController,
                   enabled: true,
@@ -1062,12 +1083,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Managed".tr),
                     value: 1,
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .managedUnmanaged
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectManagedUnmanaged(value!);
                     },
                   ),
@@ -1076,12 +1098,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Unmanaged".tr),
                     value: 0,
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .managedUnmanaged
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectManagedUnmanaged(value!);
                     },
                   ),
@@ -1100,10 +1123,11 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("Yes".tr),
                     value: 1,
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana.weediness.value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectWeediness(value!);
                     },
                   ),
@@ -1112,17 +1136,18 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<int>(
                     title: Text("No".tr),
                     value: 0,
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana.weediness.value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectWeediness(value!);
                     },
                   ),
                 ),
                 SizedBox(height: 25.0),
                 Text(
-                  'Production Type'.tr,
+                  'Production_type'.tr,
                   style: TextStyle(
                     fontSize: 17.0,
                     fontWeight: FontWeight.bold,
@@ -1132,14 +1157,15 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (intercropped)".tr),
-                    value: "Smallholder Farm (intercropped)",
-                    groupValue: surveyControllerBanana
+                    title: Text("Smallholder_Farm_(intercropped)".tr),
+                    value: "Smallholder_Farm_(intercropped)",
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectProductionType(value!);
                     },
                   ),
@@ -1148,77 +1174,82 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("Smallholder Farm (monoculture)".tr),
                     value: "Smallholder Farm (monoculture)",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectProductionType(value!);
                     },
                   ),
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Home Garden (intercropped)".tr),
+                    title: Text("Home_Garden_(intercropped)".tr),
                     value: "Home Garden (intercropped)",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectProductionType(value!);
                     },
                   ),
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Plantation/Commercial Farm (monoculture)"),
+                    title: Text("Plantation/Commercial_Farm_(monoculture)"),
                     value: "Plantation/Commercial Farm (monoculture)",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectProductionType(value!);
                     },
                   ),
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text('Other'.tr),
-                    value: "Other",
-                    groupValue: surveyControllerBanana
+                    title: Text('other'.tr),
+                    value: "other",
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectProductionType(value!);
                     },
                   ),
                 ),
                 Obx(
                   () => Visibility(
-                    visible: surveyControllerBanana
+                    visible: addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .productionType
                             .value ==
-                        "Other",
+                        "other",
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
-                        controller: surveyControllerBanana
+                        focusNode: _focusNode13,
+                        controller: addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .otherProductionTypeController,
                         enabled: true,
                         decoration: InputDecoration(
-                          labelText: 'Other'.tr,
+                          labelText: 'other'.tr,
                           prefixIcon: Icon(FontAwesomeIcons.penToSquare),
                           border: OutlineInputBorder(),
-                          hintText: 'Other'.tr,
+                          hintText: 'other'.tr,
                         ),
                       ),
                     ),
@@ -1226,7 +1257,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode14,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.cropAgeController,
                   keyboardType: TextInputType.number,
                   inputFormatters: [
@@ -1253,7 +1285,8 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
-                  controller: surveyControllerBanana
+                  focusNode: _focusNode15,
+                  controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.afsController,
                   enabled: true,
                   keyboardType: TextInputType.numberWithOptions(decimal: true),
@@ -1283,12 +1316,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text('hectares'.tr),
                     value: "Hectares",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectFieldAreaUnit(value!);
                     },
                   ),
@@ -1297,12 +1331,13 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text('acres'.tr),
                     value: "Acres",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectFieldAreaUnit(value!);
                     },
                   ),
@@ -1311,49 +1346,52 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => RadioListTile<String>(
                     title: Text("square_meters".tr),
                     value: "Square meters",
-                    groupValue: surveyControllerBanana
+                    groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .selectedFieldAreaUnit
                         .value,
                     onChanged: (value) {
-                      surveyControllerBanana.generalInformationControllerBanana
+                      addSurveyControllerBanana
+                          .generalInformationControllerBanana
                           .selectFieldAreaUnit(value!);
                     },
                   ),
                 ),
                 SizedBox(height: 25.0),
                 SizedBox(height: 25.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value ==
-                        ''
-                    ? Text(
-                        'Select image from Camera/Gallery'.tr,
-                        style: TextStyle(
-                          fontSize: 16.0, // Taille de police
-                          fontWeight: FontWeight.bold, // Style en gras
-                          color: AppColors.blackWaveColor, // Couleur du texte
-                          letterSpacing: 1.1, // Espacement des lettres
-                        ),
-                      )
-                    : Image.file(File(
-                        imagePickerController.selectedImageFarmPath.value))),
+                Obx(() =>
+                    imagePickerFarmController.selectedImageFarmPath.value == ''
+                        ? Text(
+                            'Select_image_from_Camera/Gallery'.tr,
+                            style: TextStyle(
+                              fontSize: 16.0, // Taille de police
+                              fontWeight: FontWeight.bold, // Style en gras
+                              color:
+                                  AppColors.blackWaveColor, // Couleur du texte
+                              letterSpacing: 1.1, // Espacement des lettres
+                            ),
+                          )
+                        : Image.file(File(imagePickerFarmController
+                            .selectedImageFarmPath.value))),
                 SizedBox(height: 10.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value !=
-                        ''
-                    ? Text(
-                        'Image Size: ${imagePickerController.selectedImageFarmSize.value}',
-                        style: TextStyle(
-                          fontSize: 14.0, // Taille de police
-                          color: AppColors.blackWaveColor, // Couleur du texte
-                        ),
-                      )
-                    : SizedBox.shrink()),
+                Obx(() =>
+                    imagePickerFarmController.selectedImageFarmPath.value != ''
+                        ? Text(
+                            'Image Size/Taille de l\'image: ${imagePickerFarmController.selectedImageFarmSize.value}',
+                            style: TextStyle(
+                              fontSize: 14.0, // Taille de police
+                              color:
+                                  AppColors.blackWaveColor, // Couleur du texte
+                            ),
+                          )
+                        : SizedBox.shrink()),
                 SizedBox(height: 10.0),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
                     ElevatedButton.icon(
                       onPressed: () {
-                        imagePickerController.getImage(ImageSource.camera);
+                        imagePickerFarmController.getImage(ImageSource.camera);
                       },
                       icon: Icon(Icons.camera_alt_outlined,
                           color: AppColors.waveGreenColor), // Icône
@@ -1373,7 +1411,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                     ),
                     ElevatedButton.icon(
                       onPressed: () {
-                        imagePickerController.getImage(ImageSource.gallery);
+                        imagePickerFarmController.getImage(ImageSource.gallery);
                       },
                       icon: Icon(Icons.photo,
                           color: AppColors.waveGreenColor), // Icône

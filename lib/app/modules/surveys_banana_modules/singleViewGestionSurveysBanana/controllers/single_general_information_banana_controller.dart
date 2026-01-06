@@ -7,6 +7,8 @@ import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wave_center/app/modules/surveys_banana_modules/addSurveysBanana/controllers/general_information_banana_controller.dart';
 
+import '../../addSurveysBanana/controllers/survey_general_plant1_banana_controller.dart';
+
 class SingleGeneralInformationBananaController extends GetxController {
   @override
   void onInit() {
@@ -17,6 +19,8 @@ class SingleGeneralInformationBananaController extends GetxController {
 
   final GeneralInformationControllerBanana generalInformationControllerBanana =
       Get.put(GeneralInformationControllerBanana());
+  final Plant1ControllerBanana plant1ControllerBanana =
+      Get.put(Plant1ControllerBanana());
 
   final TextEditingController userIdController = TextEditingController();
   final TextEditingController tmController = TextEditingController();

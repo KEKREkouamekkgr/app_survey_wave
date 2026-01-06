@@ -260,7 +260,6 @@ class EditGestionSurveysBananaController extends GetxController {
         print("✅ Survey récupéré avec succès : ID ${surveyBanana.id}");
         var editSurveyBanana = surveyBanana;
         //  editGeneralInformationBananaController.userIdController.text =editSurveyBana.userId.toString();
-
         editGeneralInformationBananaController.tmController.text =
             editSurveyBanana.tmController;
         editGeneralInformationBananaController.lfssController.text =
@@ -327,6 +326,16 @@ class EditGestionSurveysBananaController extends GetxController {
 
         editGeneralInformationBananaController.ncfpslfsController.text =
             editSurveyBanana.ncfpslfsController;
+        editGeneralInformationBananaController.interWithinFieldController.text =
+            editSurveyBanana.interWithinFieldController;
+        editGeneralInformationBananaController.cropAroundFieldController.text =
+            editSurveyBanana.cropAroundFieldController;
+        editGeneralInformationBananaController.managedUnmanaged.value =
+            editSurveyBanana.managedUnmanaged;
+        editGeneralInformationBananaController.weediness.value =
+            editSurveyBanana.weediness;
+        editGeneralInformationBananaController.productionType.value =
+            editSurveyBanana.productionType;
 
         editGeneralInformationBananaController.cropAgeController.text =
             editSurveyBanana.cropAgeController;
@@ -366,8 +375,6 @@ class EditGestionSurveysBananaController extends GetxController {
         editPlant1BananaController.localVarietyOtherPlant1Controller.text =
             editSurveyBanana.localVarietyOtherPlant1Controller;
 
-        editImagePickerPlant1Controller.editSelectedImagePlant1Path.value =
-            editSurveyBanana.imagePath1;
         editPlant1BananaController
                 .numberOfWinglessColoniesLeafSheathPlant1.text =
             editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant1

@@ -16,7 +16,7 @@ class EditPlant01SurveyBananaWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final EditSurveyController editSurveyController =
-        Get.find<EditSurveyController>();
+        Get.put(EditSurveyController());
     final EditImagePickerPlant1Controller editImagePickerPlant1Controller =
         Get.put(EditImagePickerPlant1Controller());
 

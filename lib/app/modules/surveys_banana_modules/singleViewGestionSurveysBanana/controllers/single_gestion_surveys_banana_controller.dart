@@ -145,7 +145,10 @@ class SingleGestionSurveysBananaController extends GetxController {
           singleSurveyBanana.selectedFieldAreaUnit;
       singleGeneralInformationControllerBanana.selectedImageFarmPath.value =
           singleSurveyBanana.imageFarmPath;
-      //   print('✅ Image path loaded: ${singleSurveyBanana.imageFarmPath}');
+      // print('✅ Image Path loaded: ${singleSurveyBanana.imageFarmPath}');
+      singleGeneralInformationControllerBanana.selectedImageFarmSize.value =
+          singleSurveyBanana.imageFarmSize;
+      // print('✅ Image Size loaded: ${singleSurveyBanana.imageFarmSize}');
       //Plant 01
       singlePlant1BananaController.totalSuckerNumberPlant1Controller.text =
           (singleSurveyBanana.totalSuckerNumberPlant1Controller).toString();
@@ -174,6 +177,17 @@ class SingleGestionSurveysBananaController extends GetxController {
           singleSurveyBanana.selectedOptionVarietyPlant1;
       singlePlant1BananaController.localVarietyOtherPlant1Controller.text =
           singleSurveyBanana.localVarietyOtherPlant1Controller;
+
+      singlePlant1BananaController.selectedImagePlant1Path.value =
+          singleSurveyBanana.selectedImagePlant1Path;
+      print(
+          '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant1Path}');
+      singlePlant1BananaController.selectedImagePlant1Size.value =
+          singleSurveyBanana.selectedImagePlant1Size;
+      ;
+      print(
+          '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant1Size}');
+
       singlePlant1BananaController
               .numberOfWinglessColoniesLeafSheathPlant1.text =
           (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant1)

@@ -6,7 +6,11 @@ import 'package:get/get.dart';
 import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../../../data/databases/Helpers/ImagePath/AddImagePickers/image_picker_farm.dart';
+
 class GeneralInformationControllerBanana extends GetxController {
+  final ImagePickerFarmController imagePickerFarmController =
+      Get.put(ImagePickerFarmController());
   final TextEditingController userIdController = TextEditingController();
   final TextEditingController tmController = TextEditingController();
   final TextEditingController lfssController = TextEditingController();

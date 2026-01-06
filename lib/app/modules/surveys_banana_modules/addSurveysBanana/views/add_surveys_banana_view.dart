@@ -4,7 +4,7 @@ import '../../../../data/constants/app_colors.dart';
 import '../../../../data/partials/surveys_banana_partials/formulaire_banana.dart';
 import '../controllers/add_surveys_banana_controller.dart';
 
-class AddSurveysBananaView extends GetView<AddSurveysBananaController> {
+class AddSurveysBananaView extends GetView<AddSurveyControllerBanana> {
   const AddSurveysBananaView({super.key});
 
   @override

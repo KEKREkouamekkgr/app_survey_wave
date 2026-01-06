@@ -38,9 +38,9 @@ class LanguageTranslation extends Translations {
           'mpd': 'Mot de passe',
           'survey_guinee_page1': 'Information Générale du champ',
           'tm': 'Titre de l\'enquête',
-          'lead_field_empty': 'Le champ Lead ne peut pas être vide',
-          'lead_field_invalid': 'Entrez un Lead valide sans @, ., [ ou ]',
-          'lead_field_surname': 'Nom du responsable du champ',
+          'field_empty': 'Le champ ne peut pas être vide',
+          'field_invalid': 'Entrez un valide sans @, ., [ ou ]',
+          'field_surname': 'Nom du responsable du champ',
           'lead_field_surname_hint':
               'Nom de la personne remplissant le formulaire',
           'lead_field_forename': 'Prénom du responsable du champ',
@@ -337,6 +337,20 @@ class LanguageTranslation extends Translations {
           'lists_surveys_online': 'Liste des enquêtes en ligne',
           'one_surveys': 'Aucune enquête trouvée',
           //BBTD
+          'Production_type': 'Type de production',
+          'Agro_ecology_zone': 'zone agroécologique',
+          'Smallholder_Farm_(intercropped)':
+              'Petite exploitation agricole (cultures intercalaires)',
+          'Smallholder_Farm_(monoculture)':
+              'Petite exploitation agricole (monoculture)',
+          'Home_Garden_(intercropped)':
+              'Jardin potager (cultures intercalaires)',
+          'Plantation/Commercial_Farm_(monoculture)':
+              'Plantation/Exploitation agricole commerciale (monoculture)',
+          'Select_image_from_Camera/Gallery':
+              'Sélectionner une image depuis la caméra/la galerie',
+          'Image_Size': 'Taille de l\'image',
+          'gallery': 'galerie',
           'dataCi': 'Initiales du collecteur de données',
           'IntercropsWF': 'Cultures intercalaires au champ',
           'CropsAF': 'Cultures autour du champ',
@@ -353,8 +367,25 @@ class LanguageTranslation extends Translations {
           'symptomatic': 'Symptomatique',
           'symptoms':
               'Symptômes (choisissez un ou plusieurs éléments applicables)',
+          'No_symptoms': 'Pas de symptômes',
+          'Bunching': 'Regroupement',
+          'Dot-dash_symptoms_on_leaves':
+              'Symptômes de pointillés sur les feuilles',
+          'Dot-dash_symptoms_on_petioles_or_pseudostem':
+              'Symptômes de pointillés sur les pétioles ou le pseudotronc',
           'severity_score': 'Niveau de gravité',
           'variety': 'Variété',
+          '1=no_symptoms': '1 = Aucun symptôme',
+          '2=dark_green_streaks_on_leaf_lamina':
+              '2 = taches vertes foncées sur la lamelle foliaire',
+          '3=dark_green_streaks_on_the_petiole':
+              '3 = taches vertes foncées sur le pétiole',
+          '4=chlorosis_of_leaf_margin': '4 = chlorose du bord de la feuille',
+          '5=reduction_in_leaf_size': '5 = réduction de la taille des feuilles',
+          '6=bunchy_top_appearance': '6 = apparence de sommet en touffe',
+          'sweet_bananas': 'sweet bananas',
+          'banana_plantain': 'banana plantain',
+          'Local_variety': 'Local variety',
           'other': 'Autre',
           'aphid_numbers': 'Nombre de pucerons',
           'aphid_numbers_emerging_leaf_sheath_plant':
@@ -365,7 +396,8 @@ class LanguageTranslation extends Translations {
               'Nombre de pucerons sur le collet de la plante',
           'aphid_numbers_base_of_pseudostem_plant':
               'Nombre de pucerons à la base du pseudotronc de la plante',
-          'disease_monitoring': 'Surveillance des maladies'
+          'disease_monitoring': 'Surveillance des maladies',
+          'collect_sample': 'Avez-vous collecté l\'échantillon ?'
         },
         'en_US': {
           // Surveys cassava
@@ -402,9 +434,9 @@ Detect symptoms quickly, apply good agricultural practices and improve the resil
           'least_mdp': 'The password must contain at least 6 characters.',
           'logged_in': 'You are logged in successfully 🙌',
           'tm': 'Title Survey',
-          'lead_field_empty': 'The Lead field cannot be empty',
-          'lead_field_invalid': 'Enter a valid Lead without @, ., [ or ]',
-          'lead_field_surname': 'Field manager surname',
+          'field_empty': 'The field cannot be empty',
+          'field_invalid': 'Enter a valid Lead without @, ., [ or ]',
+          'field_surname': 'Field manager surname',
           'lead_field_surname_hint':
               'Surname of the person filling out the form',
           'lead_field_forename': 'Field manager forename',
@@ -678,6 +710,17 @@ Survey check-list:
 18-	 0.1 N NaOH and or sodium hypochlorite 
     """,
           //BBTD
+          'Agro_ecology_zone': 'Agro-ecology zone',
+          'Production_type': 'Production type',
+          'Smallholder_Farm_(intercropped)': 'Smallholder Farm(intercropped)',
+          'Smallholder_Farm_(monoculture)': 'Smallholder Farm(monoculture)',
+          'Home_Garden_(intercropped)': 'Home Garden(intercropped)',
+          'Plantation/Commercial_Farm_(monoculture)':
+              'Plantation/Commercial Farm(monoculture)',
+          'Select_image_from_Camera/Gallery':
+              'Select image from Camera/Gallery',
+          'Image_Size': 'Image Size',
+          'gallery': 'galerie',
           'dataCi': 'Data Collector\'s initials',
           'IntercropsWF': 'Intercrops within the field',
           'CropsAF': 'Crops around the field',
@@ -693,8 +736,24 @@ Survey check-list:
           'asymptomatic': 'Asymptomatic',
           'symptomatic': 'Symptomatic',
           'symptoms': 'Symptoms (Select multiple or all applicable)',
+          'No_symptoms': 'No symptoms',
+          'Bunching': 'Bunching',
+          'Dot-dash_symptoms_on_leaves': 'Dot-dash symptoms on leaves',
+          'Dot-dash_symptoms_on_petioles_or_pseudostem':
+              'Dot-dash symptoms on petioles or pseudostem',
           'severity_score': 'Severity Score',
+          '1=no_symptoms': '1 = no symptoms',
+          '2=dark_green_streaks_on_leaf_lamina':
+              '2 = dark green streaks on leaf lamina',
+          '3=dark_green_streaks_on_the_petiole':
+              '3 = dark green streaks on the petiole',
+          '4=chlorosis_of_leaf_margin': '4 = chlorosis of leaf margin',
+          '5=reduction_in_leaf_size': '5 = reduction in leaf size',
+          '6=bunchy_top_appearance': '6 = bunchy top appearance',
           'variety': 'Variety',
+          'sweet_bananas': 'sweet bananas',
+          'banana_plantain': 'banana plantain',
+          'Local_variety': 'Local variety',
           'other': 'Other',
           'aphid_numbers': 'Aphid numbers',
           'aphid_numbers_emerging_leaf_sheath_plant':
@@ -705,6 +764,7 @@ Survey check-list:
           'aphid_numbers_base_of_pseudostem_plant':
               'Aphid numbers base of pseudostem plant',
           'disease_monitoring': 'Disease Monitoring',
+          'collect_sample': 'Did you collect the sample ?'
         }
       };
 }

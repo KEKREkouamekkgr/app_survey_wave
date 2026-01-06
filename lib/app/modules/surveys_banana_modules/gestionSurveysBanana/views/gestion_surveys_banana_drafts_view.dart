@@ -4,15 +4,15 @@ import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/models/banana/survey_banana_model.dart';
 import 'package:wave_center/app/services/survey_banana_service.dart';
-import '../../addSurveysBanana/controllers/surveys_banana_controller.dart';
+import '../../addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 import '../controllers/gestion_surveys_banana_controller.dart';
 
 class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
   GestionSurveysBananaView({super.key});
 
-  final SurveyControllerBanana surveyControllerBanana =
-      Get.put(SurveyControllerBanana());
-  // final surveyControllerBanana surveyControllerBanana = Get.find<surveyControllerBanana>();
+  final AddSurveyControllerBanana addSurveyControllerBanana =
+      Get.put(AddSurveyControllerBanana());
+  // final addSurveyControllerBanana addSurveyControllerBanana = Get.find<addSurveyControllerBanana>();
   // final surveyBananaServices surveyBananaServices = Get.find<surveyBananaServices>();
   final SurveyBananaServices surveyBananaServices =
       Get.put(SurveyBananaServices());
@@ -34,10 +34,10 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
       ),
       body: Obx(() {
         // 👇 On filtre la liste avant l'affichage
-        final List<SurveyBananaModel> isSyncedSurveys = surveyControllerBanana
-            .surveys
-            .where((survey) => survey.isSynced == false)
-            .toList();
+        final List<SurveyBananaModel> isSyncedSurveys =
+            addSurveyControllerBanana.surveys
+                .where((survey) => survey.isSynced == false)
+                .toList();
         if (isLoading.value) {
           return Center(child: CircularProgressIndicator());
         }
@@ -119,7 +119,7 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
                                   try {
                                     await surveyBananaServices
                                         .submitSingleSurvey(survey.id!);
-                                    await surveyControllerBanana
+                                    await addSurveyControllerBanana
                                         .fetchedSurveys();
                                     Get.back(); // Ferme le loader
 
@@ -182,10 +182,10 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
         );
       }),
       floatingActionButton: Obx(() {
-        final List<SurveyBananaModel> isSyncedSurveys = surveyControllerBanana
-            .surveys
-            .where((survey) => survey.isSynced == false)
-            .toList();
+        final List<SurveyBananaModel> isSyncedSurveys =
+            addSurveyControllerBanana.surveys
+                .where((survey) => survey.isSynced == false)
+                .toList();
 
         return Visibility(
           visible: isSyncedSurveys.isNotEmpty,
@@ -217,7 +217,7 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
         await surveyBananaServices.submitAllSurveys();
 
         // Rafraîchir la liste après envoi
-        await surveyControllerBanana.fetchedSurveys();
+        await addSurveyControllerBanana.fetchedSurveys();
 
         isLoading.value = false;
 
@@ -250,11 +250,12 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
         );
 
         try {
-          final SurveyControllerBanana surveyControllerBanana = Get.find();
-          await surveyControllerBanana.deleteSurvey(id);
+          final AddSurveyControllerBanana addSurveyControllerBanana =
+              Get.find();
+          await addSurveyControllerBanana.deleteSurvey(id);
 
           // Recharge les surveys après suppression
-          await surveyControllerBanana.fetchedSurveys();
+          await addSurveyControllerBanana.fetchedSurveys();
 
           Get.back(); // Ferme le loader
           Get.snackbar(

@@ -19,6 +19,9 @@ class SinglePlant1BananaController extends GetxController {
   }
 
 // Variable observable pour le bouton radio sélectionné
+  var selectedImagePlant1Path = ''.obs;
+  var selectedImagePlant1Size = ''.obs;
+
   final TextEditingController totalSuckerNumberPlant1Controller =
       TextEditingController();
   final TextEditingController surveyedSuckerPlant1Controller =

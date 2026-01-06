@@ -4,7 +4,6 @@ import 'package:flutter/services.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
-import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_farm.dart';
 import 'package:wave_center/app/modules/surveys_banana_modules/singleViewGestionSurveysBanana/controllers/single_gestion_surveys_banana_controller.dart';
 import '../../../../utils/functions.dart';
 
@@ -16,8 +15,6 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
     SingleGestionSurveysBananaController singleGestionSurveysBananaController =
         Get.put(SingleGestionSurveysBananaController());
 
-    final ImagePickerFarmController imagePickerController =
-        Get.put(ImagePickerFarmController());
     final FocusNode _focusNode = FocusNode();
     final FocusNode _focusNode1 = FocusNode();
     final FocusNode _focusNode2 = FocusNode();
@@ -1326,7 +1323,12 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 SizedBox(height: 25.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value ==
+
+                Obx(() => singleGestionSurveysBananaController
+                            .singleGeneralInformationControllerBanana
+                            .selectedImageFarmSize
+                            .value
+                            .toString() ==
                         ''
                     ? Text(
                         'Select image from Camera/Gallery'.tr,
@@ -1337,13 +1339,20 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                           letterSpacing: 1.1, // Espacement des lettres
                         ),
                       )
-                    : Image.file(File(
-                        imagePickerController.selectedImageFarmPath.value))),
+                    : Image.file(File(singleGestionSurveysBananaController
+                        .singleGeneralInformationControllerBanana
+                        .selectedImageFarmPath
+                        .value
+                        .toString()))),
                 SizedBox(height: 10.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value !=
+                Obx(() => singleGestionSurveysBananaController
+                            .singleGeneralInformationControllerBanana
+                            .selectedImageFarmPath
+                            .value
+                            .toString() !=
                         ''
                     ? Text(
-                        'Image Size: ${imagePickerController.selectedImageFarmSize.value}',
+                        'Image Size: ${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.selectedImageFarmSize.value.toString()}',
                         style: TextStyle(
                           fontSize: 14.0, // Taille de police
                           color: AppColors.blackWaveColor, // Couleur du texte

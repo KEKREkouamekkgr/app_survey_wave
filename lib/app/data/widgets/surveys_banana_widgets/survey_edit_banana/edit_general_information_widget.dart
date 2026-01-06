@@ -970,17 +970,19 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController
                       .ncfpslfsController,
-                  enabled: true,
                   keyboardType: TextInputType.number,
-                  inputFormatters: [
-                    FilteringTextInputFormatter.digitsOnly,
-                  ],
+                  inputFormatters: [FilteringTextInputFormatter.digitsOnly],
                   decoration: InputDecoration(
-                      labelText: 'number_of_cassava_fields'.tr,
-                      prefixIcon: Icon(FontAwesomeIcons.listNumeric),
-                      border: OutlineInputBorder(),
-                      hintText: 'number_of_cassava_fields'.tr),
+                    labelText: 'number_of_cassava_fields'.tr,
+                    prefixIcon: Icon(FontAwesomeIcons.listNumeric),
+                    border: OutlineInputBorder(),
+                  ),
                 ),
+                SizedBox(
+                  height: 25.0,
+                ),
+                Text(
+                    "${editGestionSurveysBananaController.editGeneralInformationBananaController.ncfpslfsController.text} cassava fields found"),
               ],
             ),
           ),

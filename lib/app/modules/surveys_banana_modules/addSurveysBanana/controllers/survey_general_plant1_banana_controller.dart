@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
+import '../../../../data/databases/Helpers/ImagePath/AddImagePickers/image_picker_plant01.dart';
+
 class Plant1ControllerBanana extends GetxController {
+  final ImagePickerPlant1Controller imagePickerPlant1Controller =
+      Get.put(ImagePickerPlant1Controller());
   //TODO: Implement SurveyController
   @override
   void onInit() {

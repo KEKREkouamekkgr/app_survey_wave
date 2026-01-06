@@ -3,9 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
-import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_plant01.dart';
+
 import '../../../../modules/surveys_banana_modules/singleViewGestionSurveysBanana/controllers/single_gestion_surveys_banana_controller.dart';
 
 class SinglePlant01SurveyBananaWidget extends StatelessWidget {
@@ -13,12 +12,8 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    SingleGestionSurveysBananaController
-        singleViewGestionSurveysBananaController =
+    SingleGestionSurveysBananaController singleGestionSurveysBananaController =
         Get.put(SingleGestionSurveysBananaController());
-
-    ImagePickerPlant1Controller imagePickerPlant1Controller =
-        Get.find<ImagePickerPlant1Controller>();
 
     return SingleChildScrollView(
       child: Padding(
@@ -45,7 +40,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               inputFormatters: [
                 FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
               ],
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .totalSuckerNumberPlant1Controller,
               decoration: InputDecoration(
@@ -64,7 +59,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               inputFormatters: [
                 FilteringTextInputFormatter.allow(RegExp(r'^\d*[\.,]?\d*')),
               ],
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController.surveyedSuckerPlant1Controller,
               decoration: InputDecoration(
                 labelText: 's_sucker'.tr,
@@ -90,13 +85,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("asymptomatic".tr),
                 value: "Asymptomatic = A",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionDiseaseStatePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionDiseaseState(value);
                   }
@@ -107,13 +102,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("symptomatic".tr),
                 value: "Symptomatic = S",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionDiseaseStatePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionDiseaseState(value);
                   }
@@ -136,10 +131,10 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             Obx(
               () => CheckboxListTile(
                 title: Text('No symptoms'.tr),
-                value: singleViewGestionSurveysBananaController
+                value: singleGestionSurveysBananaController
                     .singlePlant1BananaController.no_symptomsPlant1.value,
                 onChanged: (newValue) {
-                  singleViewGestionSurveysBananaController
+                  singleGestionSurveysBananaController
                       .singlePlant1BananaController
                       .toggleNoSymptomsPlant1Checkbox();
                 },
@@ -148,10 +143,10 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             Obx(
               () => CheckboxListTile(
                 title: Text('Bunching'.tr),
-                value: singleViewGestionSurveysBananaController
+                value: singleGestionSurveysBananaController
                     .singlePlant1BananaController.bunchingPlant1.value,
                 onChanged: (newValue) {
-                  singleViewGestionSurveysBananaController
+                  singleGestionSurveysBananaController
                       .singlePlant1BananaController
                       .toggleBunchingSymptomsPlant1Checkbox();
                 },
@@ -160,12 +155,12 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             Obx(
               () => CheckboxListTile(
                 title: Text('Dot-dash symptoms on leaves'.tr),
-                value: singleViewGestionSurveysBananaController
+                value: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .dotDashSymptomsOnLeavesPlant1
                     .value,
                 onChanged: (newValue) {
-                  singleViewGestionSurveysBananaController
+                  singleGestionSurveysBananaController
                       .singlePlant1BananaController
                       .toggledotDashSymptomsOnLeavesSymptomsPlant1Checkbox();
                 },
@@ -174,12 +169,12 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             Obx(
               () => CheckboxListTile(
                 title: Text('Dot-dash symptoms on petioles or pseudostem'.tr),
-                value: singleViewGestionSurveysBananaController
+                value: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .dotDashSymptomsOnPetiolesOrPseudostemPlant1Checked
                     .value,
                 onChanged: (newValue) {
-                  singleViewGestionSurveysBananaController
+                  singleGestionSurveysBananaController
                       .singlePlant1BananaController
                       .toggledotDashSymptomsOnPetiolesOrPseudostemPlant1Checkbox();
                 },
@@ -199,13 +194,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("1 = no symptoms".tr),
                 value: "1 = no symptoms",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -216,13 +211,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("2 = dark green streaks on leaf lamina".tr),
                 value: "2 = dark green streaks on leaf lamina",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -233,13 +228,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("3 = dark green streaks on the petiole".tr),
                 value: "3 = dark green streaks on the petiole",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -250,13 +245,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("4 = chlorosis of leaf margin".tr),
                 value: "4 = chlorosis of leaf margin",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -267,13 +262,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("5 = reduction in leaf size".tr),
                 value: "5 = reduction in leaf size",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -284,13 +279,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("6 = bunchy top appearance".tr),
                 value: "6 = bunchy top appearance",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSeverityScorePlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectOptionSeverityScore(value);
                   }
@@ -311,17 +306,17 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("sweet bananas".tr),
                 value: "sweet banana",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionVarietyPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectVariety(value);
                     if (value != "local variety") {
-                      singleViewGestionSurveysBananaController
+                      singleGestionSurveysBananaController
                           .singlePlant1BananaController
                           .localVarietyOtherPlant1Controller
                           .clear();
@@ -334,17 +329,17 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("banana plantain".tr),
                 value: "banana plantain",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionVarietyPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectVariety(value);
                     if (value != "local variety") {
-                      singleViewGestionSurveysBananaController
+                      singleGestionSurveysBananaController
                           .singlePlant1BananaController
                           .localVarietyOtherPlant1Controller
                           .clear();
@@ -357,13 +352,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text('Local variety'.tr),
                 value: "local variety",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionVarietyPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectVariety(value);
                     // Rien à vider ici, car c'est le champ à remplir
@@ -373,7 +368,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             Obx(
               () => Visibility(
-                visible: singleViewGestionSurveysBananaController
+                visible: singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectedOptionVarietyPlant1
                         .value ==
@@ -381,7 +376,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
                 child: Padding(
                   padding: const EdgeInsets.only(top: 8.0),
                   child: TextFormField(
-                    controller: singleViewGestionSurveysBananaController
+                    controller: singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .localVarietyOtherPlant1Controller,
                     enabled: true,
@@ -396,77 +391,39 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               ),
             ),
             SizedBox(height: 25.0),
-            Obx(() =>
-                imagePickerPlant1Controller.selectedImagePlant1Path.value == ''
-                    ? Text(
-                        'Select image from Camera/Gallery'.tr,
-                        style: TextStyle(
-                          fontSize: 16.0, // Taille de police
-                          fontWeight: FontWeight.bold, // Style en gras
-                          color: AppColors.blackWaveColor, // Couleur du texte
-                          letterSpacing: 1.1, // Espacement des lettres
-                        ),
-                      )
-                    : Image.file(File(imagePickerPlant1Controller
-                        .selectedImagePlant1Path.value))),
-            SizedBox(height: 10.0),
-            Obx(() =>
-                imagePickerPlant1Controller.selectedImagePlant1Path.value != ''
-                    ? Text(
-                        'Image Size: ${imagePickerPlant1Controller.selectedImagePlant1Size.value}',
-                        style: TextStyle(
-                          fontSize: 14.0, // Taille de police
-                          color: AppColors.blackWaveColor, // Couleur du texte
-                        ),
-                      )
-                    : SizedBox.shrink()),
-            SizedBox(height: 10.0),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                ElevatedButton.icon(
-                  onPressed: () {
-                    imagePickerPlant1Controller.getImage(ImageSource.camera);
-                  },
-                  icon: Icon(Icons.camera_alt_outlined,
-                      color: AppColors.waveGreenColor), // Icône
-                  label: Text('Camera'.tr),
-                  style: ElevatedButton.styleFrom(
-                    foregroundColor:
-                        AppColors.waveGreenColor, // Couleur de fond
-                    backgroundColor:
-                        AppColors.waveWhiteColor, // Couleur du texte
-                    padding: EdgeInsets.symmetric(
-                        horizontal: 20.0, vertical: 15.0), // Padding
-                    shape: RoundedRectangleBorder(
-                      borderRadius:
-                          BorderRadius.circular(10.0), // Bordure arrondie
+            Obx(() => singleGestionSurveysBananaController
+                        .singlePlant1BananaController
+                        .selectedImagePlant1Path
+                        .value ==
+                    ''
+                ? Text(
+                    'Select image from Camera/Gallery'.tr,
+                    style: TextStyle(
+                      fontSize: 16.0, // Taille de police
+                      fontWeight: FontWeight.bold, // Style en gras
+                      color: AppColors.blackWaveColor, // Couleur du texte
+                      letterSpacing: 1.1, // Espacement des lettres
                     ),
-                  ),
-                ),
-                ElevatedButton.icon(
-                  onPressed: () {
-                    imagePickerPlant1Controller.getImage(ImageSource.gallery);
-                  },
-                  icon: Icon(Icons.photo,
-                      color: AppColors.waveGreenColor), // Icône
-                  label: Text('gallery'.tr),
-                  style: ElevatedButton.styleFrom(
-                    foregroundColor:
-                        AppColors.waveGreenColor, // Couleur de fond
-                    backgroundColor:
-                        AppColors.waveWhiteColor, // Couleur du texte
-                    padding: EdgeInsets.symmetric(
-                        horizontal: 20.0, vertical: 15.0), // Padding
-                    shape: RoundedRectangleBorder(
-                      borderRadius:
-                          BorderRadius.circular(10.0), // Bordure arrondie
+                  )
+                : Image.file(File(singleGestionSurveysBananaController
+                    .singlePlant1BananaController
+                    .selectedImagePlant1Path
+                    .value))),
+            SizedBox(height: 10.0),
+            Obx(() => singleGestionSurveysBananaController
+                        .singlePlant1BananaController
+                        .selectedImagePlant1Path
+                        .value !=
+                    ''
+                ? Text(
+                    'Image Size: ${singleGestionSurveysBananaController.singlePlant1BananaController.selectedImagePlant1Size.value}',
+                    style: TextStyle(
+                      fontSize: 14.0, // Taille de police
+                      color: AppColors.blackWaveColor, // Couleur du texte
                     ),
-                  ),
-                ),
-              ],
-            ),
-            SizedBox(height: 30.0),
+                  )
+                : SizedBox.shrink()),
+            SizedBox(height: 10.0),
             Text(
               'aphid_numbers'.tr,
               style: TextStyle(
@@ -488,7 +445,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWinglessColoniesLeafSheathPlant1,
               enabled: true,
@@ -504,7 +461,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 20.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWingedColoniesLeafSheathPlant1,
               enabled: true,
@@ -530,7 +487,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWinglessColoniesNeckPlant1,
               enabled: true,
@@ -546,7 +503,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 20.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWingedColoniesNeckPlant1,
               enabled: true,
@@ -572,7 +529,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWinglessColoniesBaseOfPseudostemPlant1,
               enabled: true,
@@ -588,7 +545,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 20.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController
                   .numberOfWingedColoniesBaseOfPseudostemPlant1,
               enabled: true,
@@ -626,11 +583,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Present = 1".tr),
                 value: "present = 1",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionCMVPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectedCMV(value);
                   }
@@ -641,11 +598,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Absent = 0".tr),
                 value: "absent = 0",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionCMVPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectedCMV(value);
                   }
@@ -666,11 +623,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Present = 1".tr),
                 value: "present = 1",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionBSVPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectBSV(value);
                   }
@@ -681,11 +638,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Absent = 0".tr),
                 value: "absent = 0",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionBSVPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectBSV(value);
                   }
@@ -705,11 +662,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Present = 1".tr),
                 value: "present = 1",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionBXWPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectBXW(value);
                   }
@@ -720,11 +677,11 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Absent = 0".tr),
                 value: "absent = 0",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController.selectedOptionBXWPlant1.value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectBXW(value);
                   }
@@ -744,13 +701,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Present = 1".tr),
                 value: "present = 1",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSigatokaPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectSigatoka(value);
                   }
@@ -761,13 +718,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Absent = 0".tr),
                 value: "absent = 0",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionSigatokaPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectSigatoka(value);
                   }
@@ -787,13 +744,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Present = 1".tr),
                 value: "present = 1",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionFusariumWiltPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectFusariumWilt(value);
                   }
@@ -804,13 +761,13 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
               () => RadioListTile<String>(
                 title: Text("Absent = 0".tr),
                 value: "absent = 0",
-                groupValue: singleViewGestionSurveysBananaController
+                groupValue: singleGestionSurveysBananaController
                     .singlePlant1BananaController
                     .selectedOptionFusariumWiltPlant1
                     .value,
                 onChanged: (value) {
                   if (value != null) {
-                    singleViewGestionSurveysBananaController
+                    singleGestionSurveysBananaController
                         .singlePlant1BananaController
                         .selectFusariumWilt(value);
                   }
@@ -819,7 +776,7 @@ class SinglePlant01SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 20.0),
             TextFormField(
-              controller: singleViewGestionSurveysBananaController
+              controller: singleGestionSurveysBananaController
                   .singlePlant1BananaController.sampleCollectedPlant1Controller,
               enabled: true,
               decoration: InputDecoration(
