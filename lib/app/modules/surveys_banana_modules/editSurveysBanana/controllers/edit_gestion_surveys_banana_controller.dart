@@ -36,6 +36,15 @@ import '../../../../data/databases/Helpers/ImagePath/EditImagePickers/edit_image
 import '../../../../data/databases/Helpers/ImagePath/EditImagePickers/edit_image_picker_plant30.dart';
 import '../../../../data/databases/db_local_banana.dart';
 import '../../../../data/models/banana/survey_banana_model.dart';
+import 'edit_plant10_banana_controller.dart';
+import 'edit_plant2_banana_controller.dart';
+import 'edit_plant3_banana_controller.dart';
+import 'edit_plant4_banana_controller.dart';
+import 'edit_plant5_banana_controller.dart';
+import 'edit_plant6_banana_controller.dart';
+import 'edit_plant7_banana_controller.dart';
+import 'edit_plant8_banana_controller.dart';
+import 'edit_plant9_banana_controller.dart';
 
 class EditGestionSurveysBananaController extends GetxController {
   //TODO: Implement EditSurveysBananaController
@@ -45,6 +54,33 @@ class EditGestionSurveysBananaController extends GetxController {
 
   final EditPlant1BananaController editPlant1BananaController =
       Get.put(EditPlant1BananaController());
+
+  final EditPlant2BananaController editPlant2BananaController =
+      Get.put(EditPlant2BananaController());
+
+  final EditPlant3BananaController editPlant3BananaController =
+      Get.put(EditPlant3BananaController());
+
+  final EditPlant4BananaController editPlant4BananaController =
+      Get.put(EditPlant4BananaController());
+
+  final EditPlant5BananaController editPlant5BananaController =
+      Get.put(EditPlant5BananaController());
+
+  final EditPlant6BananaController editPlant6BananaController =
+      Get.put(EditPlant6BananaController());
+
+  final EditPlant7BananaController editPlant7BananaController =
+      Get.put(EditPlant7BananaController());
+
+  final EditPlant8BananaController editPlant8BananaController =
+      Get.put(EditPlant8BananaController());
+
+  final EditPlant9BananaController editPlant9BananaController =
+      Get.put(EditPlant9BananaController());
+
+  final EditPlant10BananaController editPlant10BananaController =
+      Get.put(EditPlant10BananaController());
 
   final EditImagePickerFarmController editImagePickerFarmController = Get.put(
     EditImagePickerFarmController(),
@@ -295,12 +331,12 @@ class EditGestionSurveysBananaController extends GetxController {
         editGeneralInformationBananaController.selectedOptionNorthSouth.value =
             editSurveyBanana.selectedOptionNorthSouth;
         editGeneralInformationBananaController.dlaController.text =
-            editSurveyBanana.dlaController;
+            editSurveyBanana.dlaController ?? "";
 
         editGeneralInformationBananaController.selectedOptionEastWest.value =
             editSurveyBanana.selectedOptionEastWest;
         editGeneralInformationBananaController.dloController.text =
-            editSurveyBanana.dloController;
+            editSurveyBanana.dloController ?? "";
 
         editGeneralInformationBananaController.selectedInstitution.value =
             editSurveyBanana.selectedInstitution;
@@ -421,7 +457,7 @@ class EditGestionSurveysBananaController extends GetxController {
     //   SurveyBananaModel newSurveyBanana = SurveyBananaModel(
     //       // InfoGeneral
     //       user_id:
-    //           int.parse(editGeneralInformationBananaController.userIdController.text),
+    //           int.tryParse(editGeneralInformationBananaController.userIdController.text),
     //       crop_id: 2,
     //       disease_id: 2,
     //       isSynced: false,
@@ -480,8 +516,8 @@ class EditGestionSurveysBananaController extends GetxController {
     //       selectedFieldAreaUnit: editGeneralInformationBananaController.selectedFieldAreaUnit.value,
     //       imageFarmPath: imagePickerFarmController.selectedImageFarmPath.value,
     //       //Plant 01
-    //       totalSuckerNumberPlant1Controller: int.parse(editPlant1BananaController.totalSuckerNumberPlant1Controller.text),
-    //       surveyedSuckerPlant1Controller: int.parse(editPlant1BananaController.surveyedSuckerPlant1Controller.text),
+    //       totalSuckerNumberPlant1Controller: int.tryParse(editPlant1BananaController.totalSuckerNumberPlant1Controller.text),
+    //       surveyedSuckerPlant1Controller: int.tryParse(editPlant1BananaController.surveyedSuckerPlant1Controller.text),
     //       selectedOptionDiseaseStatePlant1: editPlant1BananaController.selectedOptionDiseaseStatePlant1.value,
     //       no_symptomsPlant1: (editPlant1BananaController.no_symptomsPlant1.value).toString(),
     //       bunchingPlant1: (editPlant1BananaController.bunchingPlant1.value).toString(),
@@ -491,12 +527,12 @@ class EditGestionSurveysBananaController extends GetxController {
     //       selectedOptionVarietyPlant1: editPlant1BananaController.selectedOptionVarietyPlant1.value,
     //       localVarietyOtherPlant1Controller: editPlant1BananaController.localVarietyOtherPlant1Controller.text,
     //       selectedImagePlant1Path: imagePickerPlant1Controller.selectedImagePlant1Path.value,
-    //       numberOfWinglessColoniesLeafSheathPlant1: int.parse(editPlant1BananaController.numberOfWinglessColoniesLeafSheathPlant1.text),
-    //       numberOfWingedColoniesLeafSheathPlant1: int.parse(editPlant1BananaController.numberOfWingedColoniesLeafSheathPlant1.text),
-    //       numberOfWinglessColoniesNeckPlant1: int.parse(editPlant1BananaController.numberOfWinglessColoniesNeckPlant1.text),
-    //       numberOfWingedColoniesNeckPlant1: int.parse(editPlant1BananaController.numberOfWingedColoniesNeckPlant1.text),
-    //       numberOfWinglessColoniesBaseOfPseudostemPlant1: int.parse(editPlant1BananaController.numberOfWinglessColoniesBaseOfPseudostemPlant1.text),
-    //       numberOfWingedColoniesBaseOfPseudostemPlant1: int.parse(editPlant1BananaController.numberOfWingedColoniesBaseOfPseudostemPlant1.text),
+    //       numberOfWinglessColoniesLeafSheathPlant1: int.tryParse(editPlant1BananaController.numberOfWinglessColoniesLeafSheathPlant1.text),
+    //       numberOfWingedColoniesLeafSheathPlant1: int.tryParse(editPlant1BananaController.numberOfWingedColoniesLeafSheathPlant1.text),
+    //       numberOfWinglessColoniesNeckPlant1: int.tryParse(editPlant1BananaController.numberOfWinglessColoniesNeckPlant1.text),
+    //       numberOfWingedColoniesNeckPlant1: int.tryParse(editPlant1BananaController.numberOfWingedColoniesNeckPlant1.text),
+    //       numberOfWinglessColoniesBaseOfPseudostemPlant1: int.tryParse(editPlant1BananaController.numberOfWinglessColoniesBaseOfPseudostemPlant1.text),
+    //       numberOfWingedColoniesBaseOfPseudostemPlant1: int.tryParse(editPlant1BananaController.numberOfWingedColoniesBaseOfPseudostemPlant1.text),
     //       selectedOptionCMVPlant1: editPlant1BananaController.selectedOptionCMVPlant1.value,
     //       selectedOptionBSVPlant1: editPlant1BananaController.selectedOptionBSVPlant1.value,
     //       selectedOptionBXWPlant1: editPlant1BananaController.selectedOptionBXWPlant1.value,

@@ -4,24 +4,65 @@ import 'package:flutter/services.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
-import 'package:wave_center/app/data/databases/Helpers/ImagePath/AddImagePickers/image_picker_farm.dart';
+import 'package:wave_center/app/data/databases/Helpers/ImagePath/EditImagePickers/edit_image_picker_farm.dart';
 import '../../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
 import '../../../../utils/functions.dart';
 
-class EditGeneralInformationWidgetBanana extends StatelessWidget {
+class EditGeneralInformationWidgetBanana extends StatefulWidget {
   const EditGeneralInformationWidgetBanana({super.key});
+
+  @override
+  State<EditGeneralInformationWidgetBanana> createState() =>
+      _EditGeneralInformationWidgetBananaState();
+}
+
+class _EditGeneralInformationWidgetBananaState
+    extends State<EditGeneralInformationWidgetBanana> {
+  final FocusNode _focusNode = FocusNode();
+  final FocusNode _focusNode1 = FocusNode();
+  final FocusNode _focusNode2 = FocusNode();
+  final FocusNode _focusNode3 = FocusNode();
+  final FocusNode _focusNode4 = FocusNode();
+  final FocusNode _focusNode5 = FocusNode();
+  final FocusNode _focusNode6 = FocusNode();
+  final FocusNode _focusNode7 = FocusNode();
+  final FocusNode _focusNode8 = FocusNode();
+  final FocusNode _focusNode9 = FocusNode();
+  final FocusNode _focusNode10 = FocusNode();
+  final FocusNode _focusNode11 = FocusNode();
+  final FocusNode _focusNode12 = FocusNode();
+  final FocusNode _focusNode13 = FocusNode();
+  final FocusNode _focusNode14 = FocusNode();
+  final FocusNode _focusNode15 = FocusNode();
+
+  @override
+  void dispose() {
+    _focusNode.dispose();
+    _focusNode1.dispose();
+    _focusNode2.dispose();
+    _focusNode3.dispose();
+    _focusNode4.dispose();
+    _focusNode5.dispose();
+    _focusNode6.dispose();
+    _focusNode7.dispose();
+    _focusNode8.dispose();
+    _focusNode9.dispose();
+    _focusNode10.dispose();
+    _focusNode11.dispose();
+    _focusNode12.dispose();
+    _focusNode13.dispose();
+    _focusNode14.dispose();
+    _focusNode15.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     EditGestionSurveysBananaController editGestionSurveysBananaController =
         Get.put(EditGestionSurveysBananaController());
 
-    final ImagePickerFarmController imagePickerController =
-        Get.put(ImagePickerFarmController());
-    final FocusNode _focusNode = FocusNode();
-    final FocusNode _focusNode1 = FocusNode();
-    final FocusNode _focusNode2 = FocusNode();
-    final FocusNode _focusNode3 = FocusNode();
+    final EditImagePickerFarmController editImagePickerFarmController =
+        Get.put(EditImagePickerFarmController());
 
     return SingleChildScrollView(
       child: Column(children: [
@@ -46,6 +87,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 45.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode1);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.tmController,
                   validator: (value) {
@@ -62,7 +107,6 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                     }
                   },
                   readOnly: false, // ⬅️ faut le laisser éditable si vide
-                  focusNode: _focusNode,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   onChanged: (val) {
                     // Sauvegarde à chaque modification
@@ -83,23 +127,26 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode1,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode2);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.lfssController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
-                      return 'lead_field_empty'.tr;
+                      return 'field_empty'.tr;
                     }
                     if (value.contains('@') ||
                         value.contains('.') ||
                         value.contains('[') ||
                         value.contains(']')) {
-                      return 'lead_field_invalid'.tr;
+                      return 'field_invalid'.tr;
                     } else {
                       return null;
                     }
                   },
                   readOnly: true,
-                  focusNode: _focusNode1,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   enabled: true,
                   decoration: InputDecoration(
@@ -119,6 +166,9 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 TextFormField(
                   enabled: true,
                   focusNode: _focusNode2,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode3);
+                  },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.lfsfController,
@@ -139,6 +189,9 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 TextFormField(
                   enabled: true,
                   focusNode: _focusNode3,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode4);
+                  },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.dciController,
@@ -153,6 +206,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode4,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode5);
+                  },
                   enabled: true,
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.fnController,
@@ -168,6 +225,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => TextFormField(
+                    focusNode: _focusNode5,
+                    onFieldSubmitted: (_) {
+                      FocusScope.of(context).requestFocus(_focusNode6);
+                    },
                     readOnly: true,
                     onTap: () => Functions.selectDatePage1(context),
                     decoration: InputDecoration(
@@ -188,6 +249,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => TextFormField(
+                    focusNode: _focusNode6,
+                    onFieldSubmitted: (_) {
+                      FocusScope.of(context).requestFocus(_focusNode7);
+                    },
                     readOnly: true,
                     onTap: () => Functions.selectTimePage1(context),
                     decoration: InputDecoration(
@@ -812,7 +877,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   () => Column(
                     children: [
                       Text(
-                        'Agro-ecology zone'.tr,
+                        'Agro_ecology_zone'.tr,
                         style: TextStyle(
                           fontSize: 17.0,
                           fontWeight: FontWeight.bold,
@@ -931,6 +996,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode8,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode9);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.falGPSController,
                   enabled: true,
@@ -950,6 +1019,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode9,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode10);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.dtslfsController,
                   enabled: true,
@@ -967,6 +1040,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode10,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode11);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController
                       .ncfpslfsController,
@@ -1008,6 +1085,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode11,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode12);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController
                       .interWithinFieldController,
@@ -1020,6 +1101,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
+                  focusNode: _focusNode12,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode13);
+                  },
                   minLines: 2, // ✅ Hauteur initiale (tu peux ajuster le nombre)
                   maxLines:
                       null, // Permet au champ de texte de s'agrandir dynamiquement
@@ -1112,7 +1197,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 Text(
-                  'Production Type'.tr,
+                  'Production_type'.tr,
                   style: TextStyle(
                     fontSize: 17.0,
                     fontWeight: FontWeight.bold,
@@ -1122,7 +1207,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (intercropped)".tr),
+                    title: Text("Smallholder_Farm_(intercropped)".tr),
                     value: "Smallholder Farm (intercropped)",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
@@ -1137,7 +1222,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (monoculture)".tr),
+                    title: Text("Smallholder_Farm_(monoculture)".tr),
                     value: "Smallholder Farm (monoculture)",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
@@ -1152,7 +1237,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Home Garden (intercropped)".tr),
+                    title: Text("Home_Garden_(intercropped)".tr),
                     value: "Home Garden (intercropped)",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
@@ -1167,7 +1252,7 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Plantation/Commercial Farm (monoculture)"),
+                    title: Text("Plantation/Commercial_Farm_(monoculture)"),
                     value: "Plantation/Commercial Farm (monoculture)",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
@@ -1182,8 +1267,8 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text('Other'.tr),
-                    value: "Other",
+                    title: Text('other'.tr),
+                    value: "other",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
                         .productionType
@@ -1201,19 +1286,23 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                             .editGeneralInformationBananaController
                             .productionType
                             .value ==
-                        "Other",
+                        "other",
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
+                        focusNode: _focusNode13,
+                        onFieldSubmitted: (_) {
+                          FocusScope.of(context).requestFocus(_focusNode14);
+                        },
                         controller: editGestionSurveysBananaController
                             .editGeneralInformationBananaController
                             .otherProductionTypeController,
                         enabled: true,
                         decoration: InputDecoration(
-                          labelText: 'Other'.tr,
+                          labelText: 'other'.tr,
                           prefixIcon: Icon(FontAwesomeIcons.penToSquare),
                           border: OutlineInputBorder(),
-                          hintText: 'Other'.tr,
+                          hintText: 'other'.tr,
                         ),
                       ),
                     ),
@@ -1221,6 +1310,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
+                  focusNode: _focusNode14,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode15);
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.cropAgeController,
                   keyboardType: TextInputType.number,
@@ -1248,6 +1341,10 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  focusNode: _focusNode15,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).unfocus();
+                  },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.afsController,
                   enabled: true,
@@ -1321,10 +1418,11 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 SizedBox(height: 25.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value ==
+                Obx(() => editImagePickerFarmController
+                            .editSelectedImageFarmPath.value ==
                         ''
                     ? Text(
-                        'Select image from Camera/Gallery'.tr,
+                        'Select_image_from_Camera/Gallery'.tr,
                         style: TextStyle(
                           fontSize: 16.0, // Taille de police
                           fontWeight: FontWeight.bold, // Style en gras
@@ -1332,13 +1430,14 @@ class EditGeneralInformationWidgetBanana extends StatelessWidget {
                           letterSpacing: 1.1, // Espacement des lettres
                         ),
                       )
-                    : Image.file(File(
-                        imagePickerController.selectedImageFarmPath.value))),
+                    : Image.file(File(editImagePickerFarmController
+                        .editSelectedImageFarmPath.value))),
                 SizedBox(height: 10.0),
-                Obx(() => imagePickerController.selectedImageFarmPath.value !=
+                Obx(() => editImagePickerFarmController
+                            .editSelectedImageFarmPath.value !=
                         ''
                     ? Text(
-                        'Image Size: ${imagePickerController.selectedImageFarmSize.value}',
+                        'Image Size/Taille de l\'image: ${editImagePickerFarmController.editSelectedImageFarmSize.value}',
                         style: TextStyle(
                           fontSize: 14.0, // Taille de police
                           color: AppColors.blackWaveColor, // Couleur du texte

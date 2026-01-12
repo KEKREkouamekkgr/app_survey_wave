@@ -10,8 +10,53 @@ import '../../../../modules/surveys_banana_modules/addSurveysBanana/controllers/
 import '../../../../utils/functions.dart';
 import '../widget_banana.dart';
 
-class GeneralInformationWidgetBanana extends StatelessWidget {
+class GeneralInformationWidgetBanana extends StatefulWidget {
   const GeneralInformationWidgetBanana({super.key});
+
+  @override
+  State<GeneralInformationWidgetBanana> createState() =>
+      _GeneralInformationWidgetBananaState();
+}
+
+class _GeneralInformationWidgetBananaState
+    extends State<GeneralInformationWidgetBanana> {
+  final FocusNode _focusNode = FocusNode();
+  final FocusNode _focusNode1 = FocusNode();
+  final FocusNode _focusNode2 = FocusNode();
+  final FocusNode _focusNode3 = FocusNode();
+  final FocusNode _focusNode4 = FocusNode();
+  final FocusNode _focusNode5 = FocusNode();
+  final FocusNode _focusNode6 = FocusNode();
+  final FocusNode _focusNode7 = FocusNode();
+  final FocusNode _focusNode8 = FocusNode();
+  final FocusNode _focusNode9 = FocusNode();
+  final FocusNode _focusNode10 = FocusNode();
+  final FocusNode _focusNode11 = FocusNode();
+  final FocusNode _focusNode12 = FocusNode();
+  final FocusNode _focusNode13 = FocusNode();
+  final FocusNode _focusNode14 = FocusNode();
+  final FocusNode _focusNode15 = FocusNode();
+
+  @override
+  void dispose() {
+    _focusNode.dispose();
+    _focusNode1.dispose();
+    _focusNode2.dispose();
+    _focusNode3.dispose();
+    _focusNode4.dispose();
+    _focusNode5.dispose();
+    _focusNode6.dispose();
+    _focusNode7.dispose();
+    _focusNode8.dispose();
+    _focusNode9.dispose();
+    _focusNode10.dispose();
+    _focusNode11.dispose();
+    _focusNode12.dispose();
+    _focusNode13.dispose();
+    _focusNode14.dispose();
+    _focusNode15.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -19,22 +64,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
         Get.find<AddSurveyControllerBanana>();
     final ImagePickerFarmController imagePickerFarmController =
         Get.put(ImagePickerFarmController());
-    final FocusNode _focusNode = FocusNode();
-    final FocusNode _focusNode1 = FocusNode();
-    final FocusNode _focusNode2 = FocusNode();
-    final FocusNode _focusNode3 = FocusNode();
-    final FocusNode _focusNode4 = FocusNode();
-    final FocusNode _focusNode5 = FocusNode();
-    final FocusNode _focusNode6 = FocusNode();
-    final FocusNode _focusNode7 = FocusNode();
-    final FocusNode _focusNode8 = FocusNode();
-    final FocusNode _focusNode9 = FocusNode();
-    final FocusNode _focusNode10 = FocusNode();
-    final FocusNode _focusNode11 = FocusNode();
-    final FocusNode _focusNode12 = FocusNode();
-    final FocusNode _focusNode13 = FocusNode();
-    final FocusNode _focusNode14 = FocusNode();
-    final FocusNode _focusNode15 = FocusNode();
+
     return SingleChildScrollView(
       child: Column(children: [
         // Page 1
@@ -91,6 +121,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   hintText: 'tm'.tr,
                   prefixIcon: FontAwesomeIcons.penToSquare,
                   focusNode: _focusNode,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode1);
+                  },
                 ),
                 SizedBox(
                   height: 25.0,
@@ -103,6 +136,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   prefixIcon: FontAwesomeIcons.penToSquare,
                   readOnly: true,
                   focusNode: _focusNode1,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode2);
+                  },
                   fillColor: Colors.grey.shade300,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
@@ -123,6 +159,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 WidgetBanana.customTextFormField(
                   enabled: true,
                   focusNode: _focusNode2,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode3);
+                  },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.lfsfController,
@@ -150,6 +189,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 WidgetBanana.customTextFormField(
                   enabled: true,
                   focusNode: _focusNode3,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode4);
+                  },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dciController,
@@ -178,6 +220,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.fnController,
                   focusNode: _focusNode4,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode5);
+                  },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   labelText: 'field_number'.tr,
                   hintText: 'field_number_hint'.tr,
@@ -203,6 +248,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                   () => WidgetBanana.customTextFormField(
                     readOnly: false,
                     focusNode: _focusNode5,
+                    onFieldSubmitted: (_) {
+                      FocusScope.of(context).requestFocus(_focusNode6);
+                    },
                     controller: TextEditingController(
                       text: addSurveyControllerBanana
                           .generalInformationControllerBanana
@@ -221,6 +269,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(() => WidgetBanana.customTextFormField(
                       focusNode: _focusNode6,
+                      onFieldSubmitted: (_) {
+                        FocusScope.of(context).requestFocus(_focusNode7);
+                      },
                       controller: TextEditingController(
                         text: addSurveyControllerBanana
                             .generalInformationControllerBanana
@@ -843,6 +894,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
 
                 TextFormField(
                   focusNode: _focusNode7,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode8);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .locationVillageController,
@@ -965,6 +1019,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   focusNode: _focusNode8,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode9);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.falGPSController,
                   enabled: true,
@@ -985,6 +1042,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   focusNode: _focusNode9,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode10);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.dtslfsController,
                   enabled: true,
@@ -1003,6 +1063,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   focusNode: _focusNode10,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode11);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.ncfpslfsController,
                   enabled: true,
@@ -1042,6 +1105,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   focusNode: _focusNode11,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode12);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana
                       .interWithinFieldController,
@@ -1055,6 +1121,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 SizedBox(height: 25.0),
                 TextFormField(
                   focusNode: _focusNode12,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode13);
+                  },
                   minLines: 2, // ✅ Hauteur initiale (tu peux ajuster le nombre)
                   maxLines:
                       null, // Permet au champ de texte de s'agrandir dynamiquement
@@ -1158,7 +1227,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 Obx(
                   () => RadioListTile<String>(
                     title: Text("Smallholder_Farm_(intercropped)".tr),
-                    value: "Smallholder_Farm_(intercropped)",
+                    value: "Smallholder Farm (intercropped)",
                     groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
                         .productionType
@@ -1172,7 +1241,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (monoculture)".tr),
+                    title: Text("Smallholder_Farm_(monoculture)".tr),
                     value: "Smallholder Farm (monoculture)",
                     groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
@@ -1202,7 +1271,7 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Plantation/Commercial_Farm_(monoculture)"),
+                    title: Text("Plantation/Commercial_Farm_(monoculture)".tr),
                     value: "Plantation/Commercial Farm (monoculture)",
                     groupValue: addSurveyControllerBanana
                         .generalInformationControllerBanana
@@ -1241,6 +1310,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
                         focusNode: _focusNode13,
+                        onFieldSubmitted: (_) {
+                          FocusScope.of(context).requestFocus(_focusNode14);
+                        },
                         controller: addSurveyControllerBanana
                             .generalInformationControllerBanana
                             .otherProductionTypeController,
@@ -1258,6 +1330,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 SizedBox(height: 25.0),
                 TextFormField(
                   focusNode: _focusNode14,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).requestFocus(_focusNode15);
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.cropAgeController,
                   keyboardType: TextInputType.number,
@@ -1286,6 +1361,9 @@ class GeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 TextFormField(
                   focusNode: _focusNode15,
+                  onFieldSubmitted: (_) {
+                    FocusScope.of(context).unfocus();
+                  },
                   controller: addSurveyControllerBanana
                       .generalInformationControllerBanana.afsController,
                   enabled: true,

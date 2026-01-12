@@ -3,79 +3,130 @@ import 'package:get/get.dart';
 import 'package:wave_center/app/data/widgets/surveys_banana_widgets/survey_banana/plant01_survey_banana_widget.dart';
 import '../../../modules/surveys_banana_modules/addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/general_information_banana_widget.dart';
-import '../../widgets/surveys_banana_widgets/survey_banana/plant02_survey_banna_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant02_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/plant03_survey_banana_widget .dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/plant04_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/plant05_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant06_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant07_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant08_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant09_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant10_survey_banana_widget.dart';
 
 class SurveyPaginationBanana extends StatelessWidget {
   final AddSurveyControllerBanana addSurveyControllerBanana =
       Get.put(AddSurveyControllerBanana());
-  final GlobalKey<FormState> formKey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Form(
-        key: formKey,
-        child: Column(
-          children: [
-            Expanded(
-              child: PageView(
-                controller: addSurveyControllerBanana.pageController,
-                onPageChanged: (index) {
-                  addSurveyControllerBanana.currentPage.value = index;
-                },
-                children: [
-                  //Page 1
-                  GeneralInformationWidgetBanana(),
-                  Plant01SurveyBananaWidget(),
-                  Plant02SurveyBananaWidget(),
-                  Plant03SurveyBananaWidget(),
-                  Plant04SurveyBananaWidget(),
-                  Plant05SurveyBananaWidget(),
-                ],
-              ),
+      body: Column(
+        children: [
+          Expanded(
+            child: PageView(
+              controller: addSurveyControllerBanana.pageController,
+              onPageChanged: (index) {
+                addSurveyControllerBanana.currentPage.value = index;
+              },
+              children: [
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[0],
+                  child: GeneralInformationWidgetBanana(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[1],
+                  child: Plant01SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[2],
+                  child: Plant02SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[3],
+                  child: Plant03SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[4],
+                  child: Plant04SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[5],
+                  child: Plant05SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[6],
+                  child: Plant06SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[7],
+                  child: Plant07SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[8],
+                  child: Plant08SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[9],
+                  child: Plant09SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[10],
+                  child: Plant10SurveyBananaWidget(),
+                ),
+              ],
             ),
-            Obx(
-              () => Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  if (addSurveyControllerBanana.currentPage.value > 0)
-                    ElevatedButton(
-                      onPressed: addSurveyControllerBanana.previousPage,
-                      child: Text("previous".tr),
-                    ),
-                  if (addSurveyControllerBanana.currentPage.value <
-                      addSurveyControllerBanana.pageTotal.value)
-                    ElevatedButton(
-                      onPressed: addSurveyControllerBanana.nextPage,
-                      child: Text("next".tr),
-                    ),
-                  if (addSurveyControllerBanana.currentPage.value ==
-                      addSurveyControllerBanana.pageTotal.value)
-                    Obx(() => ElevatedButton(
-                          onPressed:
-                              addSurveyControllerBanana.isSubmitting.value
-                                  ? null
-                                  : () async {
-                                      if (formKey.currentState!.validate()) {
-                                        addSurveyControllerBanana
-                                            .isSubmitting.value = true;
-                                        await addSurveyControllerBanana
-                                            .submitForm();
-                                        addSurveyControllerBanana
-                                            .isSubmitting.value = false;
-                                      }
-                                    },
-                          child: addSurveyControllerBanana.isSubmitting.value
-                              ? CircularProgressIndicator(color: Colors.white)
-                              : Text("send".tr),
-                        ))
-                ],
-              ),
+          ),
+          Obx(
+            () => Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                // ⬅️ PREVIOUS
+                if (addSurveyControllerBanana.currentPage.value > 0)
+                  ElevatedButton(
+                    onPressed: addSurveyControllerBanana.previousPage,
+                    child: Text("previous".tr),
+                  ),
+
+                // ➡️ NEXT ou SUBMIT
+                ElevatedButton(
+                  onPressed: () {
+                    final index = addSurveyControllerBanana.currentPage.value;
+
+                    final isValid = addSurveyControllerBanana
+                            .pageFormKeys[index].currentState
+                            ?.validate() ??
+                        true;
+
+                    if (!isValid) {
+                      Get.snackbar(
+                        'Erreur',
+                        'Veuillez corriger les champs obligatoires',
+                        backgroundColor: Colors.red,
+                        colorText: Colors.white,
+                      );
+                      return;
+                    }
+
+                    // 🔚 DERNIÈRE PAGE → SUBMIT
+                    if (index == addSurveyControllerBanana.pageTotal.value) {
+                      addSurveyControllerBanana.submitForm();
+                    }
+                    // ➡️ PAGE SUIVANTE
+                    else {
+                      addSurveyControllerBanana.nextPage();
+                    }
+                  },
+                  child: Text(
+                    addSurveyControllerBanana.currentPage.value ==
+                            addSurveyControllerBanana.pageTotal.value
+                        ? "send".tr
+                        : "next".tr,
+                  ),
+                ),
+              ],
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

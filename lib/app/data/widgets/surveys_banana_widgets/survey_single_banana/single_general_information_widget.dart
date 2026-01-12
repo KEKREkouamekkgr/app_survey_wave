@@ -43,6 +43,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 45.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.tmController,
                   validator: (value) {
@@ -58,7 +59,6 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                       return null;
                     }
                   },
-                  readOnly: false, // ⬅️ faut le laisser éditable si vide
                   focusNode: _focusNode,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   onChanged: (val) {
@@ -80,22 +80,22 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.lfssController,
                   validator: (value) {
                     if (value == null || value.isEmpty) {
-                      return 'lead_field_empty'.tr;
+                      return 'field_empty'.tr;
                     }
                     if (value.contains('@') ||
                         value.contains('.') ||
                         value.contains('[') ||
                         value.contains(']')) {
-                      return 'lead_field_invalid'.tr;
+                      return 'field_invalid'.tr;
                     } else {
                       return null;
                     }
                   },
-                  readOnly: true,
                   focusNode: _focusNode1,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   enabled: true,
@@ -114,6 +114,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   enabled: true,
                   focusNode: _focusNode2,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
@@ -134,6 +135,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   enabled: true,
                   focusNode: _focusNode3,
                   autovalidateMode: AutovalidateMode.onUserInteraction,
@@ -150,6 +152,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   enabled: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.fnController,
@@ -229,6 +232,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   return Column(
                     children: [
                       TextFormField(
+                        readOnly: true,
                         controller: TextEditingController(
                             text:
                                 '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.spaGPSAutoController.value}'),
@@ -238,17 +242,16 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                           border: OutlineInputBorder(),
                           hintText: 'search_for_place_or_address'.tr,
                         ),
-                        readOnly: true, // Empêche la modification manuelle
                       ),
                       SizedBox(
                         height: 25.0,
                       ),
                       TextFormField(
+                        readOnly: true,
                         controller: TextEditingController(
                             text:
                                 '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.latGPSAutoController.value}'),
                         keyboardType: TextInputType.text,
-                        readOnly: true,
                         decoration: InputDecoration(
                             labelText: 'latitude'.tr,
                             prefixIcon:
@@ -260,10 +263,10 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                         height: 25.0,
                       ),
                       TextFormField(
+                        readOnly: true,
                         controller: TextEditingController(
                             text:
                                 '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.longGPSAutoController.value}'),
-                        readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
                             labelText: 'longitude'.tr,
@@ -276,10 +279,10 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                         height: 25.0,
                       ),
                       TextFormField(
+                        readOnly: true,
                         controller: TextEditingController(
                             text:
                                 '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.altGPSAutoController.value}'),
-                        readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
                             labelText: 'Altitude'.tr,
@@ -292,10 +295,10 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                         height: 25.0,
                       ),
                       TextFormField(
+                        readOnly: true,
                         controller: TextEditingController(
                             text:
                                 '${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.accGPSAutoController.value}'),
-                        readOnly: true,
                         keyboardType: TextInputType.number,
                         decoration: InputDecoration(
                             labelText: 'Précision'.tr,
@@ -388,6 +391,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.dlaController,
                   enabled: true,
@@ -457,6 +461,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.dloController,
                   enabled: true,
@@ -791,6 +796,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .locationVillageController,
@@ -809,7 +815,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   () => Column(
                     children: [
                       Text(
-                        'Agro-ecology zone'.tr,
+                        'Agro_ecology_zone'.tr,
                         style: TextStyle(
                           fontSize: 17.0,
                           fontWeight: FontWeight.bold,
@@ -928,6 +934,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .falGPSController,
@@ -948,6 +955,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .dtslfsController,
@@ -966,6 +974,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .ncfpslfsController,
@@ -1005,6 +1014,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .interWithinFieldController,
@@ -1017,6 +1027,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
+                  readOnly: true,
                   minLines: 2, // ✅ Hauteur initiale (tu peux ajuster le nombre)
                   maxLines:
                       null, // Permet au champ de texte de s'agrandir dynamiquement
@@ -1113,7 +1124,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 Text(
-                  'Production Type'.tr,
+                  'Production_type'.tr,
                   style: TextStyle(
                     fontSize: 17.0,
                     fontWeight: FontWeight.bold,
@@ -1123,7 +1134,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (intercropped)".tr),
+                    title: Text("Smallholder_Farm_(intercropped)".tr),
                     value: "Smallholder Farm (intercropped)",
                     groupValue: singleGestionSurveysBananaController
                         .singleGeneralInformationControllerBanana
@@ -1138,7 +1149,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Smallholder Farm (monoculture)".tr),
+                    title: Text("Smallholder_Farm_(monoculture)".tr),
                     value: "Smallholder Farm (monoculture)",
                     groupValue: singleGestionSurveysBananaController
                         .singleGeneralInformationControllerBanana
@@ -1153,7 +1164,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Home Garden (intercropped)".tr),
+                    title: Text("Home_Garden_(intercropped)".tr),
                     value: "Home Garden (intercropped)",
                     groupValue: singleGestionSurveysBananaController
                         .singleGeneralInformationControllerBanana
@@ -1168,7 +1179,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Plantation/Commercial Farm (monoculture)"),
+                    title: Text("Plantation/Commercial_Farm_(monoculture)"),
                     value: "Plantation/Commercial Farm (monoculture)",
                     groupValue: singleGestionSurveysBananaController
                         .singleGeneralInformationControllerBanana
@@ -1183,8 +1194,8 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text('Other'.tr),
-                    value: "Other",
+                    title: Text('other'.tr),
+                    value: "other",
                     groupValue: singleGestionSurveysBananaController
                         .singleGeneralInformationControllerBanana
                         .productionType
@@ -1202,19 +1213,20 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                             .singleGeneralInformationControllerBanana
                             .productionType
                             .value ==
-                        "Other",
+                        "other",
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
+                        readOnly: true,
                         controller: singleGestionSurveysBananaController
                             .singleGeneralInformationControllerBanana
                             .otherProductionTypeController,
                         enabled: true,
                         decoration: InputDecoration(
-                          labelText: 'Other'.tr,
+                          labelText: 'other'.tr,
                           prefixIcon: Icon(FontAwesomeIcons.penToSquare),
                           border: OutlineInputBorder(),
-                          hintText: 'Other'.tr,
+                          hintText: 'other'.tr,
                         ),
                       ),
                     ),
@@ -1222,6 +1234,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana
                       .cropAgeController,
@@ -1250,6 +1263,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                   height: 25.0,
                 ),
                 TextFormField(
+                  readOnly: true,
                   controller: singleGestionSurveysBananaController
                       .singleGeneralInformationControllerBanana.afsController,
                   enabled: true,
@@ -1331,7 +1345,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                             .toString() ==
                         ''
                     ? Text(
-                        'Select image from Camera/Gallery'.tr,
+                        'Select_image_from_Camera/Gallery'.tr,
                         style: TextStyle(
                           fontSize: 16.0, // Taille de police
                           fontWeight: FontWeight.bold, // Style en gras
@@ -1352,7 +1366,7 @@ class SingleGeneralInformationWidgetBanana extends StatelessWidget {
                             .toString() !=
                         ''
                     ? Text(
-                        'Image Size: ${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.selectedImageFarmSize.value.toString()}',
+                        'Image Size/Taille de l\'image: ${singleGestionSurveysBananaController.singleGeneralInformationControllerBanana.selectedImageFarmSize.value.toString()}',
                         style: TextStyle(
                           fontSize: 14.0, // Taille de police
                           color: AppColors.blackWaveColor, // Couleur du texte

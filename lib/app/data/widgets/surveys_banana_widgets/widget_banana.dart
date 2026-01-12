@@ -21,6 +21,7 @@ class WidgetBanana {
     List<TextInputFormatter>? inputFormatters,
     Color? fillColor,
     InputBorder? border,
+    ValueChanged<String>? onFieldSubmitted,
   }) {
     return TextFormField(
       controller: controller,
@@ -32,6 +33,7 @@ class WidgetBanana {
       inputFormatters: inputFormatters,
       autovalidateMode: autovalidateMode,
       validator: validator,
+      onFieldSubmitted: onFieldSubmitted,
       decoration: InputDecoration(
         labelText: labelText,
         hintText: hintText,

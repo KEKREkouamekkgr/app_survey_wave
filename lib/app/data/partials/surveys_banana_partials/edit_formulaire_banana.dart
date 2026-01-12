@@ -3,7 +3,16 @@ import 'package:get/get.dart';
 import '../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
 import '../../models/banana/survey_banana_model.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_general_information_widget.dart';
-import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant01_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant01_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant02_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant03_survey_banana_widget .dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant04_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant05_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant06_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant07_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant08_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant09_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant10_survey_banana_widget.dart';
 
 class EditViewSurveyBananaPagination extends StatelessWidget {
   final SurveyBananaModel editCurrentSurvey;
@@ -30,6 +39,24 @@ class EditViewSurveyBananaPagination extends StatelessWidget {
                   EditGeneralInformationWidgetBanana(),
                   // Page 2
                   EditPlant01SurveyBananaWidget(),
+                  // Page 3
+                  EditPlant02SurveyBananaWidget(),
+                  // Page 4
+                  EditPlant03SurveyBananaWidget(),
+                  // Page 5
+                  EditPlant04SurveyBananaWidget(),
+                  // Page 6
+                  EditPlant05SurveyBananaWidget(),
+                  // Page 7
+                  EditPlant06SurveyBananaWidget(),
+                  // Page 8
+                  EditPlant07SurveyBananaWidget(),
+                  // Page 9
+                  EditPlant08SurveyBananaWidget(),
+                  // Page 10
+                  EditPlant09SurveyBananaWidget(),
+                  // Page 11
+                  EditPlant10SurveyBananaWidget(),
                 ],
               ),
             ),

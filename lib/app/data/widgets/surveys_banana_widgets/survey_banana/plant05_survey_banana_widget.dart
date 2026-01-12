@@ -9,8 +9,40 @@ import 'package:wave_center/app/data/widgets/surveys_banana_widgets/widget_banan
 import 'package:wave_center/app/modules/surveys_banana_modules/addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 import '../../../databases/Helpers/ImagePath/AddImagePickers/image_picker_plant05.dart';
 
-class Plant05SurveyBananaWidget extends StatelessWidget {
+class Plant05SurveyBananaWidget extends StatefulWidget {
   const Plant05SurveyBananaWidget({super.key});
+
+  @override
+  State<Plant05SurveyBananaWidget> createState() =>
+      _Plant05SurveyBananaWidgetState();
+}
+
+class _Plant05SurveyBananaWidgetState extends State<Plant05SurveyBananaWidget> {
+  final FocusNode _focusNode56 = FocusNode();
+  final FocusNode _focusNode57 = FocusNode();
+  final FocusNode _focusNode58 = FocusNode();
+  final FocusNode _focusNode59 = FocusNode();
+  final FocusNode _focusNode60 = FocusNode();
+  final FocusNode _focusNode61 = FocusNode();
+  final FocusNode _focusNode62 = FocusNode();
+  final FocusNode _focusNode63 = FocusNode();
+  final FocusNode _focusNode64 = FocusNode();
+  final FocusNode _focusNode65 = FocusNode();
+
+  @override
+  void dispose() {
+    _focusNode56.dispose();
+    _focusNode57.dispose();
+    _focusNode58.dispose();
+    _focusNode59.dispose();
+    _focusNode60.dispose();
+    _focusNode61.dispose();
+    _focusNode62.dispose();
+    _focusNode63.dispose();
+    _focusNode64.dispose();
+    _focusNode65.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -26,7 +58,7 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
             Text(
-              'plant1_page2'.tr,
+              'plant5_page6'.tr,
               style: TextStyle(
                 fontSize: 22.0, // Taille de police
                 fontWeight: FontWeight.bold, // Style en gras
@@ -39,6 +71,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode56,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode57);
+              },
               controller: addSurveyControllerBanana
                   .plant5ControllerBanana.totalSuckerNumberPlant5Controller,
               labelText: 't_Sucker_number'.tr,
@@ -56,6 +92,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode57,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode58);
+              },
               controller: addSurveyControllerBanana
                   .plant5ControllerBanana.surveyedSuckerPlant5Controller,
               labelText: 's_sucker'.tr,
@@ -238,6 +278,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
                 child: Padding(
                   padding: const EdgeInsets.only(top: 8.0),
                   child: WidgetBanana.customTextFormField(
+                    focusNode: _focusNode58,
+                    onFieldSubmitted: (_) {
+                      FocusScope.of(context).requestFocus(_focusNode59);
+                    },
                     controller: addSurveyControllerBanana.plant5ControllerBanana
                         .localVarietyOtherPlant5Controller,
                     labelText: 'other'.tr,
@@ -350,6 +394,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode59,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode60);
+              },
               controller: addSurveyControllerBanana.plant5ControllerBanana
                   .numberOfWinglessColoniesLeafSheathPlant5,
               labelText: 'number_of_Wingless_Colonies'.tr,
@@ -365,6 +413,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode60,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode61);
+              },
               controller: addSurveyControllerBanana.plant5ControllerBanana
                   .numberOfWingedColoniesLeafSheathPlant5,
               labelText: 'number_of_winged_colonies'.tr,
@@ -390,6 +442,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode61,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode62);
+              },
               controller: addSurveyControllerBanana
                   .plant5ControllerBanana.numberOfWinglessColoniesNeckPlant5,
               labelText: 'number_of_Wingless_Colonies'.tr,
@@ -405,6 +461,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode62,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode63);
+              },
               controller: addSurveyControllerBanana
                   .plant5ControllerBanana.numberOfWingedColoniesNeckPlant5,
               labelText: 'number_of_winged_colonies'.tr,
@@ -430,6 +490,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode63,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode64);
+              },
               controller: addSurveyControllerBanana.plant5ControllerBanana
                   .numberOfWinglessColoniesBaseOfPseudostemPlant5,
               labelText: 'number_of_Wingless_Colonies'.tr,
@@ -445,6 +509,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode64,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode65);
+              },
               controller: addSurveyControllerBanana.plant5ControllerBanana
                   .numberOfWingedColoniesBaseOfPseudostemPlant5,
               labelText: 'number_of_winged_colonies'.tr,
@@ -597,6 +665,10 @@ class Plant05SurveyBananaWidget extends StatelessWidget {
             ),
             SizedBox(height: 20.0),
             WidgetBanana.customTextFormField(
+              focusNode: _focusNode65,
+              onFieldSubmitted: (_) {
+                FocusScope.of(context).requestFocus(_focusNode65);
+              },
               controller: addSurveyControllerBanana
                   .plant5ControllerBanana.sampleCollectedPlant5Controller,
               labelText: 'collect_sample'.tr,

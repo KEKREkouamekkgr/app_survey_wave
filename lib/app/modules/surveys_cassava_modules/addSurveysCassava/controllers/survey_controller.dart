@@ -308,16 +308,16 @@ class SurveyController extends GetxController {
     print(
         'selectedRegion : ${generalInformationController.selectedRegion.value} et selectedDistrict: ${generalInformationController.selectedDistrict.value}');
     print(
-        ' userId.text ${int.parse(generalInformationController.userIdController.text)}');
+        ' userId.text ${int.tryParse(generalInformationController.userIdController.text)}');
     print(
-        ' userId.value.text ${int.parse(generalInformationController.userIdController.value.text)}');
+        ' userId.value.text ${int.tryParse(generalInformationController.userIdController.value.text)}');
 
     // Créer un objet SurveyModel avec les valeurs du formulaire
     // print('Crop_id: ${generalInformationController.crop_id.value}');
     // print('Disease_id: ${generalInformationController.disease_id.value}');
     SurveyModel newSurvey = SurveyModel(
       // InfoGeneral
-      user_id: int.parse(generalInformationController.userIdController.text),
+      user_id: int.tryParse(generalInformationController.userIdController.text),
       crop_id: 1,
       disease_id: 1,
       isSynced: false,
