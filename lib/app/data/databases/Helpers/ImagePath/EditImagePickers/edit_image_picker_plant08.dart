@@ -10,43 +10,66 @@ class EditImagePickerPlant8Controller extends GetxController {
 
   final ImagePicker _picker = ImagePicker();
 
-
-  void getImage(ImageSource imageSource) async {
+  Future<void> getImage(ImageSource imageSource) async {
     try {
-      final XFile? pickedFile =
-          await _picker.pickImage(source: imageSource);
+      final XFile? pickedFile = await _picker.pickImage(source: imageSource);
 
-      if (pickedFile != null) {
-        final originalFile = File(pickedFile.path);
-
-        // Compression
-        final compressedFile = await FlutterImageCompress.compressAndGetFile(
-          originalFile.absolute.path,
-          '${originalFile.parent.path}/plant8_${DateTime.now().millisecondsSinceEpoch}.jpg',
-          quality: 70, // Ajuste la qualité selon tes besoins
-        );
-
-        if (compressedFile != null) {
-          editSelectedImagePlant8Path.value = compressedFile.path;
-          final compressedFileSize = File(compressedFile.path).lengthSync();
-          final sizeInMB = compressedFileSize / (1024 * 1024);
-          editSelectedImagePlant8Size.value = "${sizeInMB.toStringAsFixed(2)} MB";
-        } else {
-          editSelectedImagePlant8Path.value = originalFile.path;
-          final sizeInMB = originalFile.lengthSync() / (1024 * 1024);
-          editSelectedImagePlant8Size.value = "${sizeInMB.toStringAsFixed(2)} MB";
-        }
-      } else {
-        Get.snackbar('Erreur', 'Aucune image sélectionnée',
-            snackPosition: SnackPosition.BOTTOM,
-            backgroundColor: Colors.red,
-            colorText: Colors.white);
-      }
-    } catch (e) {
-      Get.snackbar('Erreur', 'Échec de la sélection de l’image : $e',
+      if (pickedFile == null) {
+        Get.snackbar(
+          'Erreur',
+          'Aucune image sélectionnée',
           snackPosition: SnackPosition.BOTTOM,
           backgroundColor: Colors.red,
-          colorText: Colors.white);
+          colorText: Colors.white,
+        );
+        return;
+      }
+
+      /// 🔥 1️⃣ Supprimer l’ancienne image si elle existe
+      if (editSelectedImagePlant8Path.value.isNotEmpty) {
+        final oldFile = File(editSelectedImagePlant8Path.value);
+        if (await oldFile.exists()) {
+          await oldFile.delete();
+        }
+      }
+
+      final originalFile = File(pickedFile.path);
+
+      /// 2️⃣ Compression
+      final compressedFile = await FlutterImageCompress.compressAndGetFile(
+        originalFile.absolute.path,
+        '${originalFile.parent.path}/plant8_${DateTime.now().millisecondsSinceEpoch}.jpg',
+        quality: 70,
+      );
+
+      final File finalFile =
+          compressedFile != null ? File(compressedFile.path) : originalFile;
+
+      /// 3️⃣ Mise à jour des observables
+      editSelectedImagePlant8Path.value = finalFile.path;
+
+      final sizeInMB = finalFile.lengthSync() / (1024 * 1024);
+      editSelectedImagePlant8Size.value = "${sizeInMB.toStringAsFixed(2)} MB";
+    } catch (e) {
+      Get.snackbar(
+        'Erreur',
+        'Échec de la sélection de l’image : $e',
+        snackPosition: SnackPosition.BOTTOM,
+        backgroundColor: Colors.red,
+        colorText: Colors.white,
+      );
     }
+  }
+
+  /// 🧹 Optionnel : suppression manuelle (bouton "Supprimer")
+  Future<void> clearImage() async {
+    if (editSelectedImagePlant8Path.value.isNotEmpty) {
+      final file = File(editSelectedImagePlant8Path.value);
+      if (await file.exists()) {
+        await file.delete();
+      }
+    }
+    editSelectedImagePlant8Path.value = '';
+    editSelectedImagePlant8Size.value = '';
   }
 }

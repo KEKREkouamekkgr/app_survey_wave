@@ -12,6 +12,16 @@ import '../../widgets/surveys_banana_widgets/survey_banana/plant07_survey_banana
 import '../../widgets/surveys_banana_widgets/survey_banana/plant08_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/plant09_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_banana/plant10_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant11_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant12_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant13_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant14_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant15_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant16_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant17_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant18_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant19_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_banana/plant20_survey_banana_widget.dart';
 
 class SurveyPaginationBanana extends StatelessWidget {
   final AddSurveyControllerBanana addSurveyControllerBanana =
@@ -72,6 +82,46 @@ class SurveyPaginationBanana extends StatelessWidget {
                 Form(
                   key: addSurveyControllerBanana.pageFormKeys[10],
                   child: Plant10SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[11],
+                  child: Plant11SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[12],
+                  child: Plant12SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[13],
+                  child: Plant13SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[14],
+                  child: Plant14SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[15],
+                  child: Plant15SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[16],
+                  child: Plant16SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[17],
+                  child: Plant17SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[18],
+                  child: Plant18SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[19],
+                  child: Plant19SurveyBananaWidget(),
+                ),
+                Form(
+                  key: addSurveyControllerBanana.pageFormKeys[20],
+                  child: Plant20SurveyBananaWidget(),
                 ),
               ],
             ),

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/databases/Helpers/ImagePath/EditImagePickers/edit_image_picker_farm.dart';
 import '../../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
@@ -1252,7 +1253,7 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 Obx(
                   () => RadioListTile<String>(
-                    title: Text("Plantation/Commercial_Farm_(monoculture)"),
+                    title: Text("Plantation/Commercial_Farm_(monoculture)".tr),
                     value: "Plantation/Commercial Farm (monoculture)",
                     groupValue: editGestionSurveysBananaController
                         .editGeneralInformationBananaController
@@ -1445,49 +1446,28 @@ class _EditGeneralInformationWidgetBananaState
                       )
                     : SizedBox.shrink()),
                 SizedBox(height: 10.0),
-                // Column(
-                //   mainAxisAlignment: MainAxisAlignment.center,
-                //   children: [
-                //     SizedBox(height: 25.0),
-                //     Obx(() => editGestionSurveysBananaController
-                //                 .editGeneralInformationBananaController
-                //                 .selectedImageFarmPath
-                //                 .value ==
-                //             ''
-                //         ? Text(
-                //             'Aucun Image'.tr,
-                //             style: TextStyle(
-                //               fontSize: 16.0, // Taille de police
-                //               fontWeight: FontWeight.bold, // Style en gras
-                //               color:
-                //                   AppColors.blackWaveColor, // Couleur du texte
-                //               letterSpacing: 1.1, // Espacement des lettres
-                //             ),
-                //           )
-                //         : Image.file(
-                //             File(editGestionSurveysBananaController
-                //                 .editGeneralInformationBananaController
-                //                 .selectedImageFarmPath
-                //                 .value),
-                //             fit: BoxFit.cover,
-                //           )),
-                //     SizedBox(height: 10.0),
-                //     Obx(() => editGestionSurveysBananaController
-                //                 .editGeneralInformationBananaController
-                //                 .selectedImageFarmPath
-                //                 .value !=
-                //             ''
-                //         ? Text(
-                //             'Image Size: ${editGestionSurveysBananaController.editGeneralInformationBananaController.selectedImageFarmSize.value}',
-                //             style: TextStyle(
-                //               fontSize: 14.0, // Taille de police
-                //               color:
-                //                   AppColors.blackWaveColor, // Couleur du texte
-                //             ),
-                //           )
-                //         : SizedBox.shrink())
-                //   ],
-                // )
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    ElevatedButton.icon(
+                      onPressed: () {
+                        editImagePickerFarmController
+                            .getImage(ImageSource.camera);
+                      },
+                      icon: Icon(Icons.camera_alt_outlined,
+                          color: AppColors.waveGreenColor),
+                      label: Text('Camera'.tr),
+                    ),
+                    ElevatedButton.icon(
+                      onPressed: () {
+                        editImagePickerFarmController
+                            .getImage(ImageSource.gallery);
+                      },
+                      icon: Icon(Icons.photo, color: AppColors.waveGreenColor),
+                      label: Text('gallery'.tr),
+                    ),
+                  ],
+                ),
               ],
             ),
           ),

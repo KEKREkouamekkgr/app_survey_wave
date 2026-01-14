@@ -5,7 +5,17 @@ import '../../../../data/models/banana/survey_banana_model.dart';
 import '../../../../routes/app_pages.dart';
 import 'general_information_banana_controller.dart';
 import 'survey_general_plant10_banana_controller.dart';
+import 'survey_general_plant11_banana_controller.dart';
+import 'survey_general_plant12_banana_controller.dart';
+import 'survey_general_plant13_banana_controller.dart';
+import 'survey_general_plant14_banana_controller.dart';
+import 'survey_general_plant15_banana_controller.dart';
+import 'survey_general_plant16_banana_controller.dart';
+import 'survey_general_plant17_banana_controller.dart';
+import 'survey_general_plant18_banana_controller.dart';
+import 'survey_general_plant19_banana_controller.dart';
 import 'survey_general_plant1_banana_controller.dart';
+import 'survey_general_plant20_banana_controller.dart';
 import 'survey_general_plant2_banana_controller.dart';
 import 'survey_general_plant3_banana_controller.dart';
 import 'survey_general_plant4_banana_controller.dart';
@@ -40,6 +50,26 @@ class AddSurveyControllerBanana extends GetxController {
       Get.put(Plant9ControllerBanana());
   final Plant10ControllerBanana plant10ControllerBanana =
       Get.put(Plant10ControllerBanana());
+  final Plant11ControllerBanana plant11ControllerBanana =
+      Get.put(Plant11ControllerBanana());
+  final Plant12ControllerBanana plant12ControllerBanana =
+      Get.put(Plant12ControllerBanana());
+  final Plant13ControllerBanana plant13ControllerBanana =
+      Get.put(Plant13ControllerBanana());
+  final Plant14ControllerBanana plant14ControllerBanana =
+      Get.put(Plant14ControllerBanana());
+  final Plant15ControllerBanana plant15ControllerBanana =
+      Get.put(Plant15ControllerBanana());
+  final Plant16ControllerBanana plant16ControllerBanana =
+      Get.put(Plant16ControllerBanana());
+  final Plant17ControllerBanana plant17ControllerBanana =
+      Get.put(Plant17ControllerBanana());
+  final Plant18ControllerBanana plant18ControllerBanana =
+      Get.put(Plant18ControllerBanana());
+  final Plant19ControllerBanana plant19ControllerBanana =
+      Get.put(Plant19ControllerBanana());
+  final Plant20ControllerBanana plant20ControllerBanana =
+      Get.put(Plant20ControllerBanana());
 
   @override
   void onInit() {
@@ -94,7 +124,7 @@ class AddSurveyControllerBanana extends GetxController {
 // Mes fonctions
   final PageController pageController = PageController();
   var currentPage = 0.obs;
-  var pageTotal = 10.obs;
+  var pageTotal = 20.obs;
   // var pageTotal = 30.obs;
   var isSubmitting = false.obs;
 
@@ -846,6 +876,666 @@ class AddSurveyControllerBanana extends GetxController {
           plant10ControllerBanana.selectedOptionFusariumWiltPlant10.value ?? "",
       sampleCollectedPlant10Controller:
           plant10ControllerBanana.sampleCollectedPlant10Controller.text,
+
+      //Plant 11
+      totalSuckerNumberPlant11Controller: int.tryParse(plant11ControllerBanana
+              .totalSuckerNumberPlant11Controller.text) ??
+          0,
+      surveyedSuckerPlant11Controller: int.tryParse(
+              plant11ControllerBanana.surveyedSuckerPlant11Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant11:
+          plant11ControllerBanana.selectedOptionDiseaseStatePlant11.value ?? '',
+      no_symptomsPlant11:
+          (plant11ControllerBanana.no_symptomsPlant11.value).toString(),
+      bunchingPlant11:
+          (plant11ControllerBanana.bunchingPlant11.value).toString(),
+      dotDashSymptomsOnLeavesPlant11:
+          (plant11ControllerBanana.dotDashSymptomsOnLeavesPlant11.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked:
+          (plant11ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant11:
+          plant11ControllerBanana.selectedOptionSeverityScorePlant11.value ??
+              '',
+      selectedOptionVarietyPlant11:
+          plant11ControllerBanana.selectedOptionVarietyPlant11.value ?? '',
+      localVarietyOtherPlant11Controller:
+          plant11ControllerBanana.localVarietyOtherPlant11Controller.text,
+      selectedImagePlant11Path: plant11ControllerBanana
+          .imagePickerPlant11Controller.selectedImagePlant11Path.value,
+      selectedImagePlant11Size: plant11ControllerBanana
+          .imagePickerPlant11Controller.selectedImagePlant11Size.value,
+      numberOfWinglessColoniesLeafSheathPlant11: int.tryParse(
+              plant11ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant11.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant11: int.tryParse(
+              plant11ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant11.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant11: int.tryParse(plant11ControllerBanana
+              .numberOfWinglessColoniesNeckPlant11.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant11: int.tryParse(
+              plant11ControllerBanana.numberOfWingedColoniesNeckPlant11.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant11: int.tryParse(
+              plant11ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant11.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant11: int.tryParse(
+              plant11ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant11.text) ??
+          0,
+      selectedOptionCMVPlant11:
+          plant11ControllerBanana.selectedOptionCMVPlant11.value ?? "",
+      selectedOptionBSVPlant11:
+          plant11ControllerBanana.selectedOptionBSVPlant11.value ?? "",
+      selectedOptionBXWPlant11:
+          plant11ControllerBanana.selectedOptionBXWPlant11.value ?? "",
+      selectedOptionSigatokaPlant11:
+          plant11ControllerBanana.selectedOptionSigatokaPlant11.value ?? "",
+      selectedOptionFusariumWiltPlant11:
+          plant11ControllerBanana.selectedOptionFusariumWiltPlant11.value ?? "",
+      sampleCollectedPlant11Controller:
+          plant11ControllerBanana.sampleCollectedPlant11Controller.text,
+
+      //Plant12
+      totalSuckerNumberPlant12Controller: int.tryParse(plant12ControllerBanana
+              .totalSuckerNumberPlant12Controller.text) ??
+          0,
+      surveyedSuckerPlant12Controller: int.tryParse(
+              plant12ControllerBanana.surveyedSuckerPlant12Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant12:
+          plant12ControllerBanana.selectedOptionDiseaseStatePlant12.value ?? '',
+      no_symptomsPlant12:
+          (plant12ControllerBanana.no_symptomsPlant12.value).toString(),
+      bunchingPlant12:
+          (plant12ControllerBanana.bunchingPlant12.value).toString(),
+      dotDashSymptomsOnLeavesPlant12:
+          (plant12ControllerBanana.dotDashSymptomsOnLeavesPlant12.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked:
+          (plant12ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant12:
+          plant12ControllerBanana.selectedOptionSeverityScorePlant12.value ??
+              '',
+      selectedOptionVarietyPlant12:
+          plant12ControllerBanana.selectedOptionVarietyPlant12.value ?? '',
+      localVarietyOtherPlant12Controller:
+          plant12ControllerBanana.localVarietyOtherPlant12Controller.text,
+      selectedImagePlant12Path: plant12ControllerBanana
+          .imagePickerPlant12Controller.selectedImagePlant12Path.value,
+      selectedImagePlant12Size: plant12ControllerBanana
+          .imagePickerPlant12Controller.selectedImagePlant12Size.value,
+      numberOfWinglessColoniesLeafSheathPlant12: int.tryParse(
+              plant12ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant12.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant12: int.tryParse(
+              plant12ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant12.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant12: int.tryParse(plant12ControllerBanana
+              .numberOfWinglessColoniesNeckPlant12.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant12: int.tryParse(
+              plant12ControllerBanana.numberOfWingedColoniesNeckPlant12.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant12: int.tryParse(
+              plant12ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant12.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant12: int.tryParse(
+              plant12ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant12.text) ??
+          0,
+      selectedOptionCMVPlant12:
+          plant12ControllerBanana.selectedOptionCMVPlant12.value ?? "",
+      selectedOptionBSVPlant12:
+          plant12ControllerBanana.selectedOptionBSVPlant12.value ?? "",
+      selectedOptionBXWPlant12:
+          plant12ControllerBanana.selectedOptionBXWPlant12.value ?? "",
+      selectedOptionSigatokaPlant12:
+          plant12ControllerBanana.selectedOptionSigatokaPlant12.value ?? "",
+      selectedOptionFusariumWiltPlant12:
+          plant12ControllerBanana.selectedOptionFusariumWiltPlant12.value ?? "",
+      sampleCollectedPlant12Controller:
+          plant12ControllerBanana.sampleCollectedPlant12Controller.text,
+
+      //Plant13
+      totalSuckerNumberPlant13Controller: int.tryParse(plant13ControllerBanana
+              .totalSuckerNumberPlant13Controller.text) ??
+          0,
+      surveyedSuckerPlant13Controller: int.tryParse(
+              plant13ControllerBanana.surveyedSuckerPlant13Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant13:
+          plant13ControllerBanana.selectedOptionDiseaseStatePlant13.value ?? '',
+      no_symptomsPlant13:
+          (plant13ControllerBanana.no_symptomsPlant13.value).toString(),
+      bunchingPlant13:
+          (plant13ControllerBanana.bunchingPlant13.value).toString(),
+      dotDashSymptomsOnLeavesPlant13:
+          (plant13ControllerBanana.dotDashSymptomsOnLeavesPlant13.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked:
+          (plant13ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant13:
+          plant13ControllerBanana.selectedOptionSeverityScorePlant13.value ??
+              '',
+      selectedOptionVarietyPlant13:
+          plant13ControllerBanana.selectedOptionVarietyPlant13.value ?? '',
+      localVarietyOtherPlant13Controller:
+          plant13ControllerBanana.localVarietyOtherPlant13Controller.text,
+      selectedImagePlant13Path: plant13ControllerBanana
+          .imagePickerPlant13Controller.selectedImagePlant13Path.value,
+      selectedImagePlant13Size: plant13ControllerBanana
+          .imagePickerPlant13Controller.selectedImagePlant13Size.value,
+      numberOfWinglessColoniesLeafSheathPlant13: int.tryParse(
+              plant13ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant13.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant13: int.tryParse(
+              plant13ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant13.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant13: int.tryParse(plant13ControllerBanana
+              .numberOfWinglessColoniesNeckPlant13.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant13: int.tryParse(
+              plant13ControllerBanana.numberOfWingedColoniesNeckPlant13.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant13: int.tryParse(
+              plant13ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant13.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant13: int.tryParse(
+              plant13ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant13.text) ??
+          0,
+      selectedOptionCMVPlant13:
+          plant13ControllerBanana.selectedOptionCMVPlant13.value ?? "",
+      selectedOptionBSVPlant13:
+          plant13ControllerBanana.selectedOptionBSVPlant13.value ?? "",
+      selectedOptionBXWPlant13:
+          plant13ControllerBanana.selectedOptionBXWPlant13.value ?? "",
+      selectedOptionSigatokaPlant13:
+          plant13ControllerBanana.selectedOptionSigatokaPlant13.value ?? "",
+      selectedOptionFusariumWiltPlant13:
+          plant13ControllerBanana.selectedOptionFusariumWiltPlant13.value ?? "",
+      sampleCollectedPlant13Controller:
+          plant13ControllerBanana.sampleCollectedPlant13Controller.text,
+
+      //Plant 14
+      totalSuckerNumberPlant14Controller: int.tryParse(plant14ControllerBanana
+              .totalSuckerNumberPlant14Controller.text) ??
+          0,
+      surveyedSuckerPlant14Controller: int.tryParse(
+              plant14ControllerBanana.surveyedSuckerPlant14Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant14:
+          plant14ControllerBanana.selectedOptionDiseaseStatePlant14.value ?? '',
+      no_symptomsPlant14:
+          (plant14ControllerBanana.no_symptomsPlant14.value).toString(),
+      bunchingPlant14:
+          (plant14ControllerBanana.bunchingPlant14.value).toString(),
+      dotDashSymptomsOnLeavesPlant14:
+          (plant14ControllerBanana.dotDashSymptomsOnLeavesPlant14.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked:
+          (plant14ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant14:
+          plant14ControllerBanana.selectedOptionSeverityScorePlant14.value ??
+              '',
+      selectedOptionVarietyPlant14:
+          plant14ControllerBanana.selectedOptionVarietyPlant14.value ?? '',
+      localVarietyOtherPlant14Controller:
+          plant14ControllerBanana.localVarietyOtherPlant14Controller.text,
+      selectedImagePlant14Path: plant14ControllerBanana
+          .imagePickerPlant14Controller.selectedImagePlant14Path.value,
+      selectedImagePlant14Size: plant14ControllerBanana
+          .imagePickerPlant14Controller.selectedImagePlant14Size.value,
+      numberOfWinglessColoniesLeafSheathPlant14: int.tryParse(
+              plant14ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant14.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant14: int.tryParse(
+              plant14ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant14.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant14: int.tryParse(plant14ControllerBanana
+              .numberOfWinglessColoniesNeckPlant14.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant14: int.tryParse(
+              plant14ControllerBanana.numberOfWingedColoniesNeckPlant14.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant14: int.tryParse(
+              plant14ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant14.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant14: int.tryParse(
+              plant14ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant14.text) ??
+          0,
+      selectedOptionCMVPlant14:
+          plant14ControllerBanana.selectedOptionCMVPlant14.value ?? "",
+      selectedOptionBSVPlant14:
+          plant14ControllerBanana.selectedOptionBSVPlant14.value ?? "",
+      selectedOptionBXWPlant14:
+          plant14ControllerBanana.selectedOptionBXWPlant14.value ?? "",
+      selectedOptionSigatokaPlant14:
+          plant14ControllerBanana.selectedOptionSigatokaPlant14.value ?? "",
+      selectedOptionFusariumWiltPlant14:
+          plant14ControllerBanana.selectedOptionFusariumWiltPlant14.value ?? "",
+      sampleCollectedPlant14Controller:
+          plant14ControllerBanana.sampleCollectedPlant14Controller.text,
+
+      //Plant15
+      totalSuckerNumberPlant15Controller: int.tryParse(plant15ControllerBanana
+              .totalSuckerNumberPlant15Controller.text) ??
+          0,
+      surveyedSuckerPlant15Controller: int.tryParse(
+              plant15ControllerBanana.surveyedSuckerPlant15Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant15:
+          plant15ControllerBanana.selectedOptionDiseaseStatePlant15.value ?? '',
+      no_symptomsPlant15:
+          (plant15ControllerBanana.no_symptomsPlant15.value).toString(),
+      bunchingPlant15:
+          (plant15ControllerBanana.bunchingPlant15.value).toString(),
+      dotDashSymptomsOnLeavesPlant15:
+          (plant15ControllerBanana.dotDashSymptomsOnLeavesPlant15.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked:
+          (plant15ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant15:
+          plant15ControllerBanana.selectedOptionSeverityScorePlant15.value ??
+              '',
+      selectedOptionVarietyPlant15:
+          plant15ControllerBanana.selectedOptionVarietyPlant15.value ?? '',
+      localVarietyOtherPlant15Controller:
+          plant15ControllerBanana.localVarietyOtherPlant15Controller.text,
+      selectedImagePlant15Path: plant15ControllerBanana
+          .imagePickerPlant15Controller.selectedImagePlant15Path.value,
+      selectedImagePlant15Size: plant15ControllerBanana
+          .imagePickerPlant15Controller.selectedImagePlant15Size.value,
+      numberOfWinglessColoniesLeafSheathPlant15: int.tryParse(
+              plant15ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant15.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant15: int.tryParse(
+              plant15ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant15.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant15: int.tryParse(plant15ControllerBanana
+              .numberOfWinglessColoniesNeckPlant15.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant15: int.tryParse(
+              plant15ControllerBanana.numberOfWingedColoniesNeckPlant15.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant15: int.tryParse(
+              plant15ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant15.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant15: int.tryParse(
+              plant15ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant15.text) ??
+          0,
+      selectedOptionCMVPlant15:
+          plant15ControllerBanana.selectedOptionCMVPlant15.value ?? "",
+      selectedOptionBSVPlant15:
+          plant15ControllerBanana.selectedOptionBSVPlant15.value ?? "",
+      selectedOptionBXWPlant15:
+          plant15ControllerBanana.selectedOptionBXWPlant15.value ?? "",
+      selectedOptionSigatokaPlant15:
+          plant15ControllerBanana.selectedOptionSigatokaPlant15.value ?? "",
+      selectedOptionFusariumWiltPlant15:
+          plant15ControllerBanana.selectedOptionFusariumWiltPlant15.value ?? "",
+      sampleCollectedPlant15Controller:
+          plant15ControllerBanana.sampleCollectedPlant15Controller.text,
+
+      //Plant16
+      totalSuckerNumberPlant16Controller: int.tryParse(plant16ControllerBanana
+              .totalSuckerNumberPlant16Controller.text) ??
+          0,
+      surveyedSuckerPlant16Controller: int.tryParse(
+              plant16ControllerBanana.surveyedSuckerPlant16Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant16:
+          plant16ControllerBanana.selectedOptionDiseaseStatePlant16.value ?? '',
+      no_symptomsPlant16:
+          (plant16ControllerBanana.no_symptomsPlant16.value).toString(),
+      bunchingPlant16:
+          (plant16ControllerBanana.bunchingPlant16.value).toString(),
+      dotDashSymptomsOnLeavesPlant16:
+          (plant16ControllerBanana.dotDashSymptomsOnLeavesPlant16.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked:
+          (plant16ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant16:
+          plant16ControllerBanana.selectedOptionSeverityScorePlant16.value ??
+              '',
+      selectedOptionVarietyPlant16:
+          plant16ControllerBanana.selectedOptionVarietyPlant16.value ?? '',
+      localVarietyOtherPlant16Controller:
+          plant16ControllerBanana.localVarietyOtherPlant16Controller.text,
+      selectedImagePlant16Path: plant16ControllerBanana
+          .imagePickerPlant16Controller.selectedImagePlant16Path.value,
+      selectedImagePlant16Size: plant16ControllerBanana
+          .imagePickerPlant16Controller.selectedImagePlant16Size.value,
+      numberOfWinglessColoniesLeafSheathPlant16: int.tryParse(
+              plant16ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant16.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant16: int.tryParse(
+              plant16ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant16.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant16: int.tryParse(plant16ControllerBanana
+              .numberOfWinglessColoniesNeckPlant16.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant16: int.tryParse(
+              plant16ControllerBanana.numberOfWingedColoniesNeckPlant16.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant16: int.tryParse(
+              plant16ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant16.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant16: int.tryParse(
+              plant16ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant16.text) ??
+          0,
+      selectedOptionCMVPlant16:
+          plant16ControllerBanana.selectedOptionCMVPlant16.value ?? "",
+      selectedOptionBSVPlant16:
+          plant16ControllerBanana.selectedOptionBSVPlant16.value ?? "",
+      selectedOptionBXWPlant16:
+          plant16ControllerBanana.selectedOptionBXWPlant16.value ?? "",
+      selectedOptionSigatokaPlant16:
+          plant16ControllerBanana.selectedOptionSigatokaPlant16.value ?? "",
+      selectedOptionFusariumWiltPlant16:
+          plant16ControllerBanana.selectedOptionFusariumWiltPlant16.value ?? "",
+      sampleCollectedPlant16Controller:
+          plant16ControllerBanana.sampleCollectedPlant16Controller.text,
+
+      //Plant17
+      totalSuckerNumberPlant17Controller: int.tryParse(plant17ControllerBanana
+              .totalSuckerNumberPlant17Controller.text) ??
+          0,
+      surveyedSuckerPlant17Controller: int.tryParse(
+              plant17ControllerBanana.surveyedSuckerPlant17Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant17:
+          plant17ControllerBanana.selectedOptionDiseaseStatePlant17.value ?? '',
+      no_symptomsPlant17:
+          (plant17ControllerBanana.no_symptomsPlant17.value).toString(),
+      bunchingPlant17:
+          (plant17ControllerBanana.bunchingPlant17.value).toString(),
+      dotDashSymptomsOnLeavesPlant17:
+          (plant17ControllerBanana.dotDashSymptomsOnLeavesPlant17.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked:
+          (plant17ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant17:
+          plant17ControllerBanana.selectedOptionSeverityScorePlant17.value ??
+              '',
+      selectedOptionVarietyPlant17:
+          plant17ControllerBanana.selectedOptionVarietyPlant17.value ?? '',
+      localVarietyOtherPlant17Controller:
+          plant17ControllerBanana.localVarietyOtherPlant17Controller.text,
+      selectedImagePlant17Path: plant17ControllerBanana
+          .imagePickerPlant17Controller.selectedImagePlant17Path.value,
+      selectedImagePlant17Size: plant17ControllerBanana
+          .imagePickerPlant17Controller.selectedImagePlant17Size.value,
+      numberOfWinglessColoniesLeafSheathPlant17: int.tryParse(
+              plant17ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant17.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant17: int.tryParse(
+              plant17ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant17.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant17: int.tryParse(plant17ControllerBanana
+              .numberOfWinglessColoniesNeckPlant17.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant17: int.tryParse(
+              plant17ControllerBanana.numberOfWingedColoniesNeckPlant17.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant17: int.tryParse(
+              plant17ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant17.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant17: int.tryParse(
+              plant17ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant17.text) ??
+          0,
+      selectedOptionCMVPlant17:
+          plant17ControllerBanana.selectedOptionCMVPlant17.value ?? "",
+      selectedOptionBSVPlant17:
+          plant17ControllerBanana.selectedOptionBSVPlant17.value ?? "",
+      selectedOptionBXWPlant17:
+          plant17ControllerBanana.selectedOptionBXWPlant17.value ?? "",
+      selectedOptionSigatokaPlant17:
+          plant17ControllerBanana.selectedOptionSigatokaPlant17.value ?? "",
+      selectedOptionFusariumWiltPlant17:
+          plant17ControllerBanana.selectedOptionFusariumWiltPlant17.value ?? "",
+      sampleCollectedPlant17Controller:
+          plant17ControllerBanana.sampleCollectedPlant17Controller.text,
+
+      //Plant18
+      totalSuckerNumberPlant18Controller: int.tryParse(plant18ControllerBanana
+              .totalSuckerNumberPlant18Controller.text) ??
+          0,
+      surveyedSuckerPlant18Controller: int.tryParse(
+              plant18ControllerBanana.surveyedSuckerPlant18Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant18:
+          plant18ControllerBanana.selectedOptionDiseaseStatePlant18.value ?? '',
+      no_symptomsPlant18:
+          (plant18ControllerBanana.no_symptomsPlant18.value).toString(),
+      bunchingPlant18:
+          (plant18ControllerBanana.bunchingPlant18.value).toString(),
+      dotDashSymptomsOnLeavesPlant18:
+          (plant18ControllerBanana.dotDashSymptomsOnLeavesPlant18.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked:
+          (plant18ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant18:
+          plant18ControllerBanana.selectedOptionSeverityScorePlant18.value ??
+              '',
+      selectedOptionVarietyPlant18:
+          plant18ControllerBanana.selectedOptionVarietyPlant18.value ?? '',
+      localVarietyOtherPlant18Controller:
+          plant18ControllerBanana.localVarietyOtherPlant18Controller.text,
+      selectedImagePlant18Path: plant18ControllerBanana
+          .imagePickerPlant18Controller.selectedImagePlant18Path.value,
+      selectedImagePlant18Size: plant18ControllerBanana
+          .imagePickerPlant18Controller.selectedImagePlant18Size.value,
+      numberOfWinglessColoniesLeafSheathPlant18: int.tryParse(
+              plant18ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant18.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant18: int.tryParse(
+              plant18ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant18.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant18: int.tryParse(plant18ControllerBanana
+              .numberOfWinglessColoniesNeckPlant18.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant18: int.tryParse(
+              plant18ControllerBanana.numberOfWingedColoniesNeckPlant18.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant18: int.tryParse(
+              plant18ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant18.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant18: int.tryParse(
+              plant18ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant18.text) ??
+          0,
+      selectedOptionCMVPlant18:
+          plant18ControllerBanana.selectedOptionCMVPlant18.value ?? "",
+      selectedOptionBSVPlant18:
+          plant18ControllerBanana.selectedOptionBSVPlant18.value ?? "",
+      selectedOptionBXWPlant18:
+          plant18ControllerBanana.selectedOptionBXWPlant18.value ?? "",
+      selectedOptionSigatokaPlant18:
+          plant18ControllerBanana.selectedOptionSigatokaPlant18.value ?? "",
+      selectedOptionFusariumWiltPlant18:
+          plant18ControllerBanana.selectedOptionFusariumWiltPlant18.value ?? "",
+      sampleCollectedPlant18Controller:
+          plant18ControllerBanana.sampleCollectedPlant18Controller.text,
+
+      //Plant19
+      totalSuckerNumberPlant19Controller: int.tryParse(plant19ControllerBanana
+              .totalSuckerNumberPlant19Controller.text) ??
+          0,
+      surveyedSuckerPlant19Controller: int.tryParse(
+              plant19ControllerBanana.surveyedSuckerPlant19Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant19:
+          plant19ControllerBanana.selectedOptionDiseaseStatePlant19.value ?? '',
+      no_symptomsPlant19:
+          (plant19ControllerBanana.no_symptomsPlant19.value).toString(),
+      bunchingPlant19:
+          (plant19ControllerBanana.bunchingPlant19.value).toString(),
+      dotDashSymptomsOnLeavesPlant19:
+          (plant19ControllerBanana.dotDashSymptomsOnLeavesPlant19.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked:
+          (plant19ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant19:
+          plant19ControllerBanana.selectedOptionSeverityScorePlant19.value ??
+              '',
+      selectedOptionVarietyPlant19:
+          plant19ControllerBanana.selectedOptionVarietyPlant19.value ?? '',
+      localVarietyOtherPlant19Controller:
+          plant19ControllerBanana.localVarietyOtherPlant19Controller.text,
+      selectedImagePlant19Path: plant19ControllerBanana
+          .imagePickerPlant19Controller.selectedImagePlant19Path.value,
+      selectedImagePlant19Size: plant19ControllerBanana
+          .imagePickerPlant19Controller.selectedImagePlant19Size.value,
+      numberOfWinglessColoniesLeafSheathPlant19: int.tryParse(
+              plant19ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant19.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant19: int.tryParse(
+              plant19ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant19.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant19: int.tryParse(plant19ControllerBanana
+              .numberOfWinglessColoniesNeckPlant19.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant19: int.tryParse(
+              plant19ControllerBanana.numberOfWingedColoniesNeckPlant19.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant19: int.tryParse(
+              plant19ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant19.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant19: int.tryParse(
+              plant19ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant19.text) ??
+          0,
+      selectedOptionCMVPlant19:
+          plant19ControllerBanana.selectedOptionCMVPlant19.value ?? "",
+      selectedOptionBSVPlant19:
+          plant19ControllerBanana.selectedOptionBSVPlant19.value ?? "",
+      selectedOptionBXWPlant19:
+          plant19ControllerBanana.selectedOptionBXWPlant19.value ?? "",
+      selectedOptionSigatokaPlant19:
+          plant19ControllerBanana.selectedOptionSigatokaPlant19.value ?? "",
+      selectedOptionFusariumWiltPlant19:
+          plant19ControllerBanana.selectedOptionFusariumWiltPlant19.value ?? "",
+      sampleCollectedPlant19Controller:
+          plant19ControllerBanana.sampleCollectedPlant19Controller.text,
+
+      //Plant20
+      totalSuckerNumberPlant20Controller: int.tryParse(plant20ControllerBanana
+              .totalSuckerNumberPlant20Controller.text) ??
+          0,
+      surveyedSuckerPlant20Controller: int.tryParse(
+              plant20ControllerBanana.surveyedSuckerPlant20Controller.text) ??
+          0,
+      selectedOptionDiseaseStatePlant20:
+          plant20ControllerBanana.selectedOptionDiseaseStatePlant20.value ?? '',
+      no_symptomsPlant20:
+          (plant20ControllerBanana.no_symptomsPlant20.value).toString(),
+      bunchingPlant20:
+          (plant20ControllerBanana.bunchingPlant20.value).toString(),
+      dotDashSymptomsOnLeavesPlant20:
+          (plant20ControllerBanana.dotDashSymptomsOnLeavesPlant20.value)
+              .toString(),
+      dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked:
+          (plant20ControllerBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked.value)
+              .toString(),
+      selectedOptionSeverityScorePlant20:
+          plant20ControllerBanana.selectedOptionSeverityScorePlant20.value ??
+              '',
+      selectedOptionVarietyPlant20:
+          plant20ControllerBanana.selectedOptionVarietyPlant20.value ?? '',
+      localVarietyOtherPlant20Controller:
+          plant20ControllerBanana.localVarietyOtherPlant20Controller.text,
+      selectedImagePlant20Path: plant20ControllerBanana
+          .imagePickerPlant20Controller.selectedImagePlant20Path.value,
+      selectedImagePlant20Size: plant20ControllerBanana
+          .imagePickerPlant20Controller.selectedImagePlant20Size.value,
+      numberOfWinglessColoniesLeafSheathPlant20: int.tryParse(
+              plant20ControllerBanana
+                  .numberOfWinglessColoniesLeafSheathPlant20.text) ??
+          0,
+      numberOfWingedColoniesLeafSheathPlant20: int.tryParse(
+              plant20ControllerBanana
+                  .numberOfWingedColoniesLeafSheathPlant20.text) ??
+          0,
+      numberOfWinglessColoniesNeckPlant20: int.tryParse(plant20ControllerBanana
+              .numberOfWinglessColoniesNeckPlant20.text) ??
+          0,
+      numberOfWingedColoniesNeckPlant20: int.tryParse(
+              plant20ControllerBanana.numberOfWingedColoniesNeckPlant20.text) ??
+          0,
+      numberOfWinglessColoniesBaseOfPseudostemPlant20: int.tryParse(
+              plant20ControllerBanana
+                  .numberOfWinglessColoniesBaseOfPseudostemPlant20.text) ??
+          0,
+      numberOfWingedColoniesBaseOfPseudostemPlant20: int.tryParse(
+              plant20ControllerBanana
+                  .numberOfWingedColoniesBaseOfPseudostemPlant20.text) ??
+          0,
+      selectedOptionCMVPlant20:
+          plant20ControllerBanana.selectedOptionCMVPlant20.value ?? "",
+      selectedOptionBSVPlant20:
+          plant20ControllerBanana.selectedOptionBSVPlant20.value ?? "",
+      selectedOptionBXWPlant20:
+          plant20ControllerBanana.selectedOptionBXWPlant20.value ?? "",
+      selectedOptionSigatokaPlant20:
+          plant20ControllerBanana.selectedOptionSigatokaPlant20.value ?? "",
+      selectedOptionFusariumWiltPlant20:
+          plant20ControllerBanana.selectedOptionFusariumWiltPlant20.value ?? "",
+      sampleCollectedPlant20Controller:
+          plant20ControllerBanana.sampleCollectedPlant20Controller.text,
     );
 
     print('****************************************');

@@ -315,32 +315,38 @@ class _EditPlant01SurveyBananaWidgetState
               ),
             ),
             SizedBox(height: 25.0),
-            Obx(() => editImagePickerPlant1Controller
-                        .editSelectedImagePlant1Path.value ==
-                    ''
-                ? Text(
-                    'Select_image_from_Camera/Gallery'.tr,
-                    style: TextStyle(
-                      fontSize: 16.0, // Taille de police
-                      fontWeight: FontWeight.bold, // Style en gras
-                      color: AppColors.blackWaveColor, // Couleur du texte
-                      letterSpacing: 1.1, // Espacement des lettres
+            Obx(
+              () => editImagePickerPlant1Controller
+                          .editSelectedImagePlant1Path.value ==
+                      ''
+                  ? Text(
+                      'Select_image_from_Camera/Gallery'.tr,
+                      style: TextStyle(
+                        fontSize: 16.0,
+                        fontWeight: FontWeight.bold,
+                        color: AppColors.blackWaveColor,
+                        letterSpacing: 1.1,
+                      ),
+                    )
+                  : Image.file(
+                      File(editImagePickerPlant1Controller
+                          .editSelectedImagePlant1Path.value),
                     ),
-                  )
-                : Image.file(File(editImagePickerPlant1Controller
-                    .editSelectedImagePlant1Path.value))),
+            ),
             SizedBox(height: 10.0),
-            Obx(() => editImagePickerPlant1Controller
-                        .editSelectedImagePlant1Path.value !=
-                    ''
-                ? Text(
-                    'Image Size/Taille de l\'image: ${editImagePickerPlant1Controller.editSelectedImagePlant1Size.value}',
-                    style: TextStyle(
-                      fontSize: 14.0, // Taille de police
-                      color: AppColors.blackWaveColor, // Couleur du texte
-                    ),
-                  )
-                : SizedBox.shrink()),
+            Obx(
+              () => editImagePickerPlant1Controller
+                          .editSelectedImagePlant1Path.value !=
+                      ''
+                  ? Text(
+                      'Image Size/Taille de l\'image: ${editImagePickerPlant1Controller.editSelectedImagePlant1Size.value}',
+                      style: TextStyle(
+                        fontSize: 14.0,
+                        color: AppColors.blackWaveColor,
+                      ),
+                    )
+                  : SizedBox.shrink(),
+            ),
             SizedBox(height: 10.0),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -351,41 +357,16 @@ class _EditPlant01SurveyBananaWidgetState
                         .getImage(ImageSource.camera);
                   },
                   icon: Icon(Icons.camera_alt_outlined,
-                      color: AppColors.waveGreenColor), // Icône
+                      color: AppColors.waveGreenColor),
                   label: Text('Camera'.tr),
-                  style: ElevatedButton.styleFrom(
-                    foregroundColor:
-                        AppColors.waveGreenColor, // Couleur de fond
-                    backgroundColor:
-                        AppColors.waveWhiteColor, // Couleur du texte
-                    padding: EdgeInsets.symmetric(
-                        horizontal: 20.0, vertical: 15.0), // Padding
-                    shape: RoundedRectangleBorder(
-                      borderRadius:
-                          BorderRadius.circular(10.0), // Bordure arrondie
-                    ),
-                  ),
                 ),
                 ElevatedButton.icon(
                   onPressed: () {
                     editImagePickerPlant1Controller
                         .getImage(ImageSource.gallery);
                   },
-                  icon: Icon(Icons.photo,
-                      color: AppColors.waveGreenColor), // Icône
+                  icon: Icon(Icons.photo, color: AppColors.waveGreenColor),
                   label: Text('gallery'.tr),
-                  style: ElevatedButton.styleFrom(
-                    foregroundColor:
-                        AppColors.waveGreenColor, // Couleur de fond
-                    backgroundColor:
-                        AppColors.waveWhiteColor, // Couleur du texte
-                    padding: EdgeInsets.symmetric(
-                        horizontal: 20.0, vertical: 15.0), // Padding
-                    shape: RoundedRectangleBorder(
-                      borderRadius:
-                          BorderRadius.circular(10.0), // Bordure arrondie
-                    ),
-                  ),
                 ),
               ],
             ),

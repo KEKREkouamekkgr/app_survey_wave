@@ -302,6 +302,266 @@ class SurveyBananaModel {
   String selectedOptionSigatokaPlant10;
   String selectedOptionFusariumWiltPlant10;
   String sampleCollectedPlant10Controller;
+
+  //Plant11
+  int totalSuckerNumberPlant11Controller;
+  int surveyedSuckerPlant11Controller;
+  String selectedOptionDiseaseStatePlant11;
+  String no_symptomsPlant11;
+  String bunchingPlant11;
+  String dotDashSymptomsOnLeavesPlant11;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked;
+  String selectedOptionSeverityScorePlant11;
+  String selectedOptionVarietyPlant11;
+  String localVarietyOtherPlant11Controller;
+  String selectedImagePlant11Path;
+  String selectedImagePlant11Size;
+  int numberOfWinglessColoniesLeafSheathPlant11;
+  int numberOfWingedColoniesLeafSheathPlant11;
+  int numberOfWinglessColoniesNeckPlant11;
+  int numberOfWingedColoniesNeckPlant11;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant11;
+  int numberOfWingedColoniesBaseOfPseudostemPlant11;
+  String selectedOptionCMVPlant11;
+  String selectedOptionBSVPlant11;
+  String selectedOptionBXWPlant11;
+  String selectedOptionSigatokaPlant11;
+  String selectedOptionFusariumWiltPlant11;
+  String sampleCollectedPlant11Controller;
+
+  //Plant12
+  int totalSuckerNumberPlant12Controller;
+  int surveyedSuckerPlant12Controller;
+  String selectedOptionDiseaseStatePlant12;
+  String no_symptomsPlant12;
+  String bunchingPlant12;
+  String dotDashSymptomsOnLeavesPlant12;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked;
+  String selectedOptionSeverityScorePlant12;
+  String selectedOptionVarietyPlant12;
+  String localVarietyOtherPlant12Controller;
+  String selectedImagePlant12Path;
+  String selectedImagePlant12Size;
+  int numberOfWinglessColoniesLeafSheathPlant12;
+  int numberOfWingedColoniesLeafSheathPlant12;
+  int numberOfWinglessColoniesNeckPlant12;
+  int numberOfWingedColoniesNeckPlant12;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant12;
+  int numberOfWingedColoniesBaseOfPseudostemPlant12;
+  String selectedOptionCMVPlant12;
+  String selectedOptionBSVPlant12;
+  String selectedOptionBXWPlant12;
+  String selectedOptionSigatokaPlant12;
+  String selectedOptionFusariumWiltPlant12;
+  String sampleCollectedPlant12Controller;
+
+  //Plant13
+  int totalSuckerNumberPlant13Controller;
+  int surveyedSuckerPlant13Controller;
+  String selectedOptionDiseaseStatePlant13;
+  String no_symptomsPlant13;
+  String bunchingPlant13;
+  String dotDashSymptomsOnLeavesPlant13;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked;
+  String selectedOptionSeverityScorePlant13;
+  String selectedOptionVarietyPlant13;
+  String localVarietyOtherPlant13Controller;
+  String selectedImagePlant13Path;
+  String selectedImagePlant13Size;
+  int numberOfWinglessColoniesLeafSheathPlant13;
+  int numberOfWingedColoniesLeafSheathPlant13;
+  int numberOfWinglessColoniesNeckPlant13;
+  int numberOfWingedColoniesNeckPlant13;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant13;
+  int numberOfWingedColoniesBaseOfPseudostemPlant13;
+  String selectedOptionCMVPlant13;
+  String selectedOptionBSVPlant13;
+  String selectedOptionBXWPlant13;
+  String selectedOptionSigatokaPlant13;
+  String selectedOptionFusariumWiltPlant13;
+  String sampleCollectedPlant13Controller;
+
+  //Plant14
+  int totalSuckerNumberPlant14Controller;
+  int surveyedSuckerPlant14Controller;
+  String selectedOptionDiseaseStatePlant14;
+  String no_symptomsPlant14;
+  String bunchingPlant14;
+  String dotDashSymptomsOnLeavesPlant14;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked;
+  String selectedOptionSeverityScorePlant14;
+  String selectedOptionVarietyPlant14;
+  String localVarietyOtherPlant14Controller;
+  String selectedImagePlant14Path;
+  String selectedImagePlant14Size;
+  int numberOfWinglessColoniesLeafSheathPlant14;
+  int numberOfWingedColoniesLeafSheathPlant14;
+  int numberOfWinglessColoniesNeckPlant14;
+  int numberOfWingedColoniesNeckPlant14;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant14;
+  int numberOfWingedColoniesBaseOfPseudostemPlant14;
+  String selectedOptionCMVPlant14;
+  String selectedOptionBSVPlant14;
+  String selectedOptionBXWPlant14;
+  String selectedOptionSigatokaPlant14;
+  String selectedOptionFusariumWiltPlant14;
+  String sampleCollectedPlant14Controller;
+
+  //Plant15
+  int totalSuckerNumberPlant15Controller;
+  int surveyedSuckerPlant15Controller;
+  String selectedOptionDiseaseStatePlant15;
+  String no_symptomsPlant15;
+  String bunchingPlant15;
+  String dotDashSymptomsOnLeavesPlant15;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked;
+  String selectedOptionSeverityScorePlant15;
+  String selectedOptionVarietyPlant15;
+  String localVarietyOtherPlant15Controller;
+  String selectedImagePlant15Path;
+  String selectedImagePlant15Size;
+  int numberOfWinglessColoniesLeafSheathPlant15;
+  int numberOfWingedColoniesLeafSheathPlant15;
+  int numberOfWinglessColoniesNeckPlant15;
+  int numberOfWingedColoniesNeckPlant15;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant15;
+  int numberOfWingedColoniesBaseOfPseudostemPlant15;
+  String selectedOptionCMVPlant15;
+  String selectedOptionBSVPlant15;
+  String selectedOptionBXWPlant15;
+  String selectedOptionSigatokaPlant15;
+  String selectedOptionFusariumWiltPlant15;
+  String sampleCollectedPlant15Controller;
+
+  //Plant16
+  int totalSuckerNumberPlant16Controller;
+  int surveyedSuckerPlant16Controller;
+  String selectedOptionDiseaseStatePlant16;
+  String no_symptomsPlant16;
+  String bunchingPlant16;
+  String dotDashSymptomsOnLeavesPlant16;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked;
+  String selectedOptionSeverityScorePlant16;
+  String selectedOptionVarietyPlant16;
+  String localVarietyOtherPlant16Controller;
+  String selectedImagePlant16Path;
+  String selectedImagePlant16Size;
+  int numberOfWinglessColoniesLeafSheathPlant16;
+  int numberOfWingedColoniesLeafSheathPlant16;
+  int numberOfWinglessColoniesNeckPlant16;
+  int numberOfWingedColoniesNeckPlant16;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant16;
+  int numberOfWingedColoniesBaseOfPseudostemPlant16;
+  String selectedOptionCMVPlant16;
+  String selectedOptionBSVPlant16;
+  String selectedOptionBXWPlant16;
+  String selectedOptionSigatokaPlant16;
+  String selectedOptionFusariumWiltPlant16;
+  String sampleCollectedPlant16Controller;
+
+  //Plant17
+  int totalSuckerNumberPlant17Controller;
+  int surveyedSuckerPlant17Controller;
+  String selectedOptionDiseaseStatePlant17;
+  String no_symptomsPlant17;
+  String bunchingPlant17;
+  String dotDashSymptomsOnLeavesPlant17;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked;
+  String selectedOptionSeverityScorePlant17;
+  String selectedOptionVarietyPlant17;
+  String localVarietyOtherPlant17Controller;
+  String selectedImagePlant17Path;
+  String selectedImagePlant17Size;
+  int numberOfWinglessColoniesLeafSheathPlant17;
+  int numberOfWingedColoniesLeafSheathPlant17;
+  int numberOfWinglessColoniesNeckPlant17;
+  int numberOfWingedColoniesNeckPlant17;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant17;
+  int numberOfWingedColoniesBaseOfPseudostemPlant17;
+  String selectedOptionCMVPlant17;
+  String selectedOptionBSVPlant17;
+  String selectedOptionBXWPlant17;
+  String selectedOptionSigatokaPlant17;
+  String selectedOptionFusariumWiltPlant17;
+  String sampleCollectedPlant17Controller;
+
+  //Plant18
+  int totalSuckerNumberPlant18Controller;
+  int surveyedSuckerPlant18Controller;
+  String selectedOptionDiseaseStatePlant18;
+  String no_symptomsPlant18;
+  String bunchingPlant18;
+  String dotDashSymptomsOnLeavesPlant18;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked;
+  String selectedOptionSeverityScorePlant18;
+  String selectedOptionVarietyPlant18;
+  String localVarietyOtherPlant18Controller;
+  String selectedImagePlant18Path;
+  String selectedImagePlant18Size;
+  int numberOfWinglessColoniesLeafSheathPlant18;
+  int numberOfWingedColoniesLeafSheathPlant18;
+  int numberOfWinglessColoniesNeckPlant18;
+  int numberOfWingedColoniesNeckPlant18;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant18;
+  int numberOfWingedColoniesBaseOfPseudostemPlant18;
+  String selectedOptionCMVPlant18;
+  String selectedOptionBSVPlant18;
+  String selectedOptionBXWPlant18;
+  String selectedOptionSigatokaPlant18;
+  String selectedOptionFusariumWiltPlant18;
+  String sampleCollectedPlant18Controller;
+
+  //Plant19
+  int totalSuckerNumberPlant19Controller;
+  int surveyedSuckerPlant19Controller;
+  String selectedOptionDiseaseStatePlant19;
+  String no_symptomsPlant19;
+  String bunchingPlant19;
+  String dotDashSymptomsOnLeavesPlant19;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked;
+  String selectedOptionSeverityScorePlant19;
+  String selectedOptionVarietyPlant19;
+  String localVarietyOtherPlant19Controller;
+  String selectedImagePlant19Path;
+  String selectedImagePlant19Size;
+  int numberOfWinglessColoniesLeafSheathPlant19;
+  int numberOfWingedColoniesLeafSheathPlant19;
+  int numberOfWinglessColoniesNeckPlant19;
+  int numberOfWingedColoniesNeckPlant19;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant19;
+  int numberOfWingedColoniesBaseOfPseudostemPlant19;
+  String selectedOptionCMVPlant19;
+  String selectedOptionBSVPlant19;
+  String selectedOptionBXWPlant19;
+  String selectedOptionSigatokaPlant19;
+  String selectedOptionFusariumWiltPlant19;
+  String sampleCollectedPlant19Controller;
+
+  //Plant20
+  int totalSuckerNumberPlant20Controller;
+  int surveyedSuckerPlant20Controller;
+  String selectedOptionDiseaseStatePlant20;
+  String no_symptomsPlant20;
+  String bunchingPlant20;
+  String dotDashSymptomsOnLeavesPlant20;
+  String dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked;
+  String selectedOptionSeverityScorePlant20;
+  String selectedOptionVarietyPlant20;
+  String localVarietyOtherPlant20Controller;
+  String selectedImagePlant20Path;
+  String selectedImagePlant20Size;
+  int numberOfWinglessColoniesLeafSheathPlant20;
+  int numberOfWingedColoniesLeafSheathPlant20;
+  int numberOfWinglessColoniesNeckPlant20;
+  int numberOfWingedColoniesNeckPlant20;
+  int numberOfWinglessColoniesBaseOfPseudostemPlant20;
+  int numberOfWingedColoniesBaseOfPseudostemPlant20;
+  String selectedOptionCMVPlant20;
+  String selectedOptionBSVPlant20;
+  String selectedOptionBXWPlant20;
+  String selectedOptionSigatokaPlant20;
+  String selectedOptionFusariumWiltPlant20;
+  String sampleCollectedPlant20Controller;
   //Constructor
   SurveyBananaModel({
     //InfoGeneral
@@ -606,6 +866,266 @@ class SurveyBananaModel {
     required this.selectedOptionSigatokaPlant10,
     required this.selectedOptionFusariumWiltPlant10,
     required this.sampleCollectedPlant10Controller,
+
+    // Plant11
+    required this.totalSuckerNumberPlant11Controller,
+    required this.surveyedSuckerPlant11Controller,
+    required this.selectedOptionDiseaseStatePlant11,
+    required this.no_symptomsPlant11,
+    required this.bunchingPlant11,
+    required this.dotDashSymptomsOnLeavesPlant11,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked,
+    required this.selectedOptionSeverityScorePlant11,
+    required this.selectedOptionVarietyPlant11,
+    required this.localVarietyOtherPlant11Controller,
+    required this.selectedImagePlant11Path,
+    required this.selectedImagePlant11Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant11,
+    required this.numberOfWingedColoniesLeafSheathPlant11,
+    required this.numberOfWinglessColoniesNeckPlant11,
+    required this.numberOfWingedColoniesNeckPlant11,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant11,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant11,
+    required this.selectedOptionCMVPlant11,
+    required this.selectedOptionBSVPlant11,
+    required this.selectedOptionBXWPlant11,
+    required this.selectedOptionSigatokaPlant11,
+    required this.selectedOptionFusariumWiltPlant11,
+    required this.sampleCollectedPlant11Controller,
+
+    // Plant12
+    required this.totalSuckerNumberPlant12Controller,
+    required this.surveyedSuckerPlant12Controller,
+    required this.selectedOptionDiseaseStatePlant12,
+    required this.no_symptomsPlant12,
+    required this.bunchingPlant12,
+    required this.dotDashSymptomsOnLeavesPlant12,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked,
+    required this.selectedOptionSeverityScorePlant12,
+    required this.selectedOptionVarietyPlant12,
+    required this.localVarietyOtherPlant12Controller,
+    required this.selectedImagePlant12Path,
+    required this.selectedImagePlant12Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant12,
+    required this.numberOfWingedColoniesLeafSheathPlant12,
+    required this.numberOfWinglessColoniesNeckPlant12,
+    required this.numberOfWingedColoniesNeckPlant12,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant12,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant12,
+    required this.selectedOptionCMVPlant12,
+    required this.selectedOptionBSVPlant12,
+    required this.selectedOptionBXWPlant12,
+    required this.selectedOptionSigatokaPlant12,
+    required this.selectedOptionFusariumWiltPlant12,
+    required this.sampleCollectedPlant12Controller,
+
+    // Plant13
+    required this.totalSuckerNumberPlant13Controller,
+    required this.surveyedSuckerPlant13Controller,
+    required this.selectedOptionDiseaseStatePlant13,
+    required this.no_symptomsPlant13,
+    required this.bunchingPlant13,
+    required this.dotDashSymptomsOnLeavesPlant13,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked,
+    required this.selectedOptionSeverityScorePlant13,
+    required this.selectedOptionVarietyPlant13,
+    required this.localVarietyOtherPlant13Controller,
+    required this.selectedImagePlant13Path,
+    required this.selectedImagePlant13Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant13,
+    required this.numberOfWingedColoniesLeafSheathPlant13,
+    required this.numberOfWinglessColoniesNeckPlant13,
+    required this.numberOfWingedColoniesNeckPlant13,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant13,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant13,
+    required this.selectedOptionCMVPlant13,
+    required this.selectedOptionBSVPlant13,
+    required this.selectedOptionBXWPlant13,
+    required this.selectedOptionSigatokaPlant13,
+    required this.selectedOptionFusariumWiltPlant13,
+    required this.sampleCollectedPlant13Controller,
+
+    // Plant14
+    required this.totalSuckerNumberPlant14Controller,
+    required this.surveyedSuckerPlant14Controller,
+    required this.selectedOptionDiseaseStatePlant14,
+    required this.no_symptomsPlant14,
+    required this.bunchingPlant14,
+    required this.dotDashSymptomsOnLeavesPlant14,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked,
+    required this.selectedOptionSeverityScorePlant14,
+    required this.selectedOptionVarietyPlant14,
+    required this.localVarietyOtherPlant14Controller,
+    required this.selectedImagePlant14Path,
+    required this.selectedImagePlant14Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant14,
+    required this.numberOfWingedColoniesLeafSheathPlant14,
+    required this.numberOfWinglessColoniesNeckPlant14,
+    required this.numberOfWingedColoniesNeckPlant14,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant14,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant14,
+    required this.selectedOptionCMVPlant14,
+    required this.selectedOptionBSVPlant14,
+    required this.selectedOptionBXWPlant14,
+    required this.selectedOptionSigatokaPlant14,
+    required this.selectedOptionFusariumWiltPlant14,
+    required this.sampleCollectedPlant14Controller,
+
+    // Plant15
+    required this.totalSuckerNumberPlant15Controller,
+    required this.surveyedSuckerPlant15Controller,
+    required this.selectedOptionDiseaseStatePlant15,
+    required this.no_symptomsPlant15,
+    required this.bunchingPlant15,
+    required this.dotDashSymptomsOnLeavesPlant15,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked,
+    required this.selectedOptionSeverityScorePlant15,
+    required this.selectedOptionVarietyPlant15,
+    required this.localVarietyOtherPlant15Controller,
+    required this.selectedImagePlant15Path,
+    required this.selectedImagePlant15Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant15,
+    required this.numberOfWingedColoniesLeafSheathPlant15,
+    required this.numberOfWinglessColoniesNeckPlant15,
+    required this.numberOfWingedColoniesNeckPlant15,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant15,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant15,
+    required this.selectedOptionCMVPlant15,
+    required this.selectedOptionBSVPlant15,
+    required this.selectedOptionBXWPlant15,
+    required this.selectedOptionSigatokaPlant15,
+    required this.selectedOptionFusariumWiltPlant15,
+    required this.sampleCollectedPlant15Controller,
+
+    // Plant16
+    required this.totalSuckerNumberPlant16Controller,
+    required this.surveyedSuckerPlant16Controller,
+    required this.selectedOptionDiseaseStatePlant16,
+    required this.no_symptomsPlant16,
+    required this.bunchingPlant16,
+    required this.dotDashSymptomsOnLeavesPlant16,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked,
+    required this.selectedOptionSeverityScorePlant16,
+    required this.selectedOptionVarietyPlant16,
+    required this.localVarietyOtherPlant16Controller,
+    required this.selectedImagePlant16Path,
+    required this.selectedImagePlant16Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant16,
+    required this.numberOfWingedColoniesLeafSheathPlant16,
+    required this.numberOfWinglessColoniesNeckPlant16,
+    required this.numberOfWingedColoniesNeckPlant16,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant16,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant16,
+    required this.selectedOptionCMVPlant16,
+    required this.selectedOptionBSVPlant16,
+    required this.selectedOptionBXWPlant16,
+    required this.selectedOptionSigatokaPlant16,
+    required this.selectedOptionFusariumWiltPlant16,
+    required this.sampleCollectedPlant16Controller,
+
+    // Plant17
+    required this.totalSuckerNumberPlant17Controller,
+    required this.surveyedSuckerPlant17Controller,
+    required this.selectedOptionDiseaseStatePlant17,
+    required this.no_symptomsPlant17,
+    required this.bunchingPlant17,
+    required this.dotDashSymptomsOnLeavesPlant17,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked,
+    required this.selectedOptionSeverityScorePlant17,
+    required this.selectedOptionVarietyPlant17,
+    required this.localVarietyOtherPlant17Controller,
+    required this.selectedImagePlant17Path,
+    required this.selectedImagePlant17Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant17,
+    required this.numberOfWingedColoniesLeafSheathPlant17,
+    required this.numberOfWinglessColoniesNeckPlant17,
+    required this.numberOfWingedColoniesNeckPlant17,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant17,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant17,
+    required this.selectedOptionCMVPlant17,
+    required this.selectedOptionBSVPlant17,
+    required this.selectedOptionBXWPlant17,
+    required this.selectedOptionSigatokaPlant17,
+    required this.selectedOptionFusariumWiltPlant17,
+    required this.sampleCollectedPlant17Controller,
+
+    // Plant18
+    required this.totalSuckerNumberPlant18Controller,
+    required this.surveyedSuckerPlant18Controller,
+    required this.selectedOptionDiseaseStatePlant18,
+    required this.no_symptomsPlant18,
+    required this.bunchingPlant18,
+    required this.dotDashSymptomsOnLeavesPlant18,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked,
+    required this.selectedOptionSeverityScorePlant18,
+    required this.selectedOptionVarietyPlant18,
+    required this.localVarietyOtherPlant18Controller,
+    required this.selectedImagePlant18Path,
+    required this.selectedImagePlant18Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant18,
+    required this.numberOfWingedColoniesLeafSheathPlant18,
+    required this.numberOfWinglessColoniesNeckPlant18,
+    required this.numberOfWingedColoniesNeckPlant18,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant18,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant18,
+    required this.selectedOptionCMVPlant18,
+    required this.selectedOptionBSVPlant18,
+    required this.selectedOptionBXWPlant18,
+    required this.selectedOptionSigatokaPlant18,
+    required this.selectedOptionFusariumWiltPlant18,
+    required this.sampleCollectedPlant18Controller,
+
+    // Plant19
+    required this.totalSuckerNumberPlant19Controller,
+    required this.surveyedSuckerPlant19Controller,
+    required this.selectedOptionDiseaseStatePlant19,
+    required this.no_symptomsPlant19,
+    required this.bunchingPlant19,
+    required this.dotDashSymptomsOnLeavesPlant19,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked,
+    required this.selectedOptionSeverityScorePlant19,
+    required this.selectedOptionVarietyPlant19,
+    required this.localVarietyOtherPlant19Controller,
+    required this.selectedImagePlant19Path,
+    required this.selectedImagePlant19Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant19,
+    required this.numberOfWingedColoniesLeafSheathPlant19,
+    required this.numberOfWinglessColoniesNeckPlant19,
+    required this.numberOfWingedColoniesNeckPlant19,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant19,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant19,
+    required this.selectedOptionCMVPlant19,
+    required this.selectedOptionBSVPlant19,
+    required this.selectedOptionBXWPlant19,
+    required this.selectedOptionSigatokaPlant19,
+    required this.selectedOptionFusariumWiltPlant19,
+    required this.sampleCollectedPlant19Controller,
+
+    // Plant20
+    required this.totalSuckerNumberPlant20Controller,
+    required this.surveyedSuckerPlant20Controller,
+    required this.selectedOptionDiseaseStatePlant20,
+    required this.no_symptomsPlant20,
+    required this.bunchingPlant20,
+    required this.dotDashSymptomsOnLeavesPlant20,
+    required this.dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked,
+    required this.selectedOptionSeverityScorePlant20,
+    required this.selectedOptionVarietyPlant20,
+    required this.localVarietyOtherPlant20Controller,
+    required this.selectedImagePlant20Path,
+    required this.selectedImagePlant20Size,
+    required this.numberOfWinglessColoniesLeafSheathPlant20,
+    required this.numberOfWingedColoniesLeafSheathPlant20,
+    required this.numberOfWinglessColoniesNeckPlant20,
+    required this.numberOfWingedColoniesNeckPlant20,
+    required this.numberOfWinglessColoniesBaseOfPseudostemPlant20,
+    required this.numberOfWingedColoniesBaseOfPseudostemPlant20,
+    required this.selectedOptionCMVPlant20,
+    required this.selectedOptionBSVPlant20,
+    required this.selectedOptionBXWPlant20,
+    required this.selectedOptionSigatokaPlant20,
+    required this.selectedOptionFusariumWiltPlant20,
+    required this.sampleCollectedPlant20Controller,
   });
 
   // Convertir un SurveyBananaModel en Map
@@ -966,6 +1486,326 @@ class SurveyBananaModel {
       'selectedOptionSigatokaPlant10': selectedOptionSigatokaPlant10,
       'selectedOptionFusariumWiltPlant10': selectedOptionFusariumWiltPlant10,
       'sampleCollectedPlant10Controller': sampleCollectedPlant10Controller,
+
+      //Plant11
+      'totalSuckerNumberPlant11Controller': totalSuckerNumberPlant11Controller,
+      'surveyedSuckerPlant11Controller': surveyedSuckerPlant11Controller,
+      'selectedOptionDiseaseStatePlant11': selectedOptionDiseaseStatePlant11,
+      'no_symptomsPlant11': no_symptomsPlant11,
+      'bunchingPlant11': bunchingPlant11,
+      'dotDashSymptomsOnLeavesPlant11': dotDashSymptomsOnLeavesPlant11,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked,
+      'selectedOptionSeverityScorePlant11': selectedOptionSeverityScorePlant11,
+      'selectedOptionVarietyPlant11': selectedOptionVarietyPlant11,
+      'localVarietyOtherPlant11Controller': localVarietyOtherPlant11Controller,
+      'selectedImagePlant11Path': selectedImagePlant11Path,
+      'selectedImagePlant11Size': selectedImagePlant11Size,
+      'numberOfWinglessColoniesLeafSheathPlant11':
+          numberOfWinglessColoniesLeafSheathPlant11,
+      'numberOfWingedColoniesLeafSheathPlant11':
+          numberOfWingedColoniesLeafSheathPlant11,
+      'numberOfWinglessColoniesNeckPlant11':
+          numberOfWinglessColoniesNeckPlant11,
+      'numberOfWingedColoniesNeckPlant11': numberOfWingedColoniesNeckPlant11,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant11':
+          numberOfWinglessColoniesBaseOfPseudostemPlant11,
+      'numberOfWingedColoniesBaseOfPseudostemPlant11':
+          numberOfWingedColoniesBaseOfPseudostemPlant11,
+      'selectedOptionCMVPlant11': selectedOptionCMVPlant11,
+      'selectedOptionBSVPlant11': selectedOptionBSVPlant11,
+      'selectedOptionBXWPlant11': selectedOptionBXWPlant11,
+      'selectedOptionSigatokaPlant11': selectedOptionSigatokaPlant11,
+      'selectedOptionFusariumWiltPlant11': selectedOptionFusariumWiltPlant11,
+      'sampleCollectedPlant11Controller': sampleCollectedPlant11Controller,
+
+      //Plant12
+      'totalSuckerNumberPlant12Controller': totalSuckerNumberPlant12Controller,
+      'surveyedSuckerPlant12Controller': surveyedSuckerPlant12Controller,
+      'selectedOptionDiseaseStatePlant12': selectedOptionDiseaseStatePlant12,
+      'no_symptomsPlant12': no_symptomsPlant12,
+      'bunchingPlant12': bunchingPlant12,
+      'dotDashSymptomsOnLeavesPlant12': dotDashSymptomsOnLeavesPlant12,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked,
+      'selectedOptionSeverityScorePlant12': selectedOptionSeverityScorePlant12,
+      'selectedOptionVarietyPlant12': selectedOptionVarietyPlant12,
+      'localVarietyOtherPlant12Controller': localVarietyOtherPlant12Controller,
+      'selectedImagePlant12Path': selectedImagePlant12Path,
+      'selectedImagePlant12Size': selectedImagePlant12Size,
+      'numberOfWinglessColoniesLeafSheathPlant12':
+          numberOfWinglessColoniesLeafSheathPlant12,
+      'numberOfWingedColoniesLeafSheathPlant12':
+          numberOfWingedColoniesLeafSheathPlant12,
+      'numberOfWinglessColoniesNeckPlant12':
+          numberOfWinglessColoniesNeckPlant12,
+      'numberOfWingedColoniesNeckPlant12': numberOfWingedColoniesNeckPlant12,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant12':
+          numberOfWinglessColoniesBaseOfPseudostemPlant12,
+      'numberOfWingedColoniesBaseOfPseudostemPlant12':
+          numberOfWingedColoniesBaseOfPseudostemPlant12,
+      'selectedOptionCMVPlant12': selectedOptionCMVPlant12,
+      'selectedOptionBSVPlant12': selectedOptionBSVPlant12,
+      'selectedOptionBXWPlant12': selectedOptionBXWPlant12,
+      'selectedOptionSigatokaPlant12': selectedOptionSigatokaPlant12,
+      'selectedOptionFusariumWiltPlant12': selectedOptionFusariumWiltPlant12,
+      'sampleCollectedPlant12Controller': sampleCollectedPlant12Controller,
+
+      //Plant13
+      'totalSuckerNumberPlant13Controller': totalSuckerNumberPlant13Controller,
+      'surveyedSuckerPlant13Controller': surveyedSuckerPlant13Controller,
+      'selectedOptionDiseaseStatePlant13': selectedOptionDiseaseStatePlant13,
+      'no_symptomsPlant13': no_symptomsPlant13,
+      'bunchingPlant13': bunchingPlant13,
+      'dotDashSymptomsOnLeavesPlant13': dotDashSymptomsOnLeavesPlant13,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked,
+      'selectedOptionSeverityScorePlant13': selectedOptionSeverityScorePlant13,
+      'selectedOptionVarietyPlant13': selectedOptionVarietyPlant13,
+      'localVarietyOtherPlant13Controller': localVarietyOtherPlant13Controller,
+      'selectedImagePlant13Path': selectedImagePlant13Path,
+      'selectedImagePlant13Size': selectedImagePlant13Size,
+      'numberOfWinglessColoniesLeafSheathPlant13':
+          numberOfWinglessColoniesLeafSheathPlant13,
+      'numberOfWingedColoniesLeafSheathPlant13':
+          numberOfWingedColoniesLeafSheathPlant13,
+      'numberOfWinglessColoniesNeckPlant13':
+          numberOfWinglessColoniesNeckPlant13,
+      'numberOfWingedColoniesNeckPlant13': numberOfWingedColoniesNeckPlant13,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant13':
+          numberOfWinglessColoniesBaseOfPseudostemPlant13,
+      'numberOfWingedColoniesBaseOfPseudostemPlant13':
+          numberOfWingedColoniesBaseOfPseudostemPlant13,
+      'selectedOptionCMVPlant13': selectedOptionCMVPlant13,
+      'selectedOptionBSVPlant13': selectedOptionBSVPlant13,
+      'selectedOptionBXWPlant13': selectedOptionBXWPlant13,
+      'selectedOptionSigatokaPlant13': selectedOptionSigatokaPlant13,
+      'selectedOptionFusariumWiltPlant13': selectedOptionFusariumWiltPlant13,
+      'sampleCollectedPlant13Controller': sampleCollectedPlant13Controller,
+
+      //Plant14
+      'totalSuckerNumberPlant14Controller': totalSuckerNumberPlant14Controller,
+      'surveyedSuckerPlant14Controller': surveyedSuckerPlant14Controller,
+      'selectedOptionDiseaseStatePlant14': selectedOptionDiseaseStatePlant14,
+      'no_symptomsPlant14': no_symptomsPlant14,
+      'bunchingPlant14': bunchingPlant14,
+      'dotDashSymptomsOnLeavesPlant14': dotDashSymptomsOnLeavesPlant14,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked,
+      'selectedOptionSeverityScorePlant14': selectedOptionSeverityScorePlant14,
+      'selectedOptionVarietyPlant14': selectedOptionVarietyPlant14,
+      'localVarietyOtherPlant14Controller': localVarietyOtherPlant14Controller,
+      'selectedImagePlant14Path': selectedImagePlant14Path,
+      'selectedImagePlant14Size': selectedImagePlant14Size,
+      'numberOfWinglessColoniesLeafSheathPlant14':
+          numberOfWinglessColoniesLeafSheathPlant14,
+      'numberOfWingedColoniesLeafSheathPlant14':
+          numberOfWingedColoniesLeafSheathPlant14,
+      'numberOfWinglessColoniesNeckPlant14':
+          numberOfWinglessColoniesNeckPlant14,
+      'numberOfWingedColoniesNeckPlant14': numberOfWingedColoniesNeckPlant14,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant14':
+          numberOfWinglessColoniesBaseOfPseudostemPlant14,
+      'numberOfWingedColoniesBaseOfPseudostemPlant14':
+          numberOfWingedColoniesBaseOfPseudostemPlant14,
+      'selectedOptionCMVPlant14': selectedOptionCMVPlant14,
+      'selectedOptionBSVPlant14': selectedOptionBSVPlant14,
+      'selectedOptionBXWPlant14': selectedOptionBXWPlant14,
+      'selectedOptionSigatokaPlant14': selectedOptionSigatokaPlant14,
+      'selectedOptionFusariumWiltPlant14': selectedOptionFusariumWiltPlant14,
+      'sampleCollectedPlant14Controller': sampleCollectedPlant14Controller,
+
+      //Plant15
+      'totalSuckerNumberPlant15Controller': totalSuckerNumberPlant15Controller,
+      'surveyedSuckerPlant15Controller': surveyedSuckerPlant15Controller,
+      'selectedOptionDiseaseStatePlant15': selectedOptionDiseaseStatePlant15,
+      'no_symptomsPlant15': no_symptomsPlant15,
+      'bunchingPlant15': bunchingPlant15,
+      'dotDashSymptomsOnLeavesPlant15': dotDashSymptomsOnLeavesPlant15,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked,
+      'selectedOptionSeverityScorePlant15': selectedOptionSeverityScorePlant15,
+      'selectedOptionVarietyPlant15': selectedOptionVarietyPlant15,
+      'localVarietyOtherPlant15Controller': localVarietyOtherPlant15Controller,
+      'selectedImagePlant15Path': selectedImagePlant15Path,
+      'selectedImagePlant15Size': selectedImagePlant15Size,
+      'numberOfWinglessColoniesLeafSheathPlant15':
+          numberOfWinglessColoniesLeafSheathPlant15,
+      'numberOfWingedColoniesLeafSheathPlant15':
+          numberOfWingedColoniesLeafSheathPlant15,
+      'numberOfWinglessColoniesNeckPlant15':
+          numberOfWinglessColoniesNeckPlant15,
+      'numberOfWingedColoniesNeckPlant15': numberOfWingedColoniesNeckPlant15,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant15':
+          numberOfWinglessColoniesBaseOfPseudostemPlant15,
+      'numberOfWingedColoniesBaseOfPseudostemPlant15':
+          numberOfWingedColoniesBaseOfPseudostemPlant15,
+      'selectedOptionCMVPlant15': selectedOptionCMVPlant15,
+      'selectedOptionBSVPlant15': selectedOptionBSVPlant15,
+      'selectedOptionBXWPlant15': selectedOptionBXWPlant15,
+      'selectedOptionSigatokaPlant15': selectedOptionSigatokaPlant15,
+      'selectedOptionFusariumWiltPlant15': selectedOptionFusariumWiltPlant15,
+      'sampleCollectedPlant15Controller': sampleCollectedPlant15Controller,
+
+      //Plant16
+      'totalSuckerNumberPlant16Controller': totalSuckerNumberPlant16Controller,
+      'surveyedSuckerPlant16Controller': surveyedSuckerPlant16Controller,
+      'selectedOptionDiseaseStatePlant16': selectedOptionDiseaseStatePlant16,
+      'no_symptomsPlant16': no_symptomsPlant16,
+      'bunchingPlant16': bunchingPlant16,
+      'dotDashSymptomsOnLeavesPlant16': dotDashSymptomsOnLeavesPlant16,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked,
+      'selectedOptionSeverityScorePlant16': selectedOptionSeverityScorePlant16,
+      'selectedOptionVarietyPlant16': selectedOptionVarietyPlant16,
+      'localVarietyOtherPlant16Controller': localVarietyOtherPlant16Controller,
+      'selectedImagePlant16Path': selectedImagePlant16Path,
+      'selectedImagePlant16Size': selectedImagePlant16Size,
+      'numberOfWinglessColoniesLeafSheathPlant16':
+          numberOfWinglessColoniesLeafSheathPlant16,
+      'numberOfWingedColoniesLeafSheathPlant16':
+          numberOfWingedColoniesLeafSheathPlant16,
+      'numberOfWinglessColoniesNeckPlant16':
+          numberOfWinglessColoniesNeckPlant16,
+      'numberOfWingedColoniesNeckPlant16': numberOfWingedColoniesNeckPlant16,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant16':
+          numberOfWinglessColoniesBaseOfPseudostemPlant16,
+      'numberOfWingedColoniesBaseOfPseudostemPlant16':
+          numberOfWingedColoniesBaseOfPseudostemPlant16,
+      'selectedOptionCMVPlant16': selectedOptionCMVPlant16,
+      'selectedOptionBSVPlant16': selectedOptionBSVPlant16,
+      'selectedOptionBXWPlant16': selectedOptionBXWPlant16,
+      'selectedOptionSigatokaPlant16': selectedOptionSigatokaPlant16,
+      'selectedOptionFusariumWiltPlant16': selectedOptionFusariumWiltPlant16,
+      'sampleCollectedPlant16Controller': sampleCollectedPlant16Controller,
+
+      //Plant17
+      'totalSuckerNumberPlant17Controller': totalSuckerNumberPlant17Controller,
+      'surveyedSuckerPlant17Controller': surveyedSuckerPlant17Controller,
+      'selectedOptionDiseaseStatePlant17': selectedOptionDiseaseStatePlant17,
+      'no_symptomsPlant17': no_symptomsPlant17,
+      'bunchingPlant17': bunchingPlant17,
+      'dotDashSymptomsOnLeavesPlant17': dotDashSymptomsOnLeavesPlant17,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked,
+      'selectedOptionSeverityScorePlant17': selectedOptionSeverityScorePlant17,
+      'selectedOptionVarietyPlant17': selectedOptionVarietyPlant17,
+      'localVarietyOtherPlant17Controller': localVarietyOtherPlant17Controller,
+      'selectedImagePlant17Path': selectedImagePlant17Path,
+      'selectedImagePlant17Size': selectedImagePlant17Size,
+      'numberOfWinglessColoniesLeafSheathPlant17':
+          numberOfWinglessColoniesLeafSheathPlant17,
+      'numberOfWingedColoniesLeafSheathPlant17':
+          numberOfWingedColoniesLeafSheathPlant17,
+      'numberOfWinglessColoniesNeckPlant17':
+          numberOfWinglessColoniesNeckPlant17,
+      'numberOfWingedColoniesNeckPlant17': numberOfWingedColoniesNeckPlant17,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant17':
+          numberOfWinglessColoniesBaseOfPseudostemPlant17,
+      'numberOfWingedColoniesBaseOfPseudostemPlant17':
+          numberOfWingedColoniesBaseOfPseudostemPlant17,
+      'selectedOptionCMVPlant17': selectedOptionCMVPlant17,
+      'selectedOptionBSVPlant17': selectedOptionBSVPlant17,
+      'selectedOptionBXWPlant17': selectedOptionBXWPlant17,
+      'selectedOptionSigatokaPlant17': selectedOptionSigatokaPlant17,
+      'selectedOptionFusariumWiltPlant17': selectedOptionFusariumWiltPlant17,
+      'sampleCollectedPlant17Controller': sampleCollectedPlant17Controller,
+
+      //Plant18
+      'totalSuckerNumberPlant18Controller': totalSuckerNumberPlant18Controller,
+      'surveyedSuckerPlant18Controller': surveyedSuckerPlant18Controller,
+      'selectedOptionDiseaseStatePlant18': selectedOptionDiseaseStatePlant18,
+      'no_symptomsPlant18': no_symptomsPlant18,
+      'bunchingPlant18': bunchingPlant18,
+      'dotDashSymptomsOnLeavesPlant18': dotDashSymptomsOnLeavesPlant18,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked,
+      'selectedOptionSeverityScorePlant18': selectedOptionSeverityScorePlant18,
+      'selectedOptionVarietyPlant18': selectedOptionVarietyPlant18,
+      'localVarietyOtherPlant18Controller': localVarietyOtherPlant18Controller,
+      'selectedImagePlant18Path': selectedImagePlant18Path,
+      'selectedImagePlant18Size': selectedImagePlant18Size,
+      'numberOfWinglessColoniesLeafSheathPlant18':
+          numberOfWinglessColoniesLeafSheathPlant18,
+      'numberOfWingedColoniesLeafSheathPlant18':
+          numberOfWingedColoniesLeafSheathPlant18,
+      'numberOfWinglessColoniesNeckPlant18':
+          numberOfWinglessColoniesNeckPlant18,
+      'numberOfWingedColoniesNeckPlant18': numberOfWingedColoniesNeckPlant18,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant18':
+          numberOfWinglessColoniesBaseOfPseudostemPlant18,
+      'numberOfWingedColoniesBaseOfPseudostemPlant18':
+          numberOfWingedColoniesBaseOfPseudostemPlant18,
+      'selectedOptionCMVPlant18': selectedOptionCMVPlant18,
+      'selectedOptionBSVPlant18': selectedOptionBSVPlant18,
+      'selectedOptionBXWPlant18': selectedOptionBXWPlant18,
+      'selectedOptionSigatokaPlant18': selectedOptionSigatokaPlant18,
+      'selectedOptionFusariumWiltPlant18': selectedOptionFusariumWiltPlant18,
+      'sampleCollectedPlant18Controller': sampleCollectedPlant18Controller,
+
+      //Plant19
+      'totalSuckerNumberPlant19Controller': totalSuckerNumberPlant19Controller,
+      'surveyedSuckerPlant19Controller': surveyedSuckerPlant19Controller,
+      'selectedOptionDiseaseStatePlant19': selectedOptionDiseaseStatePlant19,
+      'no_symptomsPlant19': no_symptomsPlant19,
+      'bunchingPlant19': bunchingPlant19,
+      'dotDashSymptomsOnLeavesPlant19': dotDashSymptomsOnLeavesPlant19,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked,
+      'selectedOptionSeverityScorePlant19': selectedOptionSeverityScorePlant19,
+      'selectedOptionVarietyPlant19': selectedOptionVarietyPlant19,
+      'localVarietyOtherPlant19Controller': localVarietyOtherPlant19Controller,
+      'selectedImagePlant19Path': selectedImagePlant19Path,
+      'selectedImagePlant19Size': selectedImagePlant19Size,
+      'numberOfWinglessColoniesLeafSheathPlant19':
+          numberOfWinglessColoniesLeafSheathPlant19,
+      'numberOfWingedColoniesLeafSheathPlant19':
+          numberOfWingedColoniesLeafSheathPlant19,
+      'numberOfWinglessColoniesNeckPlant19':
+          numberOfWinglessColoniesNeckPlant19,
+      'numberOfWingedColoniesNeckPlant19': numberOfWingedColoniesNeckPlant19,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant19':
+          numberOfWinglessColoniesBaseOfPseudostemPlant19,
+      'numberOfWingedColoniesBaseOfPseudostemPlant19':
+          numberOfWingedColoniesBaseOfPseudostemPlant19,
+      'selectedOptionCMVPlant19': selectedOptionCMVPlant19,
+      'selectedOptionBSVPlant19': selectedOptionBSVPlant19,
+      'selectedOptionBXWPlant19': selectedOptionBXWPlant19,
+      'selectedOptionSigatokaPlant19': selectedOptionSigatokaPlant19,
+      'selectedOptionFusariumWiltPlant19': selectedOptionFusariumWiltPlant19,
+      'sampleCollectedPlant19Controller': sampleCollectedPlant19Controller,
+
+      //Plant20
+      'totalSuckerNumberPlant20Controller': totalSuckerNumberPlant20Controller,
+      'surveyedSuckerPlant20Controller': surveyedSuckerPlant20Controller,
+      'selectedOptionDiseaseStatePlant20': selectedOptionDiseaseStatePlant20,
+      'no_symptomsPlant20': no_symptomsPlant20,
+      'bunchingPlant20': bunchingPlant20,
+      'dotDashSymptomsOnLeavesPlant20': dotDashSymptomsOnLeavesPlant20,
+      'dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked':
+          dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked,
+      'selectedOptionSeverityScorePlant20': selectedOptionSeverityScorePlant20,
+      'selectedOptionVarietyPlant20': selectedOptionVarietyPlant20,
+      'localVarietyOtherPlant20Controller': localVarietyOtherPlant20Controller,
+      'selectedImagePlant20Path': selectedImagePlant20Path,
+      'selectedImagePlant20Size': selectedImagePlant20Size,
+      'numberOfWinglessColoniesLeafSheathPlant20':
+          numberOfWinglessColoniesLeafSheathPlant20,
+      'numberOfWingedColoniesLeafSheathPlant20':
+          numberOfWingedColoniesLeafSheathPlant20,
+      'numberOfWinglessColoniesNeckPlant20':
+          numberOfWinglessColoniesNeckPlant20,
+      'numberOfWingedColoniesNeckPlant20': numberOfWingedColoniesNeckPlant20,
+      'numberOfWinglessColoniesBaseOfPseudostemPlant20':
+          numberOfWinglessColoniesBaseOfPseudostemPlant20,
+      'numberOfWingedColoniesBaseOfPseudostemPlant20':
+          numberOfWingedColoniesBaseOfPseudostemPlant20,
+      'selectedOptionCMVPlant20': selectedOptionCMVPlant20,
+      'selectedOptionBSVPlant20': selectedOptionBSVPlant20,
+      'selectedOptionBXWPlant20': selectedOptionBXWPlant20,
+      'selectedOptionSigatokaPlant20': selectedOptionSigatokaPlant20,
+      'selectedOptionFusariumWiltPlant20': selectedOptionFusariumWiltPlant20,
+      'sampleCollectedPlant20Controller': sampleCollectedPlant20Controller,
     };
   }
 
@@ -1367,6 +2207,386 @@ class SurveyBananaModel {
       selectedOptionFusariumWiltPlant10:
           map['selectedOptionFusariumWiltPlant10'],
       sampleCollectedPlant10Controller: map['sampleCollectedPlant10Controller'],
+
+      //Plant11
+      totalSuckerNumberPlant11Controller:
+          map['totalSuckerNumberPlant11Controller'],
+      surveyedSuckerPlant11Controller: map['surveyedSuckerPlant11Controller'],
+      selectedOptionDiseaseStatePlant11:
+          map['selectedOptionDiseaseStatePlant11'],
+      no_symptomsPlant11: map['no_symptomsPlant11'],
+      bunchingPlant11: map['bunchingPlant11'],
+      dotDashSymptomsOnLeavesPlant11: map['dotDashSymptomsOnLeavesPlant11'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked'],
+      selectedOptionSeverityScorePlant11:
+          map['selectedOptionSeverityScorePlant11'],
+      selectedOptionVarietyPlant11: map['selectedOptionVarietyPlant11'],
+      localVarietyOtherPlant11Controller:
+          map['localVarietyOtherPlant11Controller'],
+      selectedImagePlant11Path: map['selectedImagePlant11Path'],
+      selectedImagePlant11Size: map['selectedImagePlant11Size'],
+      numberOfWinglessColoniesLeafSheathPlant11:
+          map['numberOfWinglessColoniesLeafSheathPlant11'],
+      numberOfWingedColoniesLeafSheathPlant11:
+          map['numberOfWingedColoniesLeafSheathPlant11'],
+      numberOfWinglessColoniesNeckPlant11:
+          map['numberOfWinglessColoniesNeckPlant11'],
+      numberOfWingedColoniesNeckPlant11:
+          map['numberOfWingedColoniesNeckPlant11'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant11:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant11'],
+      numberOfWingedColoniesBaseOfPseudostemPlant11:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant11'],
+      selectedOptionCMVPlant11: map['selectedOptionCMVPlant11'],
+      selectedOptionBSVPlant11: map['selectedOptionBSVPlant11'],
+      selectedOptionBXWPlant11: map['selectedOptionBXWPlant11'],
+      selectedOptionSigatokaPlant11: map['selectedOptionSigatokaPlant11'],
+      selectedOptionFusariumWiltPlant11:
+          map['selectedOptionFusariumWiltPlant11'],
+      sampleCollectedPlant11Controller: map['sampleCollectedPlant11Controller'],
+
+      //Plant12
+      totalSuckerNumberPlant12Controller:
+          map['totalSuckerNumberPlant12Controller'],
+      surveyedSuckerPlant12Controller: map['surveyedSuckerPlant12Controller'],
+      selectedOptionDiseaseStatePlant12:
+          map['selectedOptionDiseaseStatePlant12'],
+      no_symptomsPlant12: map['no_symptomsPlant12'],
+      bunchingPlant12: map['bunchingPlant12'],
+      dotDashSymptomsOnLeavesPlant12: map['dotDashSymptomsOnLeavesPlant12'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked'],
+      selectedOptionSeverityScorePlant12:
+          map['selectedOptionSeverityScorePlant12'],
+      selectedOptionVarietyPlant12: map['selectedOptionVarietyPlant12'],
+      localVarietyOtherPlant12Controller:
+          map['localVarietyOtherPlant12Controller'],
+      selectedImagePlant12Path: map['selectedImagePlant12Path'],
+      selectedImagePlant12Size: map['selectedImagePlant12Size'],
+      numberOfWinglessColoniesLeafSheathPlant12:
+          map['numberOfWinglessColoniesLeafSheathPlant12'],
+      numberOfWingedColoniesLeafSheathPlant12:
+          map['numberOfWingedColoniesLeafSheathPlant12'],
+      numberOfWinglessColoniesNeckPlant12:
+          map['numberOfWinglessColoniesNeckPlant12'],
+      numberOfWingedColoniesNeckPlant12:
+          map['numberOfWingedColoniesNeckPlant12'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant12:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant12'],
+      numberOfWingedColoniesBaseOfPseudostemPlant12:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant12'],
+      selectedOptionCMVPlant12: map['selectedOptionCMVPlant12'],
+      selectedOptionBSVPlant12: map['selectedOptionBSVPlant12'],
+      selectedOptionBXWPlant12: map['selectedOptionBXWPlant12'],
+      selectedOptionSigatokaPlant12: map['selectedOptionSigatokaPlant12'],
+      selectedOptionFusariumWiltPlant12:
+          map['selectedOptionFusariumWiltPlant12'],
+      sampleCollectedPlant12Controller: map['sampleCollectedPlant12Controller'],
+
+      //Plant13
+      totalSuckerNumberPlant13Controller:
+          map['totalSuckerNumberPlant13Controller'],
+      surveyedSuckerPlant13Controller: map['surveyedSuckerPlant13Controller'],
+      selectedOptionDiseaseStatePlant13:
+          map['selectedOptionDiseaseStatePlant13'],
+      no_symptomsPlant13: map['no_symptomsPlant13'],
+      bunchingPlant13: map['bunchingPlant13'],
+      dotDashSymptomsOnLeavesPlant13: map['dotDashSymptomsOnLeavesPlant13'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked'],
+      selectedOptionSeverityScorePlant13:
+          map['selectedOptionSeverityScorePlant13'],
+      selectedOptionVarietyPlant13: map['selectedOptionVarietyPlant13'],
+      localVarietyOtherPlant13Controller:
+          map['localVarietyOtherPlant13Controller'],
+      selectedImagePlant13Path: map['selectedImagePlant13Path'],
+      selectedImagePlant13Size: map['selectedImagePlant13Size'],
+      numberOfWinglessColoniesLeafSheathPlant13:
+          map['numberOfWinglessColoniesLeafSheathPlant13'],
+      numberOfWingedColoniesLeafSheathPlant13:
+          map['numberOfWingedColoniesLeafSheathPlant13'],
+      numberOfWinglessColoniesNeckPlant13:
+          map['numberOfWinglessColoniesNeckPlant13'],
+      numberOfWingedColoniesNeckPlant13:
+          map['numberOfWingedColoniesNeckPlant13'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant13:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant13'],
+      numberOfWingedColoniesBaseOfPseudostemPlant13:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant13'],
+      selectedOptionCMVPlant13: map['selectedOptionCMVPlant13'],
+      selectedOptionBSVPlant13: map['selectedOptionBSVPlant13'],
+      selectedOptionBXWPlant13: map['selectedOptionBXWPlant13'],
+      selectedOptionSigatokaPlant13: map['selectedOptionSigatokaPlant13'],
+      selectedOptionFusariumWiltPlant13:
+          map['selectedOptionFusariumWiltPlant13'],
+      sampleCollectedPlant13Controller: map['sampleCollectedPlant13Controller'],
+
+      //Plant14
+      totalSuckerNumberPlant14Controller:
+          map['totalSuckerNumberPlant14Controller'],
+      surveyedSuckerPlant14Controller: map['surveyedSuckerPlant14Controller'],
+      selectedOptionDiseaseStatePlant14:
+          map['selectedOptionDiseaseStatePlant14'],
+      no_symptomsPlant14: map['no_symptomsPlant14'],
+      bunchingPlant14: map['bunchingPlant14'],
+      dotDashSymptomsOnLeavesPlant14: map['dotDashSymptomsOnLeavesPlant14'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked'],
+      selectedOptionSeverityScorePlant14:
+          map['selectedOptionSeverityScorePlant14'],
+      selectedOptionVarietyPlant14: map['selectedOptionVarietyPlant14'],
+      localVarietyOtherPlant14Controller:
+          map['localVarietyOtherPlant14Controller'],
+      selectedImagePlant14Path: map['selectedImagePlant14Path'],
+      selectedImagePlant14Size: map['selectedImagePlant14Size'],
+      numberOfWinglessColoniesLeafSheathPlant14:
+          map['numberOfWinglessColoniesLeafSheathPlant14'],
+      numberOfWingedColoniesLeafSheathPlant14:
+          map['numberOfWingedColoniesLeafSheathPlant14'],
+      numberOfWinglessColoniesNeckPlant14:
+          map['numberOfWinglessColoniesNeckPlant14'],
+      numberOfWingedColoniesNeckPlant14:
+          map['numberOfWingedColoniesNeckPlant14'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant14:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant14'],
+      numberOfWingedColoniesBaseOfPseudostemPlant14:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant14'],
+      selectedOptionCMVPlant14: map['selectedOptionCMVPlant14'],
+      selectedOptionBSVPlant14: map['selectedOptionBSVPlant14'],
+      selectedOptionBXWPlant14: map['selectedOptionBXWPlant14'],
+      selectedOptionSigatokaPlant14: map['selectedOptionSigatokaPlant14'],
+      selectedOptionFusariumWiltPlant14:
+          map['selectedOptionFusariumWiltPlant14'],
+      sampleCollectedPlant14Controller: map['sampleCollectedPlant14Controller'],
+
+      //Plant15
+      totalSuckerNumberPlant15Controller:
+          map['totalSuckerNumberPlant15Controller'],
+      surveyedSuckerPlant15Controller: map['surveyedSuckerPlant15Controller'],
+      selectedOptionDiseaseStatePlant15:
+          map['selectedOptionDiseaseStatePlant15'],
+      no_symptomsPlant15: map['no_symptomsPlant15'],
+      bunchingPlant15: map['bunchingPlant15'],
+      dotDashSymptomsOnLeavesPlant15: map['dotDashSymptomsOnLeavesPlant15'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked'],
+      selectedOptionSeverityScorePlant15:
+          map['selectedOptionSeverityScorePlant15'],
+      selectedOptionVarietyPlant15: map['selectedOptionVarietyPlant15'],
+      localVarietyOtherPlant15Controller:
+          map['localVarietyOtherPlant15Controller'],
+      selectedImagePlant15Path: map['selectedImagePlant15Path'],
+      selectedImagePlant15Size: map['selectedImagePlant15Size'],
+      numberOfWinglessColoniesLeafSheathPlant15:
+          map['numberOfWinglessColoniesLeafSheathPlant15'],
+      numberOfWingedColoniesLeafSheathPlant15:
+          map['numberOfWingedColoniesLeafSheathPlant15'],
+      numberOfWinglessColoniesNeckPlant15:
+          map['numberOfWinglessColoniesNeckPlant15'],
+      numberOfWingedColoniesNeckPlant15:
+          map['numberOfWingedColoniesNeckPlant15'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant15:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant15'],
+      numberOfWingedColoniesBaseOfPseudostemPlant15:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant15'],
+      selectedOptionCMVPlant15: map['selectedOptionCMVPlant15'],
+      selectedOptionBSVPlant15: map['selectedOptionBSVPlant15'],
+      selectedOptionBXWPlant15: map['selectedOptionBXWPlant15'],
+      selectedOptionSigatokaPlant15: map['selectedOptionSigatokaPlant15'],
+      selectedOptionFusariumWiltPlant15:
+          map['selectedOptionFusariumWiltPlant15'],
+      sampleCollectedPlant15Controller: map['sampleCollectedPlant15Controller'],
+
+      //Plant16
+      totalSuckerNumberPlant16Controller:
+          map['totalSuckerNumberPlant16Controller'],
+      surveyedSuckerPlant16Controller: map['surveyedSuckerPlant16Controller'],
+      selectedOptionDiseaseStatePlant16:
+          map['selectedOptionDiseaseStatePlant16'],
+      no_symptomsPlant16: map['no_symptomsPlant16'],
+      bunchingPlant16: map['bunchingPlant16'],
+      dotDashSymptomsOnLeavesPlant16: map['dotDashSymptomsOnLeavesPlant16'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked'],
+      selectedOptionSeverityScorePlant16:
+          map['selectedOptionSeverityScorePlant16'],
+      selectedOptionVarietyPlant16: map['selectedOptionVarietyPlant16'],
+      localVarietyOtherPlant16Controller:
+          map['localVarietyOtherPlant16Controller'],
+      selectedImagePlant16Path: map['selectedImagePlant16Path'],
+      selectedImagePlant16Size: map['selectedImagePlant16Size'],
+      numberOfWinglessColoniesLeafSheathPlant16:
+          map['numberOfWinglessColoniesLeafSheathPlant16'],
+      numberOfWingedColoniesLeafSheathPlant16:
+          map['numberOfWingedColoniesLeafSheathPlant16'],
+      numberOfWinglessColoniesNeckPlant16:
+          map['numberOfWinglessColoniesNeckPlant16'],
+      numberOfWingedColoniesNeckPlant16:
+          map['numberOfWingedColoniesNeckPlant16'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant16:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant16'],
+      numberOfWingedColoniesBaseOfPseudostemPlant16:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant16'],
+      selectedOptionCMVPlant16: map['selectedOptionCMVPlant16'],
+      selectedOptionBSVPlant16: map['selectedOptionBSVPlant16'],
+      selectedOptionBXWPlant16: map['selectedOptionBXWPlant16'],
+      selectedOptionSigatokaPlant16: map['selectedOptionSigatokaPlant16'],
+      selectedOptionFusariumWiltPlant16:
+          map['selectedOptionFusariumWiltPlant16'],
+      sampleCollectedPlant16Controller: map['sampleCollectedPlant16Controller'],
+
+      //Plant17
+      totalSuckerNumberPlant17Controller:
+          map['totalSuckerNumberPlant17Controller'],
+      surveyedSuckerPlant17Controller: map['surveyedSuckerPlant17Controller'],
+      selectedOptionDiseaseStatePlant17:
+          map['selectedOptionDiseaseStatePlant17'],
+      no_symptomsPlant17: map['no_symptomsPlant17'],
+      bunchingPlant17: map['bunchingPlant17'],
+      dotDashSymptomsOnLeavesPlant17: map['dotDashSymptomsOnLeavesPlant17'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked'],
+      selectedOptionSeverityScorePlant17:
+          map['selectedOptionSeverityScorePlant17'],
+      selectedOptionVarietyPlant17: map['selectedOptionVarietyPlant17'],
+      localVarietyOtherPlant17Controller:
+          map['localVarietyOtherPlant17Controller'],
+      selectedImagePlant17Path: map['selectedImagePlant17Path'],
+      selectedImagePlant17Size: map['selectedImagePlant17Size'],
+      numberOfWinglessColoniesLeafSheathPlant17:
+          map['numberOfWinglessColoniesLeafSheathPlant17'],
+      numberOfWingedColoniesLeafSheathPlant17:
+          map['numberOfWingedColoniesLeafSheathPlant17'],
+      numberOfWinglessColoniesNeckPlant17:
+          map['numberOfWinglessColoniesNeckPlant17'],
+      numberOfWingedColoniesNeckPlant17:
+          map['numberOfWingedColoniesNeckPlant17'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant17:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant17'],
+      numberOfWingedColoniesBaseOfPseudostemPlant17:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant17'],
+      selectedOptionCMVPlant17: map['selectedOptionCMVPlant17'],
+      selectedOptionBSVPlant17: map['selectedOptionBSVPlant17'],
+      selectedOptionBXWPlant17: map['selectedOptionBXWPlant17'],
+      selectedOptionSigatokaPlant17: map['selectedOptionSigatokaPlant17'],
+      selectedOptionFusariumWiltPlant17:
+          map['selectedOptionFusariumWiltPlant17'],
+      sampleCollectedPlant17Controller: map['sampleCollectedPlant17Controller'],
+
+      //Plant18
+      totalSuckerNumberPlant18Controller:
+          map['totalSuckerNumberPlant18Controller'],
+      surveyedSuckerPlant18Controller: map['surveyedSuckerPlant18Controller'],
+      selectedOptionDiseaseStatePlant18:
+          map['selectedOptionDiseaseStatePlant18'],
+      no_symptomsPlant18: map['no_symptomsPlant18'],
+      bunchingPlant18: map['bunchingPlant18'],
+      dotDashSymptomsOnLeavesPlant18: map['dotDashSymptomsOnLeavesPlant18'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked'],
+      selectedOptionSeverityScorePlant18:
+          map['selectedOptionSeverityScorePlant18'],
+      selectedOptionVarietyPlant18: map['selectedOptionVarietyPlant18'],
+      localVarietyOtherPlant18Controller:
+          map['localVarietyOtherPlant18Controller'],
+      selectedImagePlant18Path: map['selectedImagePlant18Path'],
+      selectedImagePlant18Size: map['selectedImagePlant18Size'],
+      numberOfWinglessColoniesLeafSheathPlant18:
+          map['numberOfWinglessColoniesLeafSheathPlant18'],
+      numberOfWingedColoniesLeafSheathPlant18:
+          map['numberOfWingedColoniesLeafSheathPlant18'],
+      numberOfWinglessColoniesNeckPlant18:
+          map['numberOfWinglessColoniesNeckPlant18'],
+      numberOfWingedColoniesNeckPlant18:
+          map['numberOfWingedColoniesNeckPlant18'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant18:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant18'],
+      numberOfWingedColoniesBaseOfPseudostemPlant18:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant18'],
+      selectedOptionCMVPlant18: map['selectedOptionCMVPlant18'],
+      selectedOptionBSVPlant18: map['selectedOptionBSVPlant18'],
+      selectedOptionBXWPlant18: map['selectedOptionBXWPlant18'],
+      selectedOptionSigatokaPlant18: map['selectedOptionSigatokaPlant18'],
+      selectedOptionFusariumWiltPlant18:
+          map['selectedOptionFusariumWiltPlant18'],
+      sampleCollectedPlant18Controller: map['sampleCollectedPlant18Controller'],
+
+      //Plant19
+      totalSuckerNumberPlant19Controller:
+          map['totalSuckerNumberPlant19Controller'],
+      surveyedSuckerPlant19Controller: map['surveyedSuckerPlant19Controller'],
+      selectedOptionDiseaseStatePlant19:
+          map['selectedOptionDiseaseStatePlant19'],
+      no_symptomsPlant19: map['no_symptomsPlant19'],
+      bunchingPlant19: map['bunchingPlant19'],
+      dotDashSymptomsOnLeavesPlant19: map['dotDashSymptomsOnLeavesPlant19'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked'],
+      selectedOptionSeverityScorePlant19:
+          map['selectedOptionSeverityScorePlant19'],
+      selectedOptionVarietyPlant19: map['selectedOptionVarietyPlant19'],
+      localVarietyOtherPlant19Controller:
+          map['localVarietyOtherPlant19Controller'],
+      selectedImagePlant19Path: map['selectedImagePlant19Path'],
+      selectedImagePlant19Size: map['selectedImagePlant19Size'],
+      numberOfWinglessColoniesLeafSheathPlant19:
+          map['numberOfWinglessColoniesLeafSheathPlant19'],
+      numberOfWingedColoniesLeafSheathPlant19:
+          map['numberOfWingedColoniesLeafSheathPlant19'],
+      numberOfWinglessColoniesNeckPlant19:
+          map['numberOfWinglessColoniesNeckPlant19'],
+      numberOfWingedColoniesNeckPlant19:
+          map['numberOfWingedColoniesNeckPlant19'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant19:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant19'],
+      numberOfWingedColoniesBaseOfPseudostemPlant19:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant19'],
+      selectedOptionCMVPlant19: map['selectedOptionCMVPlant19'],
+      selectedOptionBSVPlant19: map['selectedOptionBSVPlant19'],
+      selectedOptionBXWPlant19: map['selectedOptionBXWPlant19'],
+      selectedOptionSigatokaPlant19: map['selectedOptionSigatokaPlant19'],
+      selectedOptionFusariumWiltPlant19:
+          map['selectedOptionFusariumWiltPlant19'],
+      sampleCollectedPlant19Controller: map['sampleCollectedPlant19Controller'],
+
+      //Plant20
+      totalSuckerNumberPlant20Controller:
+          map['totalSuckerNumberPlant20Controller'],
+      surveyedSuckerPlant20Controller: map['surveyedSuckerPlant20Controller'],
+      selectedOptionDiseaseStatePlant20:
+          map['selectedOptionDiseaseStatePlant20'],
+      no_symptomsPlant20: map['no_symptomsPlant20'],
+      bunchingPlant20: map['bunchingPlant20'],
+      dotDashSymptomsOnLeavesPlant20: map['dotDashSymptomsOnLeavesPlant20'],
+      dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked:
+          map['dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked'],
+      selectedOptionSeverityScorePlant20:
+          map['selectedOptionSeverityScorePlant20'],
+      selectedOptionVarietyPlant20: map['selectedOptionVarietyPlant20'],
+      localVarietyOtherPlant20Controller:
+          map['localVarietyOtherPlant20Controller'],
+      selectedImagePlant20Path: map['selectedImagePlant20Path'],
+      selectedImagePlant20Size: map['selectedImagePlant20Size'],
+      numberOfWinglessColoniesLeafSheathPlant20:
+          map['numberOfWinglessColoniesLeafSheathPlant20'],
+      numberOfWingedColoniesLeafSheathPlant20:
+          map['numberOfWingedColoniesLeafSheathPlant20'],
+      numberOfWinglessColoniesNeckPlant20:
+          map['numberOfWinglessColoniesNeckPlant20'],
+      numberOfWingedColoniesNeckPlant20:
+          map['numberOfWingedColoniesNeckPlant20'],
+      numberOfWinglessColoniesBaseOfPseudostemPlant20:
+          map['numberOfWinglessColoniesBaseOfPseudostemPlant20'],
+      numberOfWingedColoniesBaseOfPseudostemPlant20:
+          map['numberOfWingedColoniesBaseOfPseudostemPlant20'],
+      selectedOptionCMVPlant20: map['selectedOptionCMVPlant20'],
+      selectedOptionBSVPlant20: map['selectedOptionBSVPlant20'],
+      selectedOptionBXWPlant20: map['selectedOptionBXWPlant20'],
+      selectedOptionSigatokaPlant20: map['selectedOptionSigatokaPlant20'],
+      selectedOptionFusariumWiltPlant20:
+          map['selectedOptionFusariumWiltPlant20'],
+      sampleCollectedPlant20Controller: map['sampleCollectedPlant20Controller'],
     );
   }
 }

@@ -14,13 +14,22 @@ import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant08_sur
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant09_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant10_survey_banana_widget.dart';
 
-class EditViewSurveyBananaPagination extends StatelessWidget {
+class EditViewSurveyBananaPagination extends StatefulWidget {
   final SurveyBananaModel editCurrentSurvey;
   EditViewSurveyBananaPagination({super.key, required this.editCurrentSurvey});
+
+  @override
+  State<EditViewSurveyBananaPagination> createState() =>
+      _EditViewSurveyBananaPaginationState();
+}
+
+class _EditViewSurveyBananaPaginationState
+    extends State<EditViewSurveyBananaPagination> {
   final EditGestionSurveysBananaController editSurveyController =
       Get.put(EditGestionSurveysBananaController());
 
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

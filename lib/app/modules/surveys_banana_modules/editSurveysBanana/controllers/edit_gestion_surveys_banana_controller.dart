@@ -385,6 +385,9 @@ class EditGestionSurveysBananaController extends GetxController {
 
         editImagePickerFarmController.editSelectedImageFarmPath.value =
             editSurveyBanana.imageFarmPath;
+        editImagePickerFarmController.editSelectedImageFarmSize.value =
+            editSurveyBanana.imageFarmSize;
+
         //Plant 01
         editPlant1BananaController.totalSuckerNumberPlant1Controller.text =
             editSurveyBanana.totalSuckerNumberPlant1Controller.toString();
@@ -441,6 +444,12 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant1;
         editPlant1BananaController.sampleCollectedPlant1Controller.text =
             editSurveyBanana.sampleCollectedPlant1Controller;
+
+        editImagePickerPlant1Controller.editSelectedImagePlant1Path.value =
+            editSurveyBanana.selectedImagePlant1Path;
+        editImagePickerPlant1Controller.editSelectedImagePlant1Size.value =
+            editSurveyBanana.selectedImagePlant1Size;
+
         //Plant 02
         editPlant2BananaController.totalSuckerNumberPlant2Controller.text =
             editSurveyBanana.totalSuckerNumberPlant2Controller.toString();
@@ -497,6 +506,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant2;
         editPlant2BananaController.sampleCollectedPlant2Controller.text =
             editSurveyBanana.sampleCollectedPlant2Controller;
+        editImagePickerPlant2Controller.editSelectedImagePlant2Path.value =
+            editSurveyBanana.selectedImagePlant2Path;
+        editImagePickerPlant2Controller.editSelectedImagePlant2Size.value =
+            editSurveyBanana.selectedImagePlant2Size;
         //Plant 03
         editPlant3BananaController.totalSuckerNumberPlant3Controller.text =
             editSurveyBanana.totalSuckerNumberPlant3Controller.toString();
@@ -553,6 +566,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant3;
         editPlant3BananaController.sampleCollectedPlant3Controller.text =
             editSurveyBanana.sampleCollectedPlant3Controller;
+        editImagePickerPlant3Controller.editSelectedImagePlant3Path.value =
+            editSurveyBanana.selectedImagePlant3Path;
+        editImagePickerPlant3Controller.editSelectedImagePlant3Size.value =
+            editSurveyBanana.selectedImagePlant3Size;
         //Plant 04
         editPlant4BananaController.totalSuckerNumberPlant4Controller.text =
             editSurveyBanana.totalSuckerNumberPlant4Controller.toString();
@@ -609,6 +626,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant4;
         editPlant4BananaController.sampleCollectedPlant4Controller.text =
             editSurveyBanana.sampleCollectedPlant4Controller;
+        editImagePickerPlant4Controller.editSelectedImagePlant4Path.value =
+            editSurveyBanana.selectedImagePlant4Path;
+        editImagePickerPlant4Controller.editSelectedImagePlant4Size.value =
+            editSurveyBanana.selectedImagePlant4Size;
         //Plant 05
         editPlant5BananaController.totalSuckerNumberPlant5Controller.text =
             editSurveyBanana.totalSuckerNumberPlant5Controller.toString();
@@ -665,6 +686,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant5;
         editPlant5BananaController.sampleCollectedPlant5Controller.text =
             editSurveyBanana.sampleCollectedPlant5Controller;
+        editImagePickerPlant5Controller.editSelectedImagePlant5Path.value =
+            editSurveyBanana.selectedImagePlant5Path;
+        editImagePickerPlant5Controller.editSelectedImagePlant5Size.value =
+            editSurveyBanana.selectedImagePlant5Size;
         //Plant 06
         editPlant6BananaController.totalSuckerNumberPlant6Controller.text =
             editSurveyBanana.totalSuckerNumberPlant6Controller.toString();
@@ -721,6 +746,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant6;
         editPlant6BananaController.sampleCollectedPlant6Controller.text =
             editSurveyBanana.sampleCollectedPlant6Controller;
+        editImagePickerPlant6Controller.editSelectedImagePlant6Path.value =
+            editSurveyBanana.selectedImagePlant6Path;
+        editImagePickerPlant6Controller.editSelectedImagePlant6Size.value =
+            editSurveyBanana.selectedImagePlant6Size;
         //Plant 07
         editPlant7BananaController.totalSuckerNumberPlant7Controller.text =
             editSurveyBanana.totalSuckerNumberPlant7Controller.toString();
@@ -777,6 +806,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant7;
         editPlant7BananaController.sampleCollectedPlant7Controller.text =
             editSurveyBanana.sampleCollectedPlant7Controller;
+        editImagePickerPlant7Controller.editSelectedImagePlant7Path.value =
+            editSurveyBanana.selectedImagePlant7Path;
+        editImagePickerPlant7Controller.editSelectedImagePlant7Size.value =
+            editSurveyBanana.selectedImagePlant7Size;
         //Plant 08
         editPlant8BananaController.totalSuckerNumberPlant8Controller.text =
             editSurveyBanana.totalSuckerNumberPlant8Controller.toString();
@@ -833,6 +866,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant8;
         editPlant8BananaController.sampleCollectedPlant8Controller.text =
             editSurveyBanana.sampleCollectedPlant8Controller;
+        editImagePickerPlant8Controller.editSelectedImagePlant8Path.value =
+            editSurveyBanana.selectedImagePlant8Path;
+        editImagePickerPlant8Controller.editSelectedImagePlant8Size.value =
+            editSurveyBanana.selectedImagePlant8Size;
         //Plant 09
         editPlant9BananaController.totalSuckerNumberPlant9Controller.text =
             editSurveyBanana.totalSuckerNumberPlant9Controller.toString();
@@ -889,6 +926,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant9;
         editPlant9BananaController.sampleCollectedPlant9Controller.text =
             editSurveyBanana.sampleCollectedPlant9Controller;
+        editImagePickerPlant9Controller.editSelectedImagePlant9Path.value =
+            editSurveyBanana.selectedImagePlant9Path;
+        editImagePickerPlant9Controller.editSelectedImagePlant9Size.value =
+            editSurveyBanana.selectedImagePlant9Size;
         //Plant 10
         editPlant10BananaController.totalSuckerNumberPlant10Controller.text =
             editSurveyBanana.totalSuckerNumberPlant10Controller.toString();
@@ -946,6 +987,10 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedOptionFusariumWiltPlant10;
         editPlant10BananaController.sampleCollectedPlant10Controller.text =
             editSurveyBanana.sampleCollectedPlant10Controller;
+        editImagePickerPlant10Controller.editSelectedImagePlant10Path.value =
+            editSurveyBanana.selectedImagePlant10Path;
+        editImagePickerPlant10Controller.editSelectedImagePlant10Size.value =
+            editSurveyBanana.selectedImagePlant10Size;
       } else {
         print("⚠️ Aucun survey trouvé avec l'ID $id");
       }

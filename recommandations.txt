@@ -1,0 +1,5 @@
+🔥 te faire une fonction générique registerPageFocusNodes()
+
+🧼 te montrer comment réduire 50% des FocusNode
+
+🚀 optimiser l’UX clavier (Next / Done / Submit)

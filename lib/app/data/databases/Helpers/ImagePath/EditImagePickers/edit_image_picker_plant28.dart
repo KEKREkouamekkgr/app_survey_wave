@@ -10,14 +10,20 @@ class EditImagePickerPlant28Controller extends GetxController {
 
   final ImagePicker _picker = ImagePicker();
 
-
   void getImage(ImageSource imageSource) async {
     try {
-      final XFile? pickedFile =
-          await _picker.pickImage(source: imageSource);
+      final XFile? pickedFile = await _picker.pickImage(source: imageSource);
 
       if (pickedFile != null) {
         final originalFile = File(pickedFile.path);
+
+        /// Supprimer l’ancienne image si elle existe
+        if (editSelectedImagePlant28Path.value.isNotEmpty) {
+          final oldFile = File(editSelectedImagePlant28Path.value);
+          if (await oldFile.exists()) {
+            await oldFile.delete();
+          }
+        }
 
         // Compression
         final compressedFile = await FlutterImageCompress.compressAndGetFile(
@@ -30,11 +36,13 @@ class EditImagePickerPlant28Controller extends GetxController {
           editSelectedImagePlant28Path.value = compressedFile.path;
           final compressedFileSize = File(compressedFile.path).lengthSync();
           final sizeInMB = compressedFileSize / (1024 * 1024);
-          editSelectedImagePlant28Size.value = "${sizeInMB.toStringAsFixed(2)} MB";
+          editSelectedImagePlant28Size.value =
+              "${sizeInMB.toStringAsFixed(2)} MB";
         } else {
           editSelectedImagePlant28Path.value = originalFile.path;
           final sizeInMB = originalFile.lengthSync() / (1024 * 1024);
-          editSelectedImagePlant28Size.value = "${sizeInMB.toStringAsFixed(2)} MB";
+          editSelectedImagePlant28Size.value =
+              "${sizeInMB.toStringAsFixed(2)} MB";
         }
       } else {
         Get.snackbar('Erreur', 'Aucune image sélectionnée',

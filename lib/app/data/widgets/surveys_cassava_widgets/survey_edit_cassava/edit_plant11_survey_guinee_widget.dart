@@ -1002,7 +1002,7 @@ class EditPlant11SurveyGuineeWidget extends StatelessWidget {
                 ElevatedButton.icon(
                   onPressed: () {
                     editImagePickerPlant11Controller
-                        .editGetImage(ImageSource.camera);
+                        .getImage(ImageSource.camera);
                   },
                   icon: Icon(Icons.camera_alt_outlined,
                       color: AppColors.waveGreenColor), // Icône
@@ -1023,7 +1023,7 @@ class EditPlant11SurveyGuineeWidget extends StatelessWidget {
                 ElevatedButton.icon(
                   onPressed: () {
                     editImagePickerPlant11Controller
-                        .editGetImage(ImageSource.gallery);
+                        .getImage(ImageSource.gallery);
                   },
                   icon: Icon(Icons.photo,
                       color: AppColors.waveGreenColor), // Icône
