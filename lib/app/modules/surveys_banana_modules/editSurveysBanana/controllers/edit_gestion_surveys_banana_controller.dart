@@ -37,6 +37,16 @@ import '../../../../data/databases/Helpers/ImagePath/EditImagePickers/edit_image
 import '../../../../data/databases/db_local_banana.dart';
 import '../../../../data/models/banana/survey_banana_model.dart';
 import 'edit_plant10_banana_controller.dart';
+import 'edit_plant11_banana_controller.dart';
+import 'edit_plant12_banana_controller.dart';
+import 'edit_plant13_banana_controller.dart';
+import 'edit_plant14_banana_controller.dart';
+import 'edit_plant15_banana_controller.dart';
+import 'edit_plant16_banana_controller.dart';
+import 'edit_plant17_banana_controller.dart';
+import 'edit_plant18_banana_controller.dart';
+import 'edit_plant19_banana_controller.dart';
+import 'edit_plant20_banana_controller.dart';
 import 'edit_plant2_banana_controller.dart';
 import 'edit_plant3_banana_controller.dart';
 import 'edit_plant4_banana_controller.dart';
@@ -81,6 +91,36 @@ class EditGestionSurveysBananaController extends GetxController {
 
   final EditPlant10BananaController editPlant10BananaController =
       Get.put(EditPlant10BananaController());
+
+  final EditPlant11BananaController editPlant11BananaController =
+      Get.put(EditPlant11BananaController());
+
+  final EditPlant12BananaController editPlant12BananaController =
+      Get.put(EditPlant12BananaController());
+
+  final EditPlant13BananaController editPlant13BananaController =
+      Get.put(EditPlant13BananaController());
+
+  final EditPlant14BananaController editPlant14BananaController =
+      Get.put(EditPlant14BananaController());
+
+  final EditPlant15BananaController editPlant15BananaController =
+      Get.put(EditPlant15BananaController());
+
+  final EditPlant16BananaController editPlant16BananaController =
+      Get.put(EditPlant16BananaController());
+
+  final EditPlant17BananaController editPlant17BananaController =
+      Get.put(EditPlant17BananaController());
+
+  final EditPlant18BananaController editPlant18BananaController =
+      Get.put(EditPlant18BananaController());
+
+  final EditPlant19BananaController editPlant19BananaController =
+      Get.put(EditPlant19BananaController());
+
+  final EditPlant20BananaController editPlant20BananaController =
+      Get.put(EditPlant20BananaController());
 
   final EditImagePickerFarmController editImagePickerFarmController = Get.put(
     EditImagePickerFarmController(),
@@ -991,6 +1031,625 @@ class EditGestionSurveysBananaController extends GetxController {
             editSurveyBanana.selectedImagePlant10Path;
         editImagePickerPlant10Controller.editSelectedImagePlant10Size.value =
             editSurveyBanana.selectedImagePlant10Size;
+
+        //Plant11
+        editPlant11BananaController.totalSuckerNumberPlant11Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant11Controller.toString();
+        editPlant11BananaController.surveyedSuckerPlant11Controller.text =
+            editSurveyBanana.surveyedSuckerPlant11Controller.toString();
+        editPlant11BananaController.selectedOptionDiseaseStatePlant11.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant11;
+        editPlant11BananaController.no_symptomsPlant11.value =
+            editSurveyBanana.no_symptomsPlant11.toLowerCase() == 'true';
+        editPlant11BananaController.bunchingPlant11.value =
+            editSurveyBanana.bunchingPlant11.toLowerCase() == 'true';
+        editPlant11BananaController.dotDashSymptomsOnLeavesPlant11.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant11.toLowerCase() ==
+                'true';
+        editPlant11BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant11Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant11BananaController.selectedOptionSeverityScorePlant11.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant11;
+        editPlant11BananaController.selectedOptionVarietyPlant11.value =
+            editSurveyBanana.selectedOptionVarietyPlant11;
+        editPlant11BananaController.localVarietyOtherPlant11Controller.text =
+            editSurveyBanana.localVarietyOtherPlant11Controller;
+
+        editPlant11BananaController
+                .numberOfWinglessColoniesLeafSheathPlant11.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant11
+                .toString();
+        editPlant11BananaController
+                .numberOfWingedColoniesLeafSheathPlant11.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant11.toString();
+        editPlant11BananaController.numberOfWinglessColoniesNeckPlant11.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant11.toString();
+        editPlant11BananaController.numberOfWingedColoniesNeckPlant11.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant11.toString();
+        editPlant11BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant11.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant11
+                .toString();
+        editPlant11BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant11.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant11
+                .toString();
+        editPlant11BananaController.selectedOptionCMVPlant11.value =
+            editSurveyBanana.selectedOptionCMVPlant11;
+        editPlant11BananaController.selectedOptionBSVPlant11.value =
+            editSurveyBanana.selectedOptionBSVPlant11;
+        editPlant11BananaController.selectedOptionBXWPlant11.value =
+            editSurveyBanana.selectedOptionBXWPlant11;
+        editPlant11BananaController.selectedOptionSigatokaPlant11.value =
+            editSurveyBanana.selectedOptionSigatokaPlant11;
+        editPlant11BananaController.selectedOptionFusariumWiltPlant11.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant11;
+        editPlant11BananaController.sampleCollectedPlant11Controller.text =
+            editSurveyBanana.sampleCollectedPlant11Controller;
+        editImagePickerPlant11Controller.editSelectedImagePlant11Path.value =
+            editSurveyBanana.selectedImagePlant11Path;
+        editImagePickerPlant11Controller.editSelectedImagePlant11Size.value =
+            editSurveyBanana.selectedImagePlant11Size;
+
+        //Plant12
+        editPlant12BananaController.totalSuckerNumberPlant12Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant12Controller.toString();
+        editPlant12BananaController.surveyedSuckerPlant12Controller.text =
+            editSurveyBanana.surveyedSuckerPlant12Controller.toString();
+        editPlant12BananaController.selectedOptionDiseaseStatePlant12.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant12;
+        editPlant12BananaController.no_symptomsPlant12.value =
+            editSurveyBanana.no_symptomsPlant12.toLowerCase() == 'true';
+        editPlant12BananaController.bunchingPlant12.value =
+            editSurveyBanana.bunchingPlant12.toLowerCase() == 'true';
+        editPlant12BananaController.dotDashSymptomsOnLeavesPlant12.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant12.toLowerCase() ==
+                'true';
+        editPlant12BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant12Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant12BananaController.selectedOptionSeverityScorePlant12.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant12;
+        editPlant12BananaController.selectedOptionVarietyPlant12.value =
+            editSurveyBanana.selectedOptionVarietyPlant12;
+        editPlant12BananaController.localVarietyOtherPlant12Controller.text =
+            editSurveyBanana.localVarietyOtherPlant12Controller;
+
+        editPlant12BananaController
+                .numberOfWinglessColoniesLeafSheathPlant12.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant12
+                .toString();
+        editPlant12BananaController
+                .numberOfWingedColoniesLeafSheathPlant12.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant12.toString();
+        editPlant12BananaController.numberOfWinglessColoniesNeckPlant12.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant12.toString();
+        editPlant12BananaController.numberOfWingedColoniesNeckPlant12.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant12.toString();
+        editPlant12BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant12.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant12
+                .toString();
+        editPlant12BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant12.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant12
+                .toString();
+        editPlant12BananaController.selectedOptionCMVPlant12.value =
+            editSurveyBanana.selectedOptionCMVPlant12;
+        editPlant12BananaController.selectedOptionBSVPlant12.value =
+            editSurveyBanana.selectedOptionBSVPlant12;
+        editPlant12BananaController.selectedOptionBXWPlant12.value =
+            editSurveyBanana.selectedOptionBXWPlant12;
+        editPlant12BananaController.selectedOptionSigatokaPlant12.value =
+            editSurveyBanana.selectedOptionSigatokaPlant12;
+        editPlant12BananaController.selectedOptionFusariumWiltPlant12.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant12;
+        editPlant12BananaController.sampleCollectedPlant12Controller.text =
+            editSurveyBanana.sampleCollectedPlant12Controller;
+        editImagePickerPlant12Controller.editSelectedImagePlant12Path.value =
+            editSurveyBanana.selectedImagePlant12Path;
+        editImagePickerPlant12Controller.editSelectedImagePlant12Size.value =
+            editSurveyBanana.selectedImagePlant12Size;
+
+        //Plant13
+        editPlant13BananaController.totalSuckerNumberPlant13Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant13Controller.toString();
+        editPlant13BananaController.surveyedSuckerPlant13Controller.text =
+            editSurveyBanana.surveyedSuckerPlant13Controller.toString();
+        editPlant13BananaController.selectedOptionDiseaseStatePlant13.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant13;
+        editPlant13BananaController.no_symptomsPlant13.value =
+            editSurveyBanana.no_symptomsPlant13.toLowerCase() == 'true';
+        editPlant13BananaController.bunchingPlant13.value =
+            editSurveyBanana.bunchingPlant13.toLowerCase() == 'true';
+        editPlant13BananaController.dotDashSymptomsOnLeavesPlant13.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant13.toLowerCase() ==
+                'true';
+        editPlant13BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant13Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant13BananaController.selectedOptionSeverityScorePlant13.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant13;
+        editPlant13BananaController.selectedOptionVarietyPlant13.value =
+            editSurveyBanana.selectedOptionVarietyPlant13;
+        editPlant13BananaController.localVarietyOtherPlant13Controller.text =
+            editSurveyBanana.localVarietyOtherPlant13Controller;
+
+        editPlant13BananaController
+                .numberOfWinglessColoniesLeafSheathPlant13.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant13
+                .toString();
+        editPlant13BananaController
+                .numberOfWingedColoniesLeafSheathPlant13.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant13.toString();
+        editPlant13BananaController.numberOfWinglessColoniesNeckPlant13.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant13.toString();
+        editPlant13BananaController.numberOfWingedColoniesNeckPlant13.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant13.toString();
+        editPlant13BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant13.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant13
+                .toString();
+        editPlant13BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant13.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant13
+                .toString();
+        editPlant13BananaController.selectedOptionCMVPlant13.value =
+            editSurveyBanana.selectedOptionCMVPlant13;
+        editPlant13BananaController.selectedOptionBSVPlant13.value =
+            editSurveyBanana.selectedOptionBSVPlant13;
+        editPlant13BananaController.selectedOptionBXWPlant13.value =
+            editSurveyBanana.selectedOptionBXWPlant13;
+        editPlant13BananaController.selectedOptionSigatokaPlant13.value =
+            editSurveyBanana.selectedOptionSigatokaPlant13;
+        editPlant13BananaController.selectedOptionFusariumWiltPlant13.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant13;
+        editPlant13BananaController.sampleCollectedPlant13Controller.text =
+            editSurveyBanana.sampleCollectedPlant13Controller;
+        editImagePickerPlant13Controller.editSelectedImagePlant13Path.value =
+            editSurveyBanana.selectedImagePlant13Path;
+        editImagePickerPlant13Controller.editSelectedImagePlant13Size.value =
+            editSurveyBanana.selectedImagePlant13Size;
+
+        //Plant14
+        editPlant14BananaController.totalSuckerNumberPlant14Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant14Controller.toString();
+        editPlant14BananaController.surveyedSuckerPlant14Controller.text =
+            editSurveyBanana.surveyedSuckerPlant14Controller.toString();
+        editPlant14BananaController.selectedOptionDiseaseStatePlant14.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant14;
+        editPlant14BananaController.no_symptomsPlant14.value =
+            editSurveyBanana.no_symptomsPlant14.toLowerCase() == 'true';
+        editPlant14BananaController.bunchingPlant14.value =
+            editSurveyBanana.bunchingPlant14.toLowerCase() == 'true';
+        editPlant14BananaController.dotDashSymptomsOnLeavesPlant14.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant14.toLowerCase() ==
+                'true';
+        editPlant14BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant14Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant14BananaController.selectedOptionSeverityScorePlant14.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant14;
+        editPlant14BananaController.selectedOptionVarietyPlant14.value =
+            editSurveyBanana.selectedOptionVarietyPlant14;
+        editPlant14BananaController.localVarietyOtherPlant14Controller.text =
+            editSurveyBanana.localVarietyOtherPlant14Controller;
+
+        editPlant14BananaController
+                .numberOfWinglessColoniesLeafSheathPlant14.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant14
+                .toString();
+        editPlant14BananaController
+                .numberOfWingedColoniesLeafSheathPlant14.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant14.toString();
+        editPlant14BananaController.numberOfWinglessColoniesNeckPlant14.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant14.toString();
+        editPlant14BananaController.numberOfWingedColoniesNeckPlant14.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant14.toString();
+        editPlant14BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant14.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant14
+                .toString();
+        editPlant14BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant14.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant14
+                .toString();
+        editPlant14BananaController.selectedOptionCMVPlant14.value =
+            editSurveyBanana.selectedOptionCMVPlant14;
+        editPlant14BananaController.selectedOptionBSVPlant14.value =
+            editSurveyBanana.selectedOptionBSVPlant14;
+        editPlant14BananaController.selectedOptionBXWPlant14.value =
+            editSurveyBanana.selectedOptionBXWPlant14;
+        editPlant14BananaController.selectedOptionSigatokaPlant14.value =
+            editSurveyBanana.selectedOptionSigatokaPlant14;
+        editPlant14BananaController.selectedOptionFusariumWiltPlant14.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant14;
+        editPlant14BananaController.sampleCollectedPlant14Controller.text =
+            editSurveyBanana.sampleCollectedPlant14Controller;
+        editImagePickerPlant14Controller.editSelectedImagePlant14Path.value =
+            editSurveyBanana.selectedImagePlant14Path;
+        editImagePickerPlant14Controller.editSelectedImagePlant14Size.value =
+            editSurveyBanana.selectedImagePlant14Size;
+
+        //Plant15
+        editPlant15BananaController.totalSuckerNumberPlant15Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant15Controller.toString();
+        editPlant15BananaController.surveyedSuckerPlant15Controller.text =
+            editSurveyBanana.surveyedSuckerPlant15Controller.toString();
+        editPlant15BananaController.selectedOptionDiseaseStatePlant15.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant15;
+        editPlant15BananaController.no_symptomsPlant15.value =
+            editSurveyBanana.no_symptomsPlant15.toLowerCase() == 'true';
+        editPlant15BananaController.bunchingPlant15.value =
+            editSurveyBanana.bunchingPlant15.toLowerCase() == 'true';
+        editPlant15BananaController.dotDashSymptomsOnLeavesPlant15.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant15.toLowerCase() ==
+                'true';
+        editPlant15BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant15Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant15BananaController.selectedOptionSeverityScorePlant15.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant15;
+        editPlant15BananaController.selectedOptionVarietyPlant15.value =
+            editSurveyBanana.selectedOptionVarietyPlant15;
+        editPlant15BananaController.localVarietyOtherPlant15Controller.text =
+            editSurveyBanana.localVarietyOtherPlant15Controller;
+
+        editPlant15BananaController
+                .numberOfWinglessColoniesLeafSheathPlant15.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant15
+                .toString();
+        editPlant15BananaController
+                .numberOfWingedColoniesLeafSheathPlant15.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant15.toString();
+        editPlant15BananaController.numberOfWinglessColoniesNeckPlant15.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant15.toString();
+        editPlant15BananaController.numberOfWingedColoniesNeckPlant15.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant15.toString();
+        editPlant15BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant15.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant15
+                .toString();
+        editPlant15BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant15.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant15
+                .toString();
+        editPlant15BananaController.selectedOptionCMVPlant15.value =
+            editSurveyBanana.selectedOptionCMVPlant15;
+        editPlant15BananaController.selectedOptionBSVPlant15.value =
+            editSurveyBanana.selectedOptionBSVPlant15;
+        editPlant15BananaController.selectedOptionBXWPlant15.value =
+            editSurveyBanana.selectedOptionBXWPlant15;
+        editPlant15BananaController.selectedOptionSigatokaPlant15.value =
+            editSurveyBanana.selectedOptionSigatokaPlant15;
+        editPlant15BananaController.selectedOptionFusariumWiltPlant15.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant15;
+        editPlant15BananaController.sampleCollectedPlant15Controller.text =
+            editSurveyBanana.sampleCollectedPlant15Controller;
+        editImagePickerPlant15Controller.editSelectedImagePlant15Path.value =
+            editSurveyBanana.selectedImagePlant15Path;
+        editImagePickerPlant15Controller.editSelectedImagePlant15Size.value =
+            editSurveyBanana.selectedImagePlant15Size;
+
+        //Plant16
+        editPlant16BananaController.totalSuckerNumberPlant16Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant16Controller.toString();
+        editPlant16BananaController.surveyedSuckerPlant16Controller.text =
+            editSurveyBanana.surveyedSuckerPlant16Controller.toString();
+        editPlant16BananaController.selectedOptionDiseaseStatePlant16.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant16;
+        editPlant16BananaController.no_symptomsPlant16.value =
+            editSurveyBanana.no_symptomsPlant16.toLowerCase() == 'true';
+        editPlant16BananaController.bunchingPlant16.value =
+            editSurveyBanana.bunchingPlant16.toLowerCase() == 'true';
+        editPlant16BananaController.dotDashSymptomsOnLeavesPlant16.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant16.toLowerCase() ==
+                'true';
+        editPlant16BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant16Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant16BananaController.selectedOptionSeverityScorePlant16.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant16;
+        editPlant16BananaController.selectedOptionVarietyPlant16.value =
+            editSurveyBanana.selectedOptionVarietyPlant16;
+        editPlant16BananaController.localVarietyOtherPlant16Controller.text =
+            editSurveyBanana.localVarietyOtherPlant16Controller;
+
+        editPlant16BananaController
+                .numberOfWinglessColoniesLeafSheathPlant16.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant16
+                .toString();
+        editPlant16BananaController
+                .numberOfWingedColoniesLeafSheathPlant16.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant16.toString();
+        editPlant16BananaController.numberOfWinglessColoniesNeckPlant16.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant16.toString();
+        editPlant16BananaController.numberOfWingedColoniesNeckPlant16.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant16.toString();
+        editPlant16BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant16.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant16
+                .toString();
+        editPlant16BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant16.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant16
+                .toString();
+        editPlant16BananaController.selectedOptionCMVPlant16.value =
+            editSurveyBanana.selectedOptionCMVPlant16;
+        editPlant16BananaController.selectedOptionBSVPlant16.value =
+            editSurveyBanana.selectedOptionBSVPlant16;
+        editPlant16BananaController.selectedOptionBXWPlant16.value =
+            editSurveyBanana.selectedOptionBXWPlant16;
+        editPlant16BananaController.selectedOptionSigatokaPlant16.value =
+            editSurveyBanana.selectedOptionSigatokaPlant16;
+        editPlant16BananaController.selectedOptionFusariumWiltPlant16.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant16;
+        editPlant16BananaController.sampleCollectedPlant16Controller.text =
+            editSurveyBanana.sampleCollectedPlant16Controller;
+        editImagePickerPlant16Controller.editSelectedImagePlant16Path.value =
+            editSurveyBanana.selectedImagePlant16Path;
+        editImagePickerPlant16Controller.editSelectedImagePlant16Size.value =
+            editSurveyBanana.selectedImagePlant16Size;
+        //Plant17
+        editPlant17BananaController.totalSuckerNumberPlant17Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant17Controller.toString();
+        editPlant17BananaController.surveyedSuckerPlant17Controller.text =
+            editSurveyBanana.surveyedSuckerPlant17Controller.toString();
+        editPlant17BananaController.selectedOptionDiseaseStatePlant17.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant17;
+        editPlant17BananaController.no_symptomsPlant17.value =
+            editSurveyBanana.no_symptomsPlant17.toLowerCase() == 'true';
+        editPlant17BananaController.bunchingPlant17.value =
+            editSurveyBanana.bunchingPlant17.toLowerCase() == 'true';
+        editPlant17BananaController.dotDashSymptomsOnLeavesPlant17.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant17.toLowerCase() ==
+                'true';
+        editPlant17BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant17Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant17BananaController.selectedOptionSeverityScorePlant17.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant17;
+        editPlant17BananaController.selectedOptionVarietyPlant17.value =
+            editSurveyBanana.selectedOptionVarietyPlant17;
+        editPlant17BananaController.localVarietyOtherPlant17Controller.text =
+            editSurveyBanana.localVarietyOtherPlant17Controller;
+
+        editPlant17BananaController
+                .numberOfWinglessColoniesLeafSheathPlant17.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant17
+                .toString();
+        editPlant17BananaController
+                .numberOfWingedColoniesLeafSheathPlant17.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant17.toString();
+        editPlant17BananaController.numberOfWinglessColoniesNeckPlant17.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant17.toString();
+        editPlant17BananaController.numberOfWingedColoniesNeckPlant17.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant17.toString();
+        editPlant17BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant17.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant17
+                .toString();
+        editPlant17BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant17.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant17
+                .toString();
+        editPlant17BananaController.selectedOptionCMVPlant17.value =
+            editSurveyBanana.selectedOptionCMVPlant17;
+        editPlant17BananaController.selectedOptionBSVPlant17.value =
+            editSurveyBanana.selectedOptionBSVPlant17;
+        editPlant17BananaController.selectedOptionBXWPlant17.value =
+            editSurveyBanana.selectedOptionBXWPlant17;
+        editPlant17BananaController.selectedOptionSigatokaPlant17.value =
+            editSurveyBanana.selectedOptionSigatokaPlant17;
+        editPlant17BananaController.selectedOptionFusariumWiltPlant17.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant17;
+        editPlant17BananaController.sampleCollectedPlant17Controller.text =
+            editSurveyBanana.sampleCollectedPlant17Controller;
+        editImagePickerPlant17Controller.editSelectedImagePlant17Path.value =
+            editSurveyBanana.selectedImagePlant17Path;
+        editImagePickerPlant17Controller.editSelectedImagePlant17Size.value =
+            editSurveyBanana.selectedImagePlant17Size;
+
+        //Plant18
+        editPlant18BananaController.totalSuckerNumberPlant18Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant18Controller.toString();
+        editPlant18BananaController.surveyedSuckerPlant18Controller.text =
+            editSurveyBanana.surveyedSuckerPlant18Controller.toString();
+        editPlant18BananaController.selectedOptionDiseaseStatePlant18.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant18;
+        editPlant18BananaController.no_symptomsPlant18.value =
+            editSurveyBanana.no_symptomsPlant18.toLowerCase() == 'true';
+        editPlant18BananaController.bunchingPlant18.value =
+            editSurveyBanana.bunchingPlant18.toLowerCase() == 'true';
+        editPlant18BananaController.dotDashSymptomsOnLeavesPlant18.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant18.toLowerCase() ==
+                'true';
+        editPlant18BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant18Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant18BananaController.selectedOptionSeverityScorePlant18.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant18;
+        editPlant18BananaController.selectedOptionVarietyPlant18.value =
+            editSurveyBanana.selectedOptionVarietyPlant18;
+        editPlant18BananaController.localVarietyOtherPlant18Controller.text =
+            editSurveyBanana.localVarietyOtherPlant18Controller;
+
+        editPlant18BananaController
+                .numberOfWinglessColoniesLeafSheathPlant18.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant18
+                .toString();
+        editPlant18BananaController
+                .numberOfWingedColoniesLeafSheathPlant18.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant18.toString();
+        editPlant18BananaController.numberOfWinglessColoniesNeckPlant18.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant18.toString();
+        editPlant18BananaController.numberOfWingedColoniesNeckPlant18.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant18.toString();
+        editPlant18BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant18.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant18
+                .toString();
+        editPlant18BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant18.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant18
+                .toString();
+        editPlant18BananaController.selectedOptionCMVPlant18.value =
+            editSurveyBanana.selectedOptionCMVPlant18;
+        editPlant18BananaController.selectedOptionBSVPlant18.value =
+            editSurveyBanana.selectedOptionBSVPlant18;
+        editPlant18BananaController.selectedOptionBXWPlant18.value =
+            editSurveyBanana.selectedOptionBXWPlant18;
+        editPlant18BananaController.selectedOptionSigatokaPlant18.value =
+            editSurveyBanana.selectedOptionSigatokaPlant18;
+        editPlant18BananaController.selectedOptionFusariumWiltPlant18.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant18;
+        editPlant18BananaController.sampleCollectedPlant18Controller.text =
+            editSurveyBanana.sampleCollectedPlant18Controller;
+        editImagePickerPlant18Controller.editSelectedImagePlant18Path.value =
+            editSurveyBanana.selectedImagePlant18Path;
+        editImagePickerPlant18Controller.editSelectedImagePlant18Size.value =
+            editSurveyBanana.selectedImagePlant18Size;
+
+        //Plant19
+        editPlant19BananaController.totalSuckerNumberPlant19Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant19Controller.toString();
+        editPlant19BananaController.surveyedSuckerPlant19Controller.text =
+            editSurveyBanana.surveyedSuckerPlant19Controller.toString();
+        editPlant19BananaController.selectedOptionDiseaseStatePlant19.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant19;
+        editPlant19BananaController.no_symptomsPlant19.value =
+            editSurveyBanana.no_symptomsPlant19.toLowerCase() == 'true';
+        editPlant19BananaController.bunchingPlant19.value =
+            editSurveyBanana.bunchingPlant19.toLowerCase() == 'true';
+        editPlant19BananaController.dotDashSymptomsOnLeavesPlant19.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant19.toLowerCase() ==
+                'true';
+        editPlant19BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant19Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant19BananaController.selectedOptionSeverityScorePlant19.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant19;
+        editPlant19BananaController.selectedOptionVarietyPlant19.value =
+            editSurveyBanana.selectedOptionVarietyPlant19;
+        editPlant19BananaController.localVarietyOtherPlant19Controller.text =
+            editSurveyBanana.localVarietyOtherPlant19Controller;
+
+        editPlant19BananaController
+                .numberOfWinglessColoniesLeafSheathPlant19.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant19
+                .toString();
+        editPlant19BananaController
+                .numberOfWingedColoniesLeafSheathPlant19.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant19.toString();
+        editPlant19BananaController.numberOfWinglessColoniesNeckPlant19.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant19.toString();
+        editPlant19BananaController.numberOfWingedColoniesNeckPlant19.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant19.toString();
+        editPlant19BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant19.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant19
+                .toString();
+        editPlant19BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant19.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant19
+                .toString();
+        editPlant19BananaController.selectedOptionCMVPlant19.value =
+            editSurveyBanana.selectedOptionCMVPlant19;
+        editPlant19BananaController.selectedOptionBSVPlant19.value =
+            editSurveyBanana.selectedOptionBSVPlant19;
+        editPlant19BananaController.selectedOptionBXWPlant19.value =
+            editSurveyBanana.selectedOptionBXWPlant19;
+        editPlant19BananaController.selectedOptionSigatokaPlant19.value =
+            editSurveyBanana.selectedOptionSigatokaPlant19;
+        editPlant19BananaController.selectedOptionFusariumWiltPlant19.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant19;
+        editPlant19BananaController.sampleCollectedPlant19Controller.text =
+            editSurveyBanana.sampleCollectedPlant19Controller;
+        editImagePickerPlant19Controller.editSelectedImagePlant19Path.value =
+            editSurveyBanana.selectedImagePlant19Path;
+        editImagePickerPlant19Controller.editSelectedImagePlant19Size.value =
+            editSurveyBanana.selectedImagePlant19Size;
+
+        //Plant20
+        editPlant20BananaController.totalSuckerNumberPlant20Controller.text =
+            editSurveyBanana.totalSuckerNumberPlant20Controller.toString();
+        editPlant20BananaController.surveyedSuckerPlant20Controller.text =
+            editSurveyBanana.surveyedSuckerPlant20Controller.toString();
+        editPlant20BananaController.selectedOptionDiseaseStatePlant20.value =
+            editSurveyBanana.selectedOptionDiseaseStatePlant20;
+        editPlant20BananaController.no_symptomsPlant20.value =
+            editSurveyBanana.no_symptomsPlant20.toLowerCase() == 'true';
+        editPlant20BananaController.bunchingPlant20.value =
+            editSurveyBanana.bunchingPlant20.toLowerCase() == 'true';
+        editPlant20BananaController.dotDashSymptomsOnLeavesPlant20.value =
+            editSurveyBanana.dotDashSymptomsOnLeavesPlant20.toLowerCase() ==
+                'true';
+        editPlant20BananaController
+                .dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked.value =
+            editSurveyBanana.dotDashSymptomsOnPetiolesOrPseudostemPlant20Checked
+                    .toLowerCase() ==
+                'true';
+        editPlant20BananaController.selectedOptionSeverityScorePlant20.value =
+            editSurveyBanana.selectedOptionSeverityScorePlant20;
+        editPlant20BananaController.selectedOptionVarietyPlant20.value =
+            editSurveyBanana.selectedOptionVarietyPlant20;
+        editPlant20BananaController.localVarietyOtherPlant20Controller.text =
+            editSurveyBanana.localVarietyOtherPlant20Controller;
+
+        editPlant20BananaController
+                .numberOfWinglessColoniesLeafSheathPlant20.text =
+            editSurveyBanana.numberOfWinglessColoniesLeafSheathPlant20
+                .toString();
+        editPlant20BananaController
+                .numberOfWingedColoniesLeafSheathPlant20.text =
+            editSurveyBanana.numberOfWingedColoniesLeafSheathPlant20.toString();
+        editPlant20BananaController.numberOfWinglessColoniesNeckPlant20.text =
+            editSurveyBanana.numberOfWinglessColoniesNeckPlant20.toString();
+        editPlant20BananaController.numberOfWingedColoniesNeckPlant20.text =
+            editSurveyBanana.numberOfWingedColoniesNeckPlant20.toString();
+        editPlant20BananaController
+                .numberOfWinglessColoniesBaseOfPseudostemPlant20.text =
+            editSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant20
+                .toString();
+        editPlant20BananaController
+                .numberOfWingedColoniesBaseOfPseudostemPlant20.text =
+            editSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant20
+                .toString();
+        editPlant20BananaController.selectedOptionCMVPlant20.value =
+            editSurveyBanana.selectedOptionCMVPlant20;
+        editPlant20BananaController.selectedOptionBSVPlant20.value =
+            editSurveyBanana.selectedOptionBSVPlant20;
+        editPlant20BananaController.selectedOptionBXWPlant20.value =
+            editSurveyBanana.selectedOptionBXWPlant20;
+        editPlant20BananaController.selectedOptionSigatokaPlant20.value =
+            editSurveyBanana.selectedOptionSigatokaPlant20;
+        editPlant20BananaController.selectedOptionFusariumWiltPlant20.value =
+            editSurveyBanana.selectedOptionFusariumWiltPlant20;
+        editPlant20BananaController.sampleCollectedPlant20Controller.text =
+            editSurveyBanana.sampleCollectedPlant20Controller;
+        editImagePickerPlant20Controller.editSelectedImagePlant20Path.value =
+            editSurveyBanana.selectedImagePlant20Path;
+        editImagePickerPlant20Controller.editSelectedImagePlant20Size.value =
+            editSurveyBanana.selectedImagePlant20Size;
       } else {
         print("⚠️ Aucun survey trouvé avec l'ID $id");
       }

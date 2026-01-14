@@ -13,6 +13,16 @@ import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant07_sur
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant08_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant09_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant10_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant11_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant12_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant13_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant14_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant15_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant16_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant17_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant18_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant19_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant20_survey_banana_widget.dart';
 
 class EditViewSurveyBananaPagination extends StatefulWidget {
   final SurveyBananaModel editCurrentSurvey;
@@ -66,6 +76,26 @@ class _EditViewSurveyBananaPaginationState
                   EditPlant09SurveyBananaWidget(),
                   // Page 11
                   EditPlant10SurveyBananaWidget(),
+                  // Page 12
+                  EditPlant11SurveyBananaWidget(),
+                  // Page 13
+                  EditPlant12SurveyBananaWidget(),
+                  // Page 14
+                  EditPlant13SurveyBananaWidget(),
+                  // Page 15
+                  EditPlant14SurveyBananaWidget(),
+                  // Page 16
+                  EditPlant15SurveyBananaWidget(),
+                  // Page 17
+                  EditPlant16SurveyBananaWidget(),
+                  // Page 18
+                  EditPlant17SurveyBananaWidget(),
+                  // Page 19
+                  EditPlant18SurveyBananaWidget(),
+                  // Page 20
+                  EditPlant19SurveyBananaWidget(),
+                  // Page 21
+                  EditPlant20SurveyBananaWidget(),
                 ],
               ),
             ),

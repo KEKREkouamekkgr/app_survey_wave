@@ -146,7 +146,6 @@ class SurveyPaginationBanana extends StatelessWidget {
                             .pageFormKeys[index].currentState
                             ?.validate() ??
                         true;
-
                     if (!isValid) {
                       Get.snackbar(
                         'Erreur',
@@ -156,7 +155,6 @@ class SurveyPaginationBanana extends StatelessWidget {
                       );
                       return;
                     }
-
                     // 🔚 DERNIÈRE PAGE → SUBMIT
                     if (index == addSurveyControllerBanana.pageTotal.value) {
                       addSurveyControllerBanana.submitForm();

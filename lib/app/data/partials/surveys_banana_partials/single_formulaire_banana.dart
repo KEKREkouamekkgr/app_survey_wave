@@ -13,6 +13,16 @@ import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant07
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant08_survey_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant09_survey_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant10_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant11_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant12_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant13_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant14_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant15_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant16_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant17_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant18_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant19_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant20_survey_widget.dart';
 
 class SingleViewSurveyBananaPagination extends StatelessWidget {
   final SurveyBananaModel singleViewCurrentSurvey;
@@ -23,7 +33,7 @@ class SingleViewSurveyBananaPagination extends StatelessWidget {
   Widget build(BuildContext context) {
     final SingleGestionSurveysBananaController
         singleViewSurveyBananaController =
-        Get.find<SingleGestionSurveysBananaController>();
+        Get.put(SingleGestionSurveysBananaController());
     final GlobalKey<FormState> formKey = GlobalKey<FormState>();
 
     return Scaffold(
@@ -60,6 +70,26 @@ class SingleViewSurveyBananaPagination extends StatelessWidget {
                   SinglePlant09SurveyBananaWidget(),
                   // Page 10
                   SinglePlant10SurveyBananaWidget(),
+                  // Page 11
+                  SinglePlant11SurveyBananaWidget(),
+                  // Page 12
+                  SinglePlant12SurveyBananaWidget(),
+                  // Page 12
+                  SinglePlant13SurveyBananaWidget(),
+                  // Page 13
+                  SinglePlant14SurveyBananaWidget(),
+                  // Page 14
+                  SinglePlant15SurveyBananaWidget(),
+                  // Page 15
+                  SinglePlant16SurveyBananaWidget(),
+                  // Page 16
+                  SinglePlant17SurveyBananaWidget(),
+                  // Page 17
+                  SinglePlant18SurveyBananaWidget(),
+                  // Page 18
+                  SinglePlant19SurveyBananaWidget(),
+                  // Page 19
+                  SinglePlant20SurveyBananaWidget(),
                 ],
               ),
             ),

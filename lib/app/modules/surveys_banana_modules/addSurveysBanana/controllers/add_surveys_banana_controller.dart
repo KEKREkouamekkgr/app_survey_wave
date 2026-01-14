@@ -151,7 +151,7 @@ class AddSurveyControllerBanana extends GetxController {
   }
 
   final List<GlobalKey<FormState>> pageFormKeys =
-      List.generate(11, (_) => GlobalKey<FormState>());
+      List.generate(21, (_) => GlobalKey<FormState>());
 
   Future<void> submitForm() async {
     // Simulate a network request or form submission delay

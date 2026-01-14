@@ -23,7 +23,7 @@ class SinglePlant05SurveyBananaWidget extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
             Text(
-              'plant1_page2'.tr,
+              'plant5_page6'.tr,
               style: TextStyle(
                 fontSize: 22.0, // Taille de police
                 fontWeight: FontWeight.bold, // Style en gras

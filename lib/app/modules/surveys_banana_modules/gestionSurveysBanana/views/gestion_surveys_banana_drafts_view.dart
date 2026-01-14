@@ -60,18 +60,18 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      survey.fnController ?? "Sans titre",
+                      survey.fnController,
                       style:
                           TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 5),
                     Text(
-                      survey.lfssController ?? "Sans titre",
+                      survey.lfssController,
                       style:
                           TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 5),
-                    Text(survey.formattedDatePage1 ?? "Pas de description"),
+                    Text(survey.formattedDatePage1),
                     SizedBox(height: 10),
                     Row(
                       mainAxisAlignment: MainAxisAlignment
