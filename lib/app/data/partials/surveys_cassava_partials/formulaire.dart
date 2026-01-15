@@ -33,9 +33,17 @@ import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_cass
 import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_cassava/plant30_survey_guinee_widget.dart';
 import 'package:wave_center/app/modules/surveys_cassava_modules/addSurveysCassava/controllers/survey_controller.dart';
 
-class SurveyPagination extends StatelessWidget {
-  final SurveyController surveyController = Get.put(SurveyController());
+class SurveyPagination extends StatefulWidget {
+  @override
+  State<SurveyPagination> createState() => _SurveyPaginationState();
+}
+
+class _SurveyPaginationState extends State<SurveyPagination> {
+  final SurveyController surveyController =
+      Get.put(SurveyController(), permanent: true);
+
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

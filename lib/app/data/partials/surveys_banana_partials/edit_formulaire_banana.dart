@@ -23,6 +23,16 @@ import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant17_sur
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant18_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant19_survey_banana_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant20_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant21_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant22_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant23_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant24_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant25_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant26_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant27_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant28_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant29_survey_banana_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_edit_banana/edit_plant30_survey_banana_widget.dart';
 
 class EditViewSurveyBananaPagination extends StatefulWidget {
   final SurveyBananaModel editCurrentSurvey;
@@ -36,7 +46,7 @@ class EditViewSurveyBananaPagination extends StatefulWidget {
 class _EditViewSurveyBananaPaginationState
     extends State<EditViewSurveyBananaPagination> {
   final EditGestionSurveysBananaController editSurveyController =
-      Get.put(EditGestionSurveysBananaController());
+      Get.put(EditGestionSurveysBananaController(), permanent: true);
 
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
 
@@ -96,6 +106,26 @@ class _EditViewSurveyBananaPaginationState
                   EditPlant19SurveyBananaWidget(),
                   // Page 21
                   EditPlant20SurveyBananaWidget(),
+                  // Page 22
+                  EditPlant21SurveyBananaWidget(),
+                  // Page 23
+                  EditPlant22SurveyBananaWidget(),
+                  // Page 24
+                  EditPlant23SurveyBananaWidget(),
+                  // Page 25
+                  EditPlant24SurveyBananaWidget(),
+                  // Page 26
+                  EditPlant25SurveyBananaWidget(),
+                  // Page 27
+                  EditPlant26SurveyBananaWidget(),
+                  // Page 28
+                  EditPlant27SurveyBananaWidget(),
+                  // Page 29
+                  EditPlant28SurveyBananaWidget(),
+                  // Page 30
+                  EditPlant29SurveyBananaWidget(),
+                  // Page 31
+                  EditPlant30SurveyBananaWidget(),
                 ],
               ),
             ),

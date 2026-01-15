@@ -17,7 +17,17 @@ import 'single_plant18_banana_controller.dart';
 import 'single_plant19_banana_controller.dart';
 import 'single_plant1_banana_controller.dart';
 import 'single_plant20_banana_controller.dart';
+import 'single_plant21_banana_controller.dart';
+import 'single_plant22_banana_controller.dart';
+import 'single_plant23_banana_controller.dart';
+import 'single_plant24_banana_controller.dart';
+import 'single_plant25_banana_controller.dart';
+import 'single_plant26_banana_controller.dart';
+import 'single_plant27_banana_controller.dart';
+import 'single_plant28_banana_controller.dart';
+import 'single_plant29_banana_controller.dart';
 import 'single_plant2_banana_controller.dart';
+import 'single_plant30_banana_controller.dart';
 import 'single_plant3_banana_controller.dart';
 import 'single_plant4_banana_controller.dart';
 import 'single_plant5_banana_controller.dart';
@@ -82,6 +92,36 @@ class SingleGestionSurveysBananaController extends GetxController {
 
   final SinglePlant20BananaController singlePlant20BananaController =
       Get.put(SinglePlant20BananaController());
+
+  final SinglePlant21BananaController singlePlant21BananaController =
+      Get.put(SinglePlant21BananaController());
+
+  final SinglePlant22BananaController singlePlant22BananaController =
+      Get.put(SinglePlant22BananaController());
+
+  final SinglePlant23BananaController singlePlant23BananaController =
+      Get.put(SinglePlant23BananaController());
+
+  final SinglePlant24BananaController singlePlant24BananaController =
+      Get.put(SinglePlant24BananaController());
+
+  final SinglePlant25BananaController singlePlant25BananaController =
+      Get.put(SinglePlant25BananaController());
+
+  final SinglePlant26BananaController singlePlant26BananaController =
+      Get.put(SinglePlant26BananaController());
+
+  final SinglePlant27BananaController singlePlant27BananaController =
+      Get.put(SinglePlant27BananaController());
+
+  final SinglePlant28BananaController singlePlant28BananaController =
+      Get.put(SinglePlant28BananaController());
+
+  final SinglePlant29BananaController singlePlant29BananaController =
+      Get.put(SinglePlant29BananaController());
+
+  final SinglePlant30BananaController singlePlant30BananaController =
+      Get.put(SinglePlant30BananaController());
 
   @override
   void onInit() {
@@ -1646,6 +1686,726 @@ class SingleGestionSurveysBananaController extends GetxController {
           singleSurveyBanana.selectedOptionFusariumWiltPlant20;
       singlePlant20BananaController.sampleCollectedPlant20Controller.text =
           singleSurveyBanana.sampleCollectedPlant20Controller;
+
+      //Plant 21
+      singlePlant21BananaController.totalSuckerNumberPlant21Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant21Controller).toString();
+      singlePlant21BananaController.surveyedSuckerPlant21Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant21Controller).toString();
+      singlePlant21BananaController.selectedOptionDiseaseStatePlant21.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant21;
+      singlePlant21BananaController.no_symptomsPlant21.value =
+          singleSurveyBanana.no_symptomsPlant21 == 'true' ? true : false;
+      singlePlant21BananaController.bunchingPlant21.value =
+          singleSurveyBanana.bunchingPlant21 == 'true' ? true : false;
+      singlePlant21BananaController.dotDashSymptomsOnLeavesPlant21.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant21 == 'true'
+              ? true
+              : false;
+      singlePlant21BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant21Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant21Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant21BananaController.selectedOptionSeverityScorePlant21.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant21;
+      singlePlant21BananaController.selectedOptionVarietyPlant21.value =
+          singleSurveyBanana.selectedOptionVarietyPlant21;
+      singlePlant21BananaController.localVarietyOtherPlant21Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant21Controller;
+
+      singlePlant21BananaController.selectedImagePlant21Path.value =
+          singleSurveyBanana.selectedImagePlant21Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant21Path}');
+      singlePlant21BananaController.selectedImagePlant21Size.value =
+          singleSurveyBanana.selectedImagePlant21Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant21Size}');
+
+      singlePlant21BananaController
+              .numberOfWinglessColoniesLeafSheathPlant21.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant21)
+              .toString();
+      singlePlant21BananaController
+              .numberOfWingedColoniesLeafSheathPlant21.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant21)
+              .toString();
+      singlePlant21BananaController.numberOfWinglessColoniesNeckPlant21.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant21).toString();
+      singlePlant21BananaController.numberOfWingedColoniesNeckPlant21.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant21).toString();
+      singlePlant21BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant21.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant21)
+              .toString();
+      singlePlant21BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant21.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant21)
+              .toString();
+      singlePlant21BananaController.selectedOptionCMVPlant21.value =
+          singleSurveyBanana.selectedOptionCMVPlant21;
+      singlePlant21BananaController.selectedOptionBSVPlant21.value =
+          singleSurveyBanana.selectedOptionBSVPlant21;
+      singlePlant21BananaController.selectedOptionBXWPlant21.value =
+          singleSurveyBanana.selectedOptionBXWPlant21;
+      singlePlant21BananaController.selectedOptionSigatokaPlant21.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant21;
+      singlePlant21BananaController.selectedOptionFusariumWiltPlant21.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant21;
+      singlePlant21BananaController.sampleCollectedPlant21Controller.text =
+          singleSurveyBanana.sampleCollectedPlant21Controller;
+
+      //Plant 22
+      singlePlant22BananaController.totalSuckerNumberPlant22Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant22Controller).toString();
+      singlePlant22BananaController.surveyedSuckerPlant22Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant22Controller).toString();
+      singlePlant22BananaController.selectedOptionDiseaseStatePlant22.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant22;
+      singlePlant22BananaController.no_symptomsPlant22.value =
+          singleSurveyBanana.no_symptomsPlant22 == 'true' ? true : false;
+      singlePlant22BananaController.bunchingPlant22.value =
+          singleSurveyBanana.bunchingPlant22 == 'true' ? true : false;
+      singlePlant22BananaController.dotDashSymptomsOnLeavesPlant22.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant22 == 'true'
+              ? true
+              : false;
+      singlePlant22BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant22Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant22Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant22BananaController.selectedOptionSeverityScorePlant22.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant22;
+      singlePlant22BananaController.selectedOptionVarietyPlant22.value =
+          singleSurveyBanana.selectedOptionVarietyPlant22;
+      singlePlant22BananaController.localVarietyOtherPlant22Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant22Controller;
+
+      singlePlant22BananaController.selectedImagePlant22Path.value =
+          singleSurveyBanana.selectedImagePlant22Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant22Path}');
+      singlePlant22BananaController.selectedImagePlant22Size.value =
+          singleSurveyBanana.selectedImagePlant22Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant22Size}');
+
+      singlePlant22BananaController
+              .numberOfWinglessColoniesLeafSheathPlant22.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant22)
+              .toString();
+      singlePlant22BananaController
+              .numberOfWingedColoniesLeafSheathPlant22.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant22)
+              .toString();
+      singlePlant22BananaController.numberOfWinglessColoniesNeckPlant22.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant22).toString();
+      singlePlant22BananaController.numberOfWingedColoniesNeckPlant22.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant22).toString();
+      singlePlant22BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant22.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant22)
+              .toString();
+      singlePlant22BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant22.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant22)
+              .toString();
+      singlePlant22BananaController.selectedOptionCMVPlant22.value =
+          singleSurveyBanana.selectedOptionCMVPlant22;
+      singlePlant22BananaController.selectedOptionBSVPlant22.value =
+          singleSurveyBanana.selectedOptionBSVPlant22;
+      singlePlant22BananaController.selectedOptionBXWPlant22.value =
+          singleSurveyBanana.selectedOptionBXWPlant22;
+      singlePlant22BananaController.selectedOptionSigatokaPlant22.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant22;
+      singlePlant22BananaController.selectedOptionFusariumWiltPlant22.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant22;
+      singlePlant22BananaController.sampleCollectedPlant22Controller.text =
+          singleSurveyBanana.sampleCollectedPlant22Controller;
+
+      //Plant 23
+      singlePlant23BananaController.totalSuckerNumberPlant23Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant23Controller).toString();
+      singlePlant23BananaController.surveyedSuckerPlant23Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant23Controller).toString();
+      singlePlant23BananaController.selectedOptionDiseaseStatePlant23.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant23;
+      singlePlant23BananaController.no_symptomsPlant23.value =
+          singleSurveyBanana.no_symptomsPlant23 == 'true' ? true : false;
+      singlePlant23BananaController.bunchingPlant23.value =
+          singleSurveyBanana.bunchingPlant23 == 'true' ? true : false;
+      singlePlant23BananaController.dotDashSymptomsOnLeavesPlant23.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant23 == 'true'
+              ? true
+              : false;
+      singlePlant23BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant23Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant23Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant23BananaController.selectedOptionSeverityScorePlant23.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant23;
+      singlePlant23BananaController.selectedOptionVarietyPlant23.value =
+          singleSurveyBanana.selectedOptionVarietyPlant23;
+      singlePlant23BananaController.localVarietyOtherPlant23Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant23Controller;
+
+      singlePlant23BananaController.selectedImagePlant23Path.value =
+          singleSurveyBanana.selectedImagePlant23Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant23Path}');
+      singlePlant23BananaController.selectedImagePlant23Size.value =
+          singleSurveyBanana.selectedImagePlant23Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant23Size}');
+
+      singlePlant23BananaController
+              .numberOfWinglessColoniesLeafSheathPlant23.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant23)
+              .toString();
+      singlePlant23BananaController
+              .numberOfWingedColoniesLeafSheathPlant23.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant23)
+              .toString();
+      singlePlant23BananaController.numberOfWinglessColoniesNeckPlant23.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant23).toString();
+      singlePlant23BananaController.numberOfWingedColoniesNeckPlant23.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant23).toString();
+      singlePlant23BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant23.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant23)
+              .toString();
+      singlePlant23BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant23.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant23)
+              .toString();
+      singlePlant23BananaController.selectedOptionCMVPlant23.value =
+          singleSurveyBanana.selectedOptionCMVPlant23;
+      singlePlant23BananaController.selectedOptionBSVPlant23.value =
+          singleSurveyBanana.selectedOptionBSVPlant23;
+      singlePlant23BananaController.selectedOptionBXWPlant23.value =
+          singleSurveyBanana.selectedOptionBXWPlant23;
+      singlePlant23BananaController.selectedOptionSigatokaPlant23.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant23;
+      singlePlant23BananaController.selectedOptionFusariumWiltPlant23.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant23;
+      singlePlant23BananaController.sampleCollectedPlant23Controller.text =
+          singleSurveyBanana.sampleCollectedPlant23Controller;
+
+      //Plant 24
+      singlePlant24BananaController.totalSuckerNumberPlant24Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant24Controller).toString();
+      singlePlant24BananaController.surveyedSuckerPlant24Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant24Controller).toString();
+      singlePlant24BananaController.selectedOptionDiseaseStatePlant24.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant24;
+      singlePlant24BananaController.no_symptomsPlant24.value =
+          singleSurveyBanana.no_symptomsPlant24 == 'true' ? true : false;
+      singlePlant24BananaController.bunchingPlant24.value =
+          singleSurveyBanana.bunchingPlant24 == 'true' ? true : false;
+      singlePlant24BananaController.dotDashSymptomsOnLeavesPlant24.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant24 == 'true'
+              ? true
+              : false;
+      singlePlant24BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant24Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant24Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant24BananaController.selectedOptionSeverityScorePlant24.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant24;
+      singlePlant24BananaController.selectedOptionVarietyPlant24.value =
+          singleSurveyBanana.selectedOptionVarietyPlant24;
+      singlePlant24BananaController.localVarietyOtherPlant24Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant24Controller;
+
+      singlePlant24BananaController.selectedImagePlant24Path.value =
+          singleSurveyBanana.selectedImagePlant24Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant24Path}');
+      singlePlant24BananaController.selectedImagePlant24Size.value =
+          singleSurveyBanana.selectedImagePlant24Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant24Size}');
+
+      singlePlant24BananaController
+              .numberOfWinglessColoniesLeafSheathPlant24.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant24)
+              .toString();
+      singlePlant24BananaController
+              .numberOfWingedColoniesLeafSheathPlant24.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant24)
+              .toString();
+      singlePlant24BananaController.numberOfWinglessColoniesNeckPlant24.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant24).toString();
+      singlePlant24BananaController.numberOfWingedColoniesNeckPlant24.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant24).toString();
+      singlePlant24BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant24.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant24)
+              .toString();
+      singlePlant24BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant24.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant24)
+              .toString();
+      singlePlant24BananaController.selectedOptionCMVPlant24.value =
+          singleSurveyBanana.selectedOptionCMVPlant24;
+      singlePlant24BananaController.selectedOptionBSVPlant24.value =
+          singleSurveyBanana.selectedOptionBSVPlant24;
+      singlePlant24BananaController.selectedOptionBXWPlant24.value =
+          singleSurveyBanana.selectedOptionBXWPlant24;
+      singlePlant24BananaController.selectedOptionSigatokaPlant24.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant24;
+      singlePlant24BananaController.selectedOptionFusariumWiltPlant24.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant24;
+      singlePlant24BananaController.sampleCollectedPlant24Controller.text =
+          singleSurveyBanana.sampleCollectedPlant24Controller;
+
+      //Plant 25
+      singlePlant25BananaController.totalSuckerNumberPlant25Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant25Controller).toString();
+      singlePlant25BananaController.surveyedSuckerPlant25Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant25Controller).toString();
+      singlePlant25BananaController.selectedOptionDiseaseStatePlant25.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant25;
+      singlePlant25BananaController.no_symptomsPlant25.value =
+          singleSurveyBanana.no_symptomsPlant25 == 'true' ? true : false;
+      singlePlant25BananaController.bunchingPlant25.value =
+          singleSurveyBanana.bunchingPlant25 == 'true' ? true : false;
+      singlePlant25BananaController.dotDashSymptomsOnLeavesPlant25.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant25 == 'true'
+              ? true
+              : false;
+      singlePlant25BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant25Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant25Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant25BananaController.selectedOptionSeverityScorePlant25.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant25;
+      singlePlant25BananaController.selectedOptionVarietyPlant25.value =
+          singleSurveyBanana.selectedOptionVarietyPlant25;
+      singlePlant25BananaController.localVarietyOtherPlant25Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant25Controller;
+
+      singlePlant25BananaController.selectedImagePlant25Path.value =
+          singleSurveyBanana.selectedImagePlant25Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant25Path}');
+      singlePlant25BananaController.selectedImagePlant25Size.value =
+          singleSurveyBanana.selectedImagePlant25Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant25Size}');
+
+      singlePlant25BananaController
+              .numberOfWinglessColoniesLeafSheathPlant25.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant25)
+              .toString();
+      singlePlant25BananaController
+              .numberOfWingedColoniesLeafSheathPlant25.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant25)
+              .toString();
+      singlePlant25BananaController.numberOfWinglessColoniesNeckPlant25.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant25).toString();
+      singlePlant25BananaController.numberOfWingedColoniesNeckPlant25.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant25).toString();
+      singlePlant25BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant25.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant25)
+              .toString();
+      singlePlant25BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant25.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant25)
+              .toString();
+      singlePlant25BananaController.selectedOptionCMVPlant25.value =
+          singleSurveyBanana.selectedOptionCMVPlant25;
+      singlePlant25BananaController.selectedOptionBSVPlant25.value =
+          singleSurveyBanana.selectedOptionBSVPlant25;
+      singlePlant25BananaController.selectedOptionBXWPlant25.value =
+          singleSurveyBanana.selectedOptionBXWPlant25;
+      singlePlant25BananaController.selectedOptionSigatokaPlant25.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant25;
+      singlePlant25BananaController.selectedOptionFusariumWiltPlant25.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant25;
+      singlePlant25BananaController.sampleCollectedPlant25Controller.text =
+          singleSurveyBanana.sampleCollectedPlant25Controller;
+
+      //Plant 26
+      singlePlant26BananaController.totalSuckerNumberPlant26Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant26Controller).toString();
+      singlePlant26BananaController.surveyedSuckerPlant26Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant26Controller).toString();
+      singlePlant26BananaController.selectedOptionDiseaseStatePlant26.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant26;
+      singlePlant26BananaController.no_symptomsPlant26.value =
+          singleSurveyBanana.no_symptomsPlant26 == 'true' ? true : false;
+      singlePlant26BananaController.bunchingPlant26.value =
+          singleSurveyBanana.bunchingPlant26 == 'true' ? true : false;
+      singlePlant26BananaController.dotDashSymptomsOnLeavesPlant26.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant26 == 'true'
+              ? true
+              : false;
+      singlePlant26BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant26Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant26Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant26BananaController.selectedOptionSeverityScorePlant26.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant26;
+      singlePlant26BananaController.selectedOptionVarietyPlant26.value =
+          singleSurveyBanana.selectedOptionVarietyPlant26;
+      singlePlant26BananaController.localVarietyOtherPlant26Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant26Controller;
+
+      singlePlant26BananaController.selectedImagePlant26Path.value =
+          singleSurveyBanana.selectedImagePlant26Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant26Path}');
+      singlePlant26BananaController.selectedImagePlant26Size.value =
+          singleSurveyBanana.selectedImagePlant26Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant26Size}');
+
+      singlePlant26BananaController
+              .numberOfWinglessColoniesLeafSheathPlant26.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant26)
+              .toString();
+      singlePlant26BananaController
+              .numberOfWingedColoniesLeafSheathPlant26.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant26)
+              .toString();
+      singlePlant26BananaController.numberOfWinglessColoniesNeckPlant26.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant26).toString();
+      singlePlant26BananaController.numberOfWingedColoniesNeckPlant26.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant26).toString();
+      singlePlant26BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant26.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant26)
+              .toString();
+      singlePlant26BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant26.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant26)
+              .toString();
+      singlePlant26BananaController.selectedOptionCMVPlant26.value =
+          singleSurveyBanana.selectedOptionCMVPlant26;
+      singlePlant26BananaController.selectedOptionBSVPlant26.value =
+          singleSurveyBanana.selectedOptionBSVPlant26;
+      singlePlant26BananaController.selectedOptionBXWPlant26.value =
+          singleSurveyBanana.selectedOptionBXWPlant26;
+      singlePlant26BananaController.selectedOptionSigatokaPlant26.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant26;
+      singlePlant26BananaController.selectedOptionFusariumWiltPlant26.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant26;
+      singlePlant26BananaController.sampleCollectedPlant26Controller.text =
+          singleSurveyBanana.sampleCollectedPlant26Controller;
+
+      //Plant 27
+      singlePlant27BananaController.totalSuckerNumberPlant27Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant27Controller).toString();
+      singlePlant27BananaController.surveyedSuckerPlant27Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant27Controller).toString();
+      singlePlant27BananaController.selectedOptionDiseaseStatePlant27.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant27;
+      singlePlant27BananaController.no_symptomsPlant27.value =
+          singleSurveyBanana.no_symptomsPlant27 == 'true' ? true : false;
+      singlePlant27BananaController.bunchingPlant27.value =
+          singleSurveyBanana.bunchingPlant27 == 'true' ? true : false;
+      singlePlant27BananaController.dotDashSymptomsOnLeavesPlant27.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant27 == 'true'
+              ? true
+              : false;
+      singlePlant27BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant27Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant27Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant27BananaController.selectedOptionSeverityScorePlant27.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant27;
+      singlePlant27BananaController.selectedOptionVarietyPlant27.value =
+          singleSurveyBanana.selectedOptionVarietyPlant27;
+      singlePlant27BananaController.localVarietyOtherPlant27Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant27Controller;
+
+      singlePlant27BananaController.selectedImagePlant27Path.value =
+          singleSurveyBanana.selectedImagePlant27Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant27Path}');
+      singlePlant27BananaController.selectedImagePlant27Size.value =
+          singleSurveyBanana.selectedImagePlant27Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant27Size}');
+
+      singlePlant27BananaController
+              .numberOfWinglessColoniesLeafSheathPlant27.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant27)
+              .toString();
+      singlePlant27BananaController
+              .numberOfWingedColoniesLeafSheathPlant27.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant27)
+              .toString();
+      singlePlant27BananaController.numberOfWinglessColoniesNeckPlant27.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant27).toString();
+      singlePlant27BananaController.numberOfWingedColoniesNeckPlant27.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant27).toString();
+      singlePlant27BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant27.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant27)
+              .toString();
+      singlePlant27BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant27.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant27)
+              .toString();
+      singlePlant27BananaController.selectedOptionCMVPlant27.value =
+          singleSurveyBanana.selectedOptionCMVPlant27;
+      singlePlant27BananaController.selectedOptionBSVPlant27.value =
+          singleSurveyBanana.selectedOptionBSVPlant27;
+      singlePlant27BananaController.selectedOptionBXWPlant27.value =
+          singleSurveyBanana.selectedOptionBXWPlant27;
+      singlePlant27BananaController.selectedOptionSigatokaPlant27.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant27;
+      singlePlant27BananaController.selectedOptionFusariumWiltPlant27.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant27;
+      singlePlant27BananaController.sampleCollectedPlant27Controller.text =
+          singleSurveyBanana.sampleCollectedPlant27Controller;
+
+      //Plant 28
+      singlePlant28BananaController.totalSuckerNumberPlant28Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant28Controller).toString();
+      singlePlant28BananaController.surveyedSuckerPlant28Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant28Controller).toString();
+      singlePlant28BananaController.selectedOptionDiseaseStatePlant28.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant28;
+      singlePlant28BananaController.no_symptomsPlant28.value =
+          singleSurveyBanana.no_symptomsPlant28 == 'true' ? true : false;
+      singlePlant28BananaController.bunchingPlant28.value =
+          singleSurveyBanana.bunchingPlant28 == 'true' ? true : false;
+      singlePlant28BananaController.dotDashSymptomsOnLeavesPlant28.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant28 == 'true'
+              ? true
+              : false;
+      singlePlant28BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant28Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant28Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant28BananaController.selectedOptionSeverityScorePlant28.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant28;
+      singlePlant28BananaController.selectedOptionVarietyPlant28.value =
+          singleSurveyBanana.selectedOptionVarietyPlant28;
+      singlePlant28BananaController.localVarietyOtherPlant28Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant28Controller;
+
+      singlePlant28BananaController.selectedImagePlant28Path.value =
+          singleSurveyBanana.selectedImagePlant28Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant28Path}');
+      singlePlant28BananaController.selectedImagePlant28Size.value =
+          singleSurveyBanana.selectedImagePlant28Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant28Size}');
+
+      singlePlant28BananaController
+              .numberOfWinglessColoniesLeafSheathPlant28.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant28)
+              .toString();
+      singlePlant28BananaController
+              .numberOfWingedColoniesLeafSheathPlant28.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant28)
+              .toString();
+      singlePlant28BananaController.numberOfWinglessColoniesNeckPlant28.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant28).toString();
+      singlePlant28BananaController.numberOfWingedColoniesNeckPlant28.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant28).toString();
+      singlePlant28BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant28.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant28)
+              .toString();
+      singlePlant28BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant28.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant28)
+              .toString();
+      singlePlant28BananaController.selectedOptionCMVPlant28.value =
+          singleSurveyBanana.selectedOptionCMVPlant28;
+      singlePlant28BananaController.selectedOptionBSVPlant28.value =
+          singleSurveyBanana.selectedOptionBSVPlant28;
+      singlePlant28BananaController.selectedOptionBXWPlant28.value =
+          singleSurveyBanana.selectedOptionBXWPlant28;
+      singlePlant28BananaController.selectedOptionSigatokaPlant28.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant28;
+      singlePlant28BananaController.selectedOptionFusariumWiltPlant28.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant28;
+      singlePlant28BananaController.sampleCollectedPlant28Controller.text =
+          singleSurveyBanana.sampleCollectedPlant28Controller;
+
+      //Plant 29
+      singlePlant29BananaController.totalSuckerNumberPlant29Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant29Controller).toString();
+      singlePlant29BananaController.surveyedSuckerPlant29Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant29Controller).toString();
+      singlePlant29BananaController.selectedOptionDiseaseStatePlant29.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant29;
+      singlePlant29BananaController.no_symptomsPlant29.value =
+          singleSurveyBanana.no_symptomsPlant29 == 'true' ? true : false;
+      singlePlant29BananaController.bunchingPlant29.value =
+          singleSurveyBanana.bunchingPlant29 == 'true' ? true : false;
+      singlePlant29BananaController.dotDashSymptomsOnLeavesPlant29.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant29 == 'true'
+              ? true
+              : false;
+      singlePlant29BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant29Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant29Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant29BananaController.selectedOptionSeverityScorePlant29.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant29;
+      singlePlant29BananaController.selectedOptionVarietyPlant29.value =
+          singleSurveyBanana.selectedOptionVarietyPlant29;
+      singlePlant29BananaController.localVarietyOtherPlant29Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant29Controller;
+
+      singlePlant29BananaController.selectedImagePlant29Path.value =
+          singleSurveyBanana.selectedImagePlant29Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant29Path}');
+      singlePlant29BananaController.selectedImagePlant29Size.value =
+          singleSurveyBanana.selectedImagePlant29Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant29Size}');
+
+      singlePlant29BananaController
+              .numberOfWinglessColoniesLeafSheathPlant29.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant29)
+              .toString();
+      singlePlant29BananaController
+              .numberOfWingedColoniesLeafSheathPlant29.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant29)
+              .toString();
+      singlePlant29BananaController.numberOfWinglessColoniesNeckPlant29.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant29).toString();
+      singlePlant29BananaController.numberOfWingedColoniesNeckPlant29.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant29).toString();
+      singlePlant29BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant29.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant29)
+              .toString();
+      singlePlant29BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant29.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant29)
+              .toString();
+      singlePlant29BananaController.selectedOptionCMVPlant29.value =
+          singleSurveyBanana.selectedOptionCMVPlant29;
+      singlePlant29BananaController.selectedOptionBSVPlant29.value =
+          singleSurveyBanana.selectedOptionBSVPlant29;
+      singlePlant29BananaController.selectedOptionBXWPlant29.value =
+          singleSurveyBanana.selectedOptionBXWPlant29;
+      singlePlant29BananaController.selectedOptionSigatokaPlant29.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant29;
+      singlePlant29BananaController.selectedOptionFusariumWiltPlant29.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant29;
+      singlePlant29BananaController.sampleCollectedPlant29Controller.text =
+          singleSurveyBanana.sampleCollectedPlant29Controller;
+
+      //Plant 30
+      singlePlant30BananaController.totalSuckerNumberPlant30Controller.text =
+          (singleSurveyBanana.totalSuckerNumberPlant30Controller).toString();
+      singlePlant30BananaController.surveyedSuckerPlant30Controller.text =
+          (singleSurveyBanana.surveyedSuckerPlant30Controller).toString();
+      singlePlant30BananaController.selectedOptionDiseaseStatePlant30.value =
+          singleSurveyBanana.selectedOptionDiseaseStatePlant30;
+      singlePlant30BananaController.no_symptomsPlant30.value =
+          singleSurveyBanana.no_symptomsPlant30 == 'true' ? true : false;
+      singlePlant30BananaController.bunchingPlant30.value =
+          singleSurveyBanana.bunchingPlant30 == 'true' ? true : false;
+      singlePlant30BananaController.dotDashSymptomsOnLeavesPlant30.value =
+          singleSurveyBanana.dotDashSymptomsOnLeavesPlant30 == 'true'
+              ? true
+              : false;
+      singlePlant30BananaController
+          .dotDashSymptomsOnPetiolesOrPseudostemPlant30Checked
+          .value = singleSurveyBanana
+                  .dotDashSymptomsOnPetiolesOrPseudostemPlant30Checked ==
+              'true'
+          ? true
+          : false;
+      singlePlant30BananaController.selectedOptionSeverityScorePlant30.value =
+          singleSurveyBanana.selectedOptionSeverityScorePlant30;
+      singlePlant30BananaController.selectedOptionVarietyPlant30.value =
+          singleSurveyBanana.selectedOptionVarietyPlant30;
+      singlePlant30BananaController.localVarietyOtherPlant30Controller.text =
+          singleSurveyBanana.localVarietyOtherPlant30Controller;
+
+      singlePlant30BananaController.selectedImagePlant30Path.value =
+          singleSurveyBanana.selectedImagePlant30Path;
+      // print(
+      //     '✅ Image Path loaded: ${singleSurveyBanana.selectedImagePlant30Path}');
+      singlePlant30BananaController.selectedImagePlant30Size.value =
+          singleSurveyBanana.selectedImagePlant30Size;
+      ;
+      // print(
+      //     '✅ Image Size loaded: ${singleSurveyBanana.selectedImagePlant30Size}');
+
+      singlePlant30BananaController
+              .numberOfWinglessColoniesLeafSheathPlant30.text =
+          (singleSurveyBanana.numberOfWinglessColoniesLeafSheathPlant30)
+              .toString();
+      singlePlant30BananaController
+              .numberOfWingedColoniesLeafSheathPlant30.text =
+          (singleSurveyBanana.numberOfWingedColoniesLeafSheathPlant30)
+              .toString();
+      singlePlant30BananaController.numberOfWinglessColoniesNeckPlant30.text =
+          (singleSurveyBanana.numberOfWinglessColoniesNeckPlant30).toString();
+      singlePlant30BananaController.numberOfWingedColoniesNeckPlant30.text =
+          (singleSurveyBanana.numberOfWingedColoniesNeckPlant30).toString();
+      singlePlant30BananaController
+              .numberOfWinglessColoniesBaseOfPseudostemPlant30.text =
+          (singleSurveyBanana.numberOfWinglessColoniesBaseOfPseudostemPlant30)
+              .toString();
+      singlePlant30BananaController
+              .numberOfWingedColoniesBaseOfPseudostemPlant30.text =
+          (singleSurveyBanana.numberOfWingedColoniesBaseOfPseudostemPlant30)
+              .toString();
+      singlePlant30BananaController.selectedOptionCMVPlant30.value =
+          singleSurveyBanana.selectedOptionCMVPlant30;
+      singlePlant30BananaController.selectedOptionBSVPlant30.value =
+          singleSurveyBanana.selectedOptionBSVPlant30;
+      singlePlant30BananaController.selectedOptionBXWPlant30.value =
+          singleSurveyBanana.selectedOptionBXWPlant30;
+      singlePlant30BananaController.selectedOptionSigatokaPlant30.value =
+          singleSurveyBanana.selectedOptionSigatokaPlant30;
+      singlePlant30BananaController.selectedOptionFusariumWiltPlant30.value =
+          singleSurveyBanana.selectedOptionFusariumWiltPlant30;
+      singlePlant30BananaController.sampleCollectedPlant30Controller.text =
+          singleSurveyBanana.sampleCollectedPlant30Controller;
       return surveyBanana;
     } else {
       print("❌ Aucune enquête trouvée avec l'ID : $id");

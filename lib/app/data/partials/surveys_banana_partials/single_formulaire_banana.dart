@@ -23,17 +23,34 @@ import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant17
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant18_survey_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant19_survey_widget.dart';
 import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant20_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant21_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant22_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant23_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant24_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant25_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant26_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant27_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant28_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant29_survey_widget.dart';
+import '../../widgets/surveys_banana_widgets/survey_single_banana/single_plant30_survey_widget.dart';
 
-class SingleViewSurveyBananaPagination extends StatelessWidget {
+class SingleViewSurveyBananaPagination extends StatefulWidget {
   final SurveyBananaModel singleViewCurrentSurvey;
   SingleViewSurveyBananaPagination(
       {super.key, required this.singleViewCurrentSurvey});
 
   @override
+  State<SingleViewSurveyBananaPagination> createState() =>
+      _SingleViewSurveyBananaPaginationState();
+}
+
+class _SingleViewSurveyBananaPaginationState
+    extends State<SingleViewSurveyBananaPagination> {
+  @override
   Widget build(BuildContext context) {
     final SingleGestionSurveysBananaController
         singleViewSurveyBananaController =
-        Get.put(SingleGestionSurveysBananaController());
+        Get.put(SingleGestionSurveysBananaController(), permanent: true);
     final GlobalKey<FormState> formKey = GlobalKey<FormState>();
 
     return Scaffold(
@@ -74,22 +91,42 @@ class SingleViewSurveyBananaPagination extends StatelessWidget {
                   SinglePlant11SurveyBananaWidget(),
                   // Page 12
                   SinglePlant12SurveyBananaWidget(),
-                  // Page 12
-                  SinglePlant13SurveyBananaWidget(),
                   // Page 13
-                  SinglePlant14SurveyBananaWidget(),
+                  SinglePlant13SurveyBananaWidget(),
                   // Page 14
-                  SinglePlant15SurveyBananaWidget(),
+                  SinglePlant14SurveyBananaWidget(),
                   // Page 15
-                  SinglePlant16SurveyBananaWidget(),
+                  SinglePlant15SurveyBananaWidget(),
                   // Page 16
-                  SinglePlant17SurveyBananaWidget(),
+                  SinglePlant16SurveyBananaWidget(),
                   // Page 17
-                  SinglePlant18SurveyBananaWidget(),
+                  SinglePlant17SurveyBananaWidget(),
                   // Page 18
-                  SinglePlant19SurveyBananaWidget(),
+                  SinglePlant18SurveyBananaWidget(),
                   // Page 19
+                  SinglePlant19SurveyBananaWidget(),
+                  // Page 20
                   SinglePlant20SurveyBananaWidget(),
+                  // Page 21
+                  SinglePlant21SurveyBananaWidget(),
+                  // Page 22
+                  SinglePlant22SurveyBananaWidget(),
+                  // Page 23
+                  SinglePlant23SurveyBananaWidget(),
+                  // Page 24
+                  SinglePlant24SurveyBananaWidget(),
+                  // Page 25
+                  SinglePlant25SurveyBananaWidget(),
+                  // Page 26
+                  SinglePlant26SurveyBananaWidget(),
+                  // Page 27
+                  SinglePlant27SurveyBananaWidget(),
+                  // Page 28
+                  SinglePlant28SurveyBananaWidget(),
+                  // Page 29
+                  SinglePlant29SurveyBananaWidget(),
+                  // Page 30
+                  SinglePlant30SurveyBananaWidget(),
                 ],
               ),
             ),

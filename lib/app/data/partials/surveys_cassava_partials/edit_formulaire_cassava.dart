@@ -34,13 +34,20 @@ import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_edit
 import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_edit_cassava/edit_plant30_survey_guinee_widget.dart';
 import 'package:wave_center/app/modules/surveys_cassava_modules/editSurveysCassava/controllers/edit_survey_controller.dart';
 
-class EditSurveyPagination extends StatelessWidget {
+class EditSurveyPagination extends StatefulWidget {
   final SurveyModel editCurrentSurvey;
   EditSurveyPagination({super.key, required this.editCurrentSurvey});
+
+  @override
+  State<EditSurveyPagination> createState() => _EditSurveyPaginationState();
+}
+
+class _EditSurveyPaginationState extends State<EditSurveyPagination> {
   final EditSurveyController editSurveyController =
-      Get.put(EditSurveyController());
+      Get.put(EditSurveyController(), permanent: true);
 
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

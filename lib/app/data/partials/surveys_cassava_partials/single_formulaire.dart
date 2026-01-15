@@ -34,13 +34,23 @@ import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_sing
 import 'package:wave_center/app/data/widgets/surveys_cassava_widgets/survey_single_cassava/single_plant30_survey_guinee_widget.dart';
 import 'package:wave_center/app/modules/surveys_cassava_modules/singleViewGestionSurveysCassava/controllers/single_view_survey_controller.dart';
 
-class SingleViewSurveyPagination extends StatelessWidget {
+class SingleViewSurveyPagination extends StatefulWidget {
   final SurveyModel singleViewCurrentSurvey;
   SingleViewSurveyPagination(
       {super.key, required this.singleViewCurrentSurvey});
+
+  @override
+  State<SingleViewSurveyPagination> createState() =>
+      _SingleViewSurveyPaginationState();
+}
+
+class _SingleViewSurveyPaginationState
+    extends State<SingleViewSurveyPagination> {
   final SingleViewGestionSurveyController singleViewSurveyController =
-      Get.put(SingleViewGestionSurveyController());
+      Get.put(SingleViewGestionSurveyController(), permanent: true);
+
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
