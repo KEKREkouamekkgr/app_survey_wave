@@ -21,11 +21,15 @@ class GestionSurveysDraftsView extends GetView<GestionSurveysController> {
         backgroundColor: Colors.blueGrey,
         title: Text("lists_surveys_drafts".tr),
         actions: [
-          IconButton(
-            icon: Icon(Icons.cloud_upload, color: Colors.white),
-            onPressed: () async {
-              await _confirmSendAll();
-            },
+          Visibility(
+            visible: surveyController.surveys.isNotEmpty &&
+                surveyController.surveys.any((survey) => !survey.isSynced),
+            child: IconButton(
+              icon: Icon(Icons.cloud_upload, color: Colors.white),
+              onPressed: () async {
+                await _confirmSendAll();
+              },
+            ),
           ),
         ],
       ),

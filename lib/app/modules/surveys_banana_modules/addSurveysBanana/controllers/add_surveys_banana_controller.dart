@@ -191,6 +191,7 @@ class AddSurveyControllerBanana extends GetxController {
     // print("**************************************** selectedImageFarmSize:" +
     //     generalInformationControllerBanana
     //         .imagePickerFarmController.selectedImageFarmSize.value);
+
     SurveyBananaModel newSurveyBanana = SurveyBananaModel(
       // InfoGeneral
       user_id: int.tryParse(

@@ -2,20 +2,24 @@ import 'package:dio/dio.dart' as dio;
 import 'package:get/get.dart';
 import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wave_center/app/data/databases/db_local_cassava.dart';
 import 'package:wave_center/app/data/databases/env.dart';
-import 'package:wave_center/app/data/models/cassava/survey_cassava_model.dart';
-import 'package:wave_center/app/modules/surveys_cassava_modules/addSurveysCassava/controllers/survey_controller.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:path/path.dart';
+import '../data/databases/db_local_banana.dart';
+import '../data/models/banana/survey_banana_model.dart';
+import '../modules/surveys_banana_modules/addSurveysBanana/controllers/add_surveys_banana_controller.dart';
 
+/*********************************************************************************** */
+//Pas totalement terminé , le lien pour sauvegarder les données aussi la staille des images.
+/*********************************************************************************** */
 class SurveyBananaServices extends GetxController {
   late dio.Dio dioInstance;
-  final DatabaseLocal dbLocal = DatabaseLocal();
+  final DatabaseLocalBanana dbLocal = DatabaseLocalBanana();
   static final RxString userToken = ''.obs;
   final Connectivity connectivity = Connectivity();
 
-  static SurveyController surveyController = Get.find<SurveyController>();
+  final AddSurveyControllerBanana addSurveyControllerBanana =
+      Get.put(AddSurveyControllerBanana());
   final isLoading = false.obs;
 
   @override
@@ -64,7 +68,7 @@ class SurveyBananaServices extends GetxController {
     return result != ConnectivityResult.none;
   }
 
-  Future<void> submitSurveyToServer(SurveyModel survey) async {
+  Future<void> submitSurveyToServer(SurveyBananaModel survey) async {
     isLoading.value = true;
     try {
       String formattedDate = survey.formattedDatePage1 ?? '';
@@ -90,36 +94,36 @@ class SurveyBananaServices extends GetxController {
       };
 
       await addImage('imageFarm', survey.imageFarmPath);
-      await addImage('image1', survey.imagePath1);
-      await addImage('image2', survey.imagePath2);
-      await addImage('image3', survey.imagePath3);
-      await addImage('image4', survey.imagePath4);
-      await addImage('image5', survey.imagePath5);
-      await addImage('image6', survey.imagePath6);
-      await addImage('image7', survey.imagePath7);
-      await addImage('image8', survey.imagePath8);
-      await addImage('image9', survey.imagePath9);
-      await addImage('image10', survey.imagePath10);
-      await addImage('image11', survey.imagePath11);
-      await addImage('image12', survey.imagePath12);
-      await addImage('image13', survey.imagePath13);
-      await addImage('image14', survey.imagePath14);
-      await addImage('image15', survey.imagePath15);
-      await addImage('image16', survey.imagePath16);
-      await addImage('image17', survey.imagePath17);
-      await addImage('image18', survey.imagePath18);
-      await addImage('image19', survey.imagePath19);
-      await addImage('image20', survey.imagePath20);
-      await addImage('image21', survey.imagePath21);
-      await addImage('image22', survey.imagePath22);
-      await addImage('image23', survey.imagePath23);
-      await addImage('image24', survey.imagePath24);
-      await addImage('image25', survey.imagePath25);
-      await addImage('image26', survey.imagePath26);
-      await addImage('image27', survey.imagePath27);
-      await addImage('image28', survey.imagePath28);
-      await addImage('image29', survey.imagePath29);
-      await addImage('image30', survey.imagePath30);
+      await addImage('image1', survey.selectedImagePlant1Path);
+      await addImage('image2', survey.selectedImagePlant2Path);
+      await addImage('image3', survey.selectedImagePlant3Path);
+      await addImage('image4', survey.selectedImagePlant4Path);
+      await addImage('image5', survey.selectedImagePlant5Path);
+      await addImage('image6', survey.selectedImagePlant6Path);
+      await addImage('image7', survey.selectedImagePlant7Path);
+      await addImage('image8', survey.selectedImagePlant8Path);
+      await addImage('image9', survey.selectedImagePlant9Path);
+      await addImage('image10', survey.selectedImagePlant10Path);
+      await addImage('image11', survey.selectedImagePlant11Path);
+      await addImage('image12', survey.selectedImagePlant12Path);
+      await addImage('image13', survey.selectedImagePlant13Path);
+      await addImage('image14', survey.selectedImagePlant14Path);
+      await addImage('image15', survey.selectedImagePlant15Path);
+      await addImage('image16', survey.selectedImagePlant16Path);
+      await addImage('image17', survey.selectedImagePlant17Path);
+      await addImage('image18', survey.selectedImagePlant18Path);
+      await addImage('image19', survey.selectedImagePlant19Path);
+      await addImage('image20', survey.selectedImagePlant20Path);
+      await addImage('image21', survey.selectedImagePlant21Path);
+      await addImage('image22', survey.selectedImagePlant22Path);
+      await addImage('image23', survey.selectedImagePlant23Path);
+      await addImage('image24', survey.selectedImagePlant24Path);
+      await addImage('image25', survey.selectedImagePlant25Path);
+      await addImage('image26', survey.selectedImagePlant26Path);
+      await addImage('image27', survey.selectedImagePlant27Path);
+      await addImage('image28', survey.selectedImagePlant28Path);
+      await addImage('image29', survey.selectedImagePlant29Path);
+      await addImage('image30', survey.selectedImagePlant30Path);
 
       final response = await dioInstance.post(
         '${Env.baseUrlApiMobile}/cassava/apistore',
@@ -145,7 +149,7 @@ class SurveyBananaServices extends GetxController {
 
   Future<void> submitAllSurveys() async {
     if (await hasInternet()) {
-      List<SurveyModel> pending = await dbLocal.getSurveys();
+      List<SurveyBananaModel> pending = await dbLocal.getSurveys();
       pending = pending.where((s) => !s.isSynced).toList();
 
       for (var survey in pending) {

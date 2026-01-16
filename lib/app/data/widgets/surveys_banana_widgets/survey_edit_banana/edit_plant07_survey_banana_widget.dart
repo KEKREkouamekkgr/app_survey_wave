@@ -6,9 +6,7 @@ import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/widgets/surveys_banana_widgets/widget_banana.dart';
-
 import '../../../../modules/surveys_banana_modules/editSurveysBanana/controllers/edit_gestion_surveys_banana_controller.dart';
-
 import '../../../databases/Helpers/ImagePath/EditImagePickers/edit_image_picker_plant07.dart';
 
 class EditPlant07SurveyBananaWidget extends StatefulWidget {
@@ -21,29 +19,29 @@ class EditPlant07SurveyBananaWidget extends StatefulWidget {
 
 class _EditPlant07SurveyBananaWidgetState
     extends State<EditPlant07SurveyBananaWidget> {
-  final FocusNode _focusNode76 = FocusNode();
-  final FocusNode _focusNode77 = FocusNode();
-  final FocusNode _focusNode78 = FocusNode();
-  final FocusNode _focusNode79 = FocusNode();
-  final FocusNode _focusNode80 = FocusNode();
-  final FocusNode _focusNode81 = FocusNode();
-  final FocusNode _focusNode82 = FocusNode();
-  final FocusNode _focusNode83 = FocusNode();
-  final FocusNode _focusNode84 = FocusNode();
-  final FocusNode _focusNode85 = FocusNode();
+  final FocusNode _focusPlant7Node76 = FocusNode();
+  final FocusNode _focusPlant7Node77 = FocusNode();
+  final FocusNode _focusPlant7Node78 = FocusNode();
+  final FocusNode _focusPlant7Node79 = FocusNode();
+  final FocusNode _focusPlant7Node80 = FocusNode();
+  final FocusNode _focusPlant7Node81 = FocusNode();
+  final FocusNode _focusPlant7Node82 = FocusNode();
+  final FocusNode _focusPlant7Node83 = FocusNode();
+  final FocusNode _focusPlant7Node84 = FocusNode();
+  final FocusNode _focusPlant7Node85 = FocusNode();
 
   @override
   void dispose() {
-    _focusNode76.dispose();
-    _focusNode77.dispose();
-    _focusNode78.dispose();
-    _focusNode79.dispose();
-    _focusNode80.dispose();
-    _focusNode81.dispose();
-    _focusNode82.dispose();
-    _focusNode83.dispose();
-    _focusNode84.dispose();
-    _focusNode85.dispose();
+    _focusPlant7Node76.dispose();
+    _focusPlant7Node77.dispose();
+    _focusPlant7Node78.dispose();
+    _focusPlant7Node79.dispose();
+    _focusPlant7Node80.dispose();
+    _focusPlant7Node81.dispose();
+    _focusPlant7Node82.dispose();
+    _focusPlant7Node83.dispose();
+    _focusPlant7Node84.dispose();
+    _focusPlant7Node85.dispose();
     super.dispose();
   }
 
@@ -77,9 +75,9 @@ class _EditPlant07SurveyBananaWidgetState
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode76,
+              focusNode: _focusPlant7Node76,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode77);
+                FocusScope.of(context).requestFocus(_focusPlant7Node77);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController.totalSuckerNumberPlant7Controller,
@@ -98,9 +96,9 @@ class _EditPlant07SurveyBananaWidgetState
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode77,
+              focusNode: _focusPlant7Node77,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode78);
+                FocusScope.of(context).requestFocus(_focusPlant7Node78);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController.surveyedSuckerPlant7Controller,
@@ -290,9 +288,9 @@ class _EditPlant07SurveyBananaWidgetState
                 child: Padding(
                   padding: const EdgeInsets.only(top: 8.0),
                   child: WidgetBanana.customTextFormField(
-                    focusNode: _focusNode78,
+                    focusNode: _focusPlant7Node78,
                     onFieldSubmitted: (_) {
-                      FocusScope.of(context).requestFocus(_focusNode79);
+                      FocusScope.of(context).requestFocus(_focusPlant7Node79);
                     },
                     controller: editGestionSurveysBananaController
                         .editPlant7BananaController
@@ -413,9 +411,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode79,
+              focusNode: _focusPlant7Node79,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode80);
+                FocusScope.of(context).requestFocus(_focusPlant7Node80);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController
@@ -433,9 +431,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode80,
+              focusNode: _focusPlant7Node80,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode81);
+                FocusScope.of(context).requestFocus(_focusPlant7Node81);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController
@@ -463,9 +461,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode81,
+              focusNode: _focusPlant7Node81,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode82);
+                FocusScope.of(context).requestFocus(_focusPlant7Node82);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController
@@ -483,9 +481,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode82,
+              focusNode: _focusPlant7Node82,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode83);
+                FocusScope.of(context).requestFocus(_focusPlant7Node83);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController.numberOfWingedColoniesNeckPlant7,
@@ -512,9 +510,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode83,
+              focusNode: _focusPlant7Node83,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode84);
+                FocusScope.of(context).requestFocus(_focusPlant7Node84);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController
@@ -532,9 +530,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode84,
+              focusNode: _focusPlant7Node84,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode85);
+                FocusScope.of(context).requestFocus(_focusPlant7Node85);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController
@@ -689,9 +687,9 @@ class _EditPlant07SurveyBananaWidgetState
             ),
             SizedBox(height: 20.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode85,
+              focusNode: _focusPlant7Node85,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode85);
+                FocusScope.of(context).requestFocus(_focusPlant7Node85);
               },
               controller: editGestionSurveysBananaController
                   .editPlant7BananaController.sampleCollectedPlant7Controller,

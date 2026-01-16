@@ -19,41 +19,41 @@ class EditGeneralInformationWidgetBanana extends StatefulWidget {
 
 class _EditGeneralInformationWidgetBananaState
     extends State<EditGeneralInformationWidgetBanana> {
-  final FocusNode _focusNode = FocusNode();
-  final FocusNode _focusNode1 = FocusNode();
-  final FocusNode _focusNode2 = FocusNode();
-  final FocusNode _focusNode3 = FocusNode();
-  final FocusNode _focusNode4 = FocusNode();
-  final FocusNode _focusNode5 = FocusNode();
-  final FocusNode _focusNode6 = FocusNode();
-  final FocusNode _focusNode7 = FocusNode();
-  final FocusNode _focusNode8 = FocusNode();
-  final FocusNode _focusNode9 = FocusNode();
-  final FocusNode _focusNode10 = FocusNode();
-  final FocusNode _focusNode11 = FocusNode();
-  final FocusNode _focusNode12 = FocusNode();
-  final FocusNode _focusNode13 = FocusNode();
-  final FocusNode _focusNode14 = FocusNode();
-  final FocusNode _focusNode15 = FocusNode();
+  final FocusNode _focusFarmNode = FocusNode();
+  final FocusNode _focusFarmNode1 = FocusNode();
+  final FocusNode _focusFarmNode2 = FocusNode();
+  final FocusNode _focusFarmNode3 = FocusNode();
+  final FocusNode _focusFarmNode4 = FocusNode();
+  final FocusNode _focusFarmNode5 = FocusNode();
+  final FocusNode _focusFarmNode6 = FocusNode();
+  final FocusNode _focusFarmNode7 = FocusNode();
+  final FocusNode _focusFarmNode8 = FocusNode();
+  final FocusNode _focusFarmNode9 = FocusNode();
+  final FocusNode _focusFarmNode10 = FocusNode();
+  final FocusNode _focusFarmNode11 = FocusNode();
+  final FocusNode _focusFarmNode12 = FocusNode();
+  final FocusNode _focusFarmNode13 = FocusNode();
+  final FocusNode _focusFarmNode14 = FocusNode();
+  final FocusNode _focusFarmNode15 = FocusNode();
 
   @override
   void dispose() {
-    _focusNode.dispose();
-    _focusNode1.dispose();
-    _focusNode2.dispose();
-    _focusNode3.dispose();
-    _focusNode4.dispose();
-    _focusNode5.dispose();
-    _focusNode6.dispose();
-    _focusNode7.dispose();
-    _focusNode8.dispose();
-    _focusNode9.dispose();
-    _focusNode10.dispose();
-    _focusNode11.dispose();
-    _focusNode12.dispose();
-    _focusNode13.dispose();
-    _focusNode14.dispose();
-    _focusNode15.dispose();
+    _focusFarmNode.dispose();
+    _focusFarmNode1.dispose();
+    _focusFarmNode2.dispose();
+    _focusFarmNode3.dispose();
+    _focusFarmNode4.dispose();
+    _focusFarmNode5.dispose();
+    _focusFarmNode6.dispose();
+    _focusFarmNode7.dispose();
+    _focusFarmNode8.dispose();
+    _focusFarmNode9.dispose();
+    _focusFarmNode10.dispose();
+    _focusFarmNode11.dispose();
+    _focusFarmNode12.dispose();
+    _focusFarmNode13.dispose();
+    _focusFarmNode14.dispose();
+    _focusFarmNode15.dispose();
     super.dispose();
   }
 
@@ -88,9 +88,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 45.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode,
+                  focusNode: _focusFarmNode,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode1);
+                    FocusScope.of(context).requestFocus(_focusFarmNode1);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.tmController,
@@ -128,9 +128,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode1,
+                  focusNode: _focusFarmNode1,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode2);
+                    FocusScope.of(context).requestFocus(_focusFarmNode2);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.lfssController,
@@ -166,9 +166,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 TextFormField(
                   enabled: true,
-                  focusNode: _focusNode2,
+                  focusNode: _focusFarmNode2,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode3);
+                    FocusScope.of(context).requestFocus(_focusFarmNode3);
                   },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: editGestionSurveysBananaController
@@ -189,9 +189,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 TextFormField(
                   enabled: true,
-                  focusNode: _focusNode3,
+                  focusNode: _focusFarmNode3,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode4);
+                    FocusScope.of(context).requestFocus(_focusFarmNode4);
                   },
                   autovalidateMode: AutovalidateMode.onUserInteraction,
                   controller: editGestionSurveysBananaController
@@ -207,9 +207,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode4,
+                  focusNode: _focusFarmNode4,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode5);
+                    FocusScope.of(context).requestFocus(_focusFarmNode5);
                   },
                   enabled: true,
                   controller: editGestionSurveysBananaController
@@ -226,9 +226,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 Obx(
                   () => TextFormField(
-                    focusNode: _focusNode5,
+                    focusNode: _focusFarmNode5,
                     onFieldSubmitted: (_) {
-                      FocusScope.of(context).requestFocus(_focusNode6);
+                      FocusScope.of(context).requestFocus(_focusFarmNode6);
                     },
                     readOnly: true,
                     onTap: () => Functions.selectDatePage1(context),
@@ -250,9 +250,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 Obx(
                   () => TextFormField(
-                    focusNode: _focusNode6,
+                    focusNode: _focusFarmNode6,
                     onFieldSubmitted: (_) {
-                      FocusScope.of(context).requestFocus(_focusNode7);
+                      FocusScope.of(context).requestFocus(_focusFarmNode7);
                     },
                     readOnly: true,
                     onTap: () => Functions.selectTimePage1(context),
@@ -997,9 +997,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode8,
+                  focusNode: _focusFarmNode8,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode9);
+                    FocusScope.of(context).requestFocus(_focusFarmNode9);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.falGPSController,
@@ -1020,9 +1020,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode9,
+                  focusNode: _focusFarmNode9,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode10);
+                    FocusScope.of(context).requestFocus(_focusFarmNode10);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.dtslfsController,
@@ -1041,9 +1041,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode10,
+                  focusNode: _focusFarmNode10,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode11);
+                    FocusScope.of(context).requestFocus(_focusFarmNode11);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController
@@ -1086,9 +1086,9 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode11,
+                  focusNode: _focusFarmNode11,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode12);
+                    FocusScope.of(context).requestFocus(_focusFarmNode12);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController
@@ -1102,9 +1102,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
-                  focusNode: _focusNode12,
+                  focusNode: _focusFarmNode12,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode13);
+                    FocusScope.of(context).requestFocus(_focusFarmNode13);
                   },
                   minLines: 2, // ✅ Hauteur initiale (tu peux ajuster le nombre)
                   maxLines:
@@ -1291,9 +1291,9 @@ class _EditGeneralInformationWidgetBananaState
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8.0),
                       child: TextFormField(
-                        focusNode: _focusNode13,
+                        focusNode: _focusFarmNode13,
                         onFieldSubmitted: (_) {
-                          FocusScope.of(context).requestFocus(_focusNode14);
+                          FocusScope.of(context).requestFocus(_focusFarmNode14);
                         },
                         controller: editGestionSurveysBananaController
                             .editGeneralInformationBananaController
@@ -1311,9 +1311,9 @@ class _EditGeneralInformationWidgetBananaState
                 ),
                 SizedBox(height: 25.0),
                 TextFormField(
-                  focusNode: _focusNode14,
+                  focusNode: _focusFarmNode14,
                   onFieldSubmitted: (_) {
-                    FocusScope.of(context).requestFocus(_focusNode15);
+                    FocusScope.of(context).requestFocus(_focusFarmNode15);
                   },
                   controller: editGestionSurveysBananaController
                       .editGeneralInformationBananaController.cropAgeController,
@@ -1342,7 +1342,7 @@ class _EditGeneralInformationWidgetBananaState
                   height: 25.0,
                 ),
                 TextFormField(
-                  focusNode: _focusNode15,
+                  focusNode: _focusFarmNode15,
                   onFieldSubmitted: (_) {
                     FocusScope.of(context).unfocus();
                   },

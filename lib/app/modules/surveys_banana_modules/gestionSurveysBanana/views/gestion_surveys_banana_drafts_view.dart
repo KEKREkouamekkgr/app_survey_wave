@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/models/banana/survey_banana_model.dart';
@@ -12,8 +11,7 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
 
   final AddSurveyControllerBanana addSurveyControllerBanana =
       Get.put(AddSurveyControllerBanana());
-  // final addSurveyControllerBanana addSurveyControllerBanana = Get.find<addSurveyControllerBanana>();
-  // final surveyBananaServices surveyBananaServices = Get.find<surveyBananaServices>();
+
   final SurveyBananaServices surveyBananaServices =
       Get.put(SurveyBananaServices());
   final RxBool isLoading = false.obs;
@@ -24,12 +22,17 @@ class GestionSurveysBananaView extends GetView<GestionSurveysBananaController> {
         backgroundColor: Colors.blueGrey,
         title: Text("lists_surveys_drafts".tr),
         actions: [
-          IconButton(
-            icon: Icon(Icons.cloud_upload, color: Colors.white),
-            onPressed: () async {
-              await _confirmSendAll();
-            },
-          ),
+          Visibility(
+            visible: addSurveyControllerBanana.surveys.isNotEmpty &&
+                addSurveyControllerBanana.surveys
+                    .any((survey) => !survey.isSynced),
+            child: IconButton(
+              icon: const Icon(Icons.cloud_upload, color: Colors.white),
+              onPressed: () async {
+                await _confirmSendAll();
+              },
+            ),
+          )
         ],
       ),
       body: Obx(() {

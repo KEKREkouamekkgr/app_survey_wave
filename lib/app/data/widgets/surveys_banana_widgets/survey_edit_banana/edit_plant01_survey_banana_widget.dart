@@ -19,29 +19,29 @@ class EditPlant01SurveyBananaWidget extends StatefulWidget {
 
 class _EditPlant01SurveyBananaWidgetState
     extends State<EditPlant01SurveyBananaWidget> {
-  final FocusNode _focusNode16 = FocusNode();
-  final FocusNode _focusNode17 = FocusNode();
-  final FocusNode _focusNode18 = FocusNode();
-  final FocusNode _focusNode19 = FocusNode();
-  final FocusNode _focusNode20 = FocusNode();
-  final FocusNode _focusNode21 = FocusNode();
-  final FocusNode _focusNode22 = FocusNode();
-  final FocusNode _focusNode23 = FocusNode();
-  final FocusNode _focusNode24 = FocusNode();
-  final FocusNode _focusNode25 = FocusNode();
+  final FocusNode _focusPlant1Node16 = FocusNode();
+  final FocusNode _focusPlant1Node17 = FocusNode();
+  final FocusNode _focusPlant1Node18 = FocusNode();
+  final FocusNode _focusPlant1Node19 = FocusNode();
+  final FocusNode _focusPlant1Node20 = FocusNode();
+  final FocusNode _focusPlant1Node21 = FocusNode();
+  final FocusNode _focusPlant1Node22 = FocusNode();
+  final FocusNode _focusPlant1Node23 = FocusNode();
+  final FocusNode _focusPlant1Node24 = FocusNode();
+  final FocusNode _focusPlant1Node25 = FocusNode();
 
   @override
   void dispose() {
-    _focusNode16.dispose();
-    _focusNode17.dispose();
-    _focusNode18.dispose();
-    _focusNode19.dispose();
-    _focusNode20.dispose();
-    _focusNode21.dispose();
-    _focusNode22.dispose();
-    _focusNode23.dispose();
-    _focusNode24.dispose();
-    _focusNode25.dispose();
+    _focusPlant1Node16.dispose();
+    _focusPlant1Node17.dispose();
+    _focusPlant1Node18.dispose();
+    _focusPlant1Node19.dispose();
+    _focusPlant1Node20.dispose();
+    _focusPlant1Node21.dispose();
+    _focusPlant1Node22.dispose();
+    _focusPlant1Node23.dispose();
+    _focusPlant1Node24.dispose();
+    _focusPlant1Node25.dispose();
     super.dispose();
   }
 
@@ -75,9 +75,9 @@ class _EditPlant01SurveyBananaWidgetState
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode16,
+              focusNode: _focusPlant1Node16,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode17);
+                FocusScope.of(context).requestFocus(_focusPlant1Node17);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController.totalSuckerNumberPlant1Controller,
@@ -96,9 +96,9 @@ class _EditPlant01SurveyBananaWidgetState
               height: 20.0,
             ),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode17,
+              focusNode: _focusPlant1Node17,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode18);
+                FocusScope.of(context).requestFocus(_focusPlant1Node18);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController.surveyedSuckerPlant1Controller,
@@ -288,9 +288,9 @@ class _EditPlant01SurveyBananaWidgetState
                 child: Padding(
                   padding: const EdgeInsets.only(top: 8.0),
                   child: WidgetBanana.customTextFormField(
-                    focusNode: _focusNode18,
+                    focusNode: _focusPlant1Node18,
                     onFieldSubmitted: (_) {
-                      FocusScope.of(context).requestFocus(_focusNode19);
+                      FocusScope.of(context).requestFocus(_focusPlant1Node19);
                     },
                     controller: editGestionSurveysBananaController
                         .editPlant1BananaController
@@ -392,9 +392,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode19,
+              focusNode: _focusPlant1Node19,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode20);
+                FocusScope.of(context).requestFocus(_focusPlant1Node20);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController
@@ -412,9 +412,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode20,
+              focusNode: _focusPlant1Node20,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode21);
+                FocusScope.of(context).requestFocus(_focusPlant1Node21);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController
@@ -442,9 +442,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode21,
+              focusNode: _focusPlant1Node21,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode22);
+                FocusScope.of(context).requestFocus(_focusPlant1Node22);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController
@@ -462,9 +462,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode22,
+              focusNode: _focusPlant1Node22,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode23);
+                FocusScope.of(context).requestFocus(_focusPlant1Node23);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController.numberOfWingedColoniesNeckPlant1,
@@ -491,9 +491,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             SizedBox(height: 10.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode23,
+              focusNode: _focusPlant1Node23,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode24);
+                FocusScope.of(context).requestFocus(_focusPlant1Node24);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController
@@ -511,9 +511,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             const SizedBox(height: 20),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode24,
+              focusNode: _focusPlant1Node24,
               onFieldSubmitted: (_) {
-                FocusScope.of(context).requestFocus(_focusNode25);
+                FocusScope.of(context).requestFocus(_focusPlant1Node25);
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController
@@ -668,9 +668,9 @@ class _EditPlant01SurveyBananaWidgetState
             ),
             SizedBox(height: 20.0),
             WidgetBanana.customTextFormField(
-              focusNode: _focusNode25,
+              focusNode: _focusPlant1Node25,
               onFieldSubmitted: (_) {
-                _focusNode25.unfocus();
+                _focusPlant1Node25.unfocus();
               },
               controller: editGestionSurveysBananaController
                   .editPlant1BananaController.sampleCollectedPlant1Controller,
