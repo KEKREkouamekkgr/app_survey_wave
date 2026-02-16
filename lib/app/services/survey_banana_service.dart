@@ -80,7 +80,7 @@ class SurveyBananaServices extends GetxController {
       }
 
       print(
-          '🔁 Envoi du survey vers : ${Env.baseUrlApiMobile}/cassava/apistore');
+          '🔁 Envoi du survey vers : ${Env.baseUrlApiMobile}/banana/apistore');
 
       final data = Map<String, dynamic>.from(survey.toMap())
         ..['formattedDatePage1'] = formattedDate;
@@ -126,7 +126,7 @@ class SurveyBananaServices extends GetxController {
       await addImage('image30', survey.selectedImagePlant30Path);
 
       final response = await dioInstance.post(
-        '${Env.baseUrlApiMobile}/cassava/apistore',
+        '${Env.baseUrlApiMobile}/banana/apistore',
         data: dio.FormData.fromMap(data),
       );
 
@@ -156,7 +156,7 @@ class SurveyBananaServices extends GetxController {
         int retryCount = 0;
         bool success = false;
 
-        while (!success && retryCount < 7) {
+        while (!success && retryCount < 10) {
           try {
             await submitSurveyToServer(survey);
             success = true;

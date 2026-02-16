@@ -397,7 +397,132 @@ class LanguageTranslation extends Translations {
           'aphid_numbers_base_of_pseudostem_plant':
               'Nombre de pucerons à la base du pseudotronc de la plante',
           'disease_monitoring': 'Surveillance des maladies',
-          'collect_sample': 'Avez-vous collecté l\'échantillon ?'
+          'collect_sample': 'Avez-vous collecté l\'échantillon ?',
+
+          'protocole_bbtd_1':
+              """   PROPOSITION POUR LA COLLECTE DE FEUILLES DE MUSA ET DE PUCERONS SUR LE TERRAIN
+
+             **Avertissement :**
+Ce document a été rédigé par Savi M. Koissi (Ph.D.), en s’inspirant d’une présentation réalisée par WAVE Bénin sous la direction des Professeurs Ahanhanzo Corneille et Tatchin Martin. Il est supervisé par le Professeur Eni Angela, Tiendrebeogo Fidel et Pita Justin. Il constitue la propriété intellectuelle exclusive de WAVE, et toute duplication ou reproduction, sous quelque forme que ce soit, doit inclure une citation appropriée et la reconnaissance de sa source. Toute utilisation ou diffusion non autorisée est strictement interdite.
+
+---
+
+### Contexte
+
+Les espèces du genre *Musa* jouent un double rôle dans la lutte contre la faim en Afrique et constituent d’importantes cultures de rente pour les agriculteurs. Par conséquent, une épidémie du **Banana Bunchy Top Virus (BBTV)** menace non seulement la sécurité alimentaire, mais met également en péril les moyens de subsistance de millions d’Africains.
+
+La surveillance de cette épidémie est un outil essentiel pour protéger les revenus des producteurs et l’approvisionnement alimentaire. Le suivi de routine nécessite un protocole standardisé pour l’échantillonnage des feuilles de *Musa*, des pucerons (principal vecteur du BBTV), ainsi que pour l’étiquetage efficace des échantillons.
+
+Ce chapitre présente les pratiques standards pour la collecte et l’identification des échantillons.
+
+---
+
+### Collecte des feuilles de *Musa*
+
+Contrairement aux feuilles de manioc, qui peuvent être entièrement prélevées, les feuilles de *Musa* sont de grande taille et nécessitent une procédure spécifique de collecte.
+
+Afin de garantir un échantillonnage non biaisé et d’éviter de cibler uniquement des plants malades, l’enquêteur doit sélectionner un rejet situé au centre de la touffe de bananier. Ce choix repose sur l’hypothèse que le rejet central est le plus représentatif de la touffe et qu’il est susceptible d’héberger (ou non) le vecteur du virus. En l’absence de maladie, le rejet central est supposé être sain.
+
+---
+
+### 1. Sélection des plants
+
+L’enquête doit être menée en diagonale à travers la plantation de *Musa*, en couvrant un maximum de trois plants : le premier, le central et le dernier, le long de l’axe Nord-Ouest à Sud-Est.
+
+Après l’échantillonnage d’un plant de *Musa*, les enquêteurs doivent se déplacer vers la cinquième parcelle, en maintenant une distance minimale d’un kilomètre entre les parcelles échantillonnées.
+
+---
+
+### 2. Sélection des feuilles
+
+La deuxième feuille à partir de l’apex (sommet) est celle ciblée pour la collecte. Des études indiquent que le BBTV est plus concentré dans les feuilles (limbe et nervure centrale), les pétioles et les gaines de la deuxième feuille à partir de l’apex [1].
+
+Cette méthode garantit la cohérence et la précision dans la détection du virus.
+""",
+
+          'protocole_bbtd_2': """
+              **Image 1 :** Échantillonnage de la feuille de *Musa*, le rectangle délimite la zone où les feuilles doivent être découpées pour un bon échantillonnage.
+
+---
+
+### 1. Conservation des échantillons
+
+Immédiatement après la collecte, les feuilles doivent être placées dans des sachets stérilisés contenant du gel de silice afin de préserver les échantillons.
+
+Les échantillons peuvent ensuite faire l’objet d’une analyse par marqueurs PCR ou être envoyés rapidement au siège pour une détection plus approfondie du BBTV.
+
+---
+
+### 2. Étiquetage des échantillons de feuilles
+
+Un étiquetage approprié est essentiel pour assurer la traçabilité et l’intégrité des données. Chaque étiquette doit contenir des informations détaillées permettant aux analystes, techniciens de laboratoire et chercheurs d’identifier l’origine de l’échantillon.
+
+La convention d’étiquetage est la suivante :
+
+* **Pays d’origine :** Représenté par les trois premières lettres du nom du pays en majuscules. Par exemple, « BEN » pour le Bénin.
+* **Année de collecte :** Indiquée par « Y » suivi des deux derniers chiffres de l’année, par exemple « Y24 » pour 2024.
+* **Identifiant du champ (Field ID) :** L’identifiant préattribué du champ, précédé de « F », par exemple « F1024 ».
+* **Initiales de l’agent collecteur :** Les initiales de la personne ayant collecté les données, par exemple « KK » pour Kouame Kouassi.
+* **Numéro du plant :** Un nombre à deux chiffres précédé de « P », par exemple « P05 » pour le cinquième plant.
+* **Numéro du rejet (sucker) :** Un nombre à deux chiffres précédé de « R », par exemple « R07 » pour le septième rejet.
+
+**PS :** L’identification des rejets commence par celui situé à l’est, correspondant à la position de 12 heures. Le processus se poursuit de manière systématique dans le sens des aiguilles d’une montre, en progressant de façon concentrique du cercle le plus externe vers le cercle le plus interne.
+
+Cette méthode garantit une numérotation cohérente et précise des rejets, facilitant ainsi la collecte et l’analyse des données.
+""",
+          'protocole_bbtd_3': """
+**Figure 1 :** Comptage des rejets — le comptage doit commencer par le cercle vert (1), puis se poursuivre vers le cercle bleu.
+
+Chaque composant de l’étiquette est séparé par un trait de soulignement (_).
+
+**Exemple :**
+Pour une feuille collectée sur le septième rejet du cinquième plant par Kouame Kouassi dans le champ 1024, en 2024, au Bénin, l’étiquette sera :
+
+**BEN_Y24_F1024_KK_P05_R07**
+
+---
+
+## Collecte des pucerons
+
+Les rejets dont la hauteur est comprise entre 1,5 m et 2,5 m sont sélectionnés pour l’enquête, sur la base de recherches indiquant que les jeunes rejets sont plus susceptibles d’abriter des colonies de pucerons, lesquels jouent un rôle clé dans la propagation du BBTV (*Banana Bunchy Top Virus*) [2, 3].
+
+Cette approche ciblée garantit la collecte de données pertinentes tout en optimisant les ressources lors des travaux de terrain.
+
+### Méthode de collecte
+
+Pour collecter les pucerons, un pinceau à poils souples est utilisé afin de les transférer délicatement dans deux tubes Eppendorf distincts de 1,5 ml.
+
+Chaque tube est préalablement rempli d’une concentration spécifique d’alcool de laboratoire certifié :
+
+* Un tube contenant de l’alcool à 70 % pour l’analyse morphologique ;
+* Un tube contenant de l’alcool à 90 % pour l’extraction d’ADN.
+
+Cette méthode à double tube permet de préserver correctement les échantillons en fonction des analyses prévues, garantissant leur intégrité aussi bien pour l’identification visuelle que pour les études moléculaires.
+
+---
+
+### Étiquetage des échantillons de pucerons
+
+Pour assurer la cohérence et la traçabilité, l’étiquetage des tubes Eppendorf respecte la convention standardisée décrite précédemment.
+
+Cela inclut les informations suivantes :
+
+* Pays d’origine
+* Année de collecte
+* Identifiant du champ (Field ID)
+* Initiales de l’agent collecteur
+* Numéro du plant
+* Numéro du rejet
+Tous ces éléments sont séparés par des traits de soulignement (_).
+Ce système d’étiquetage structuré permet une intégration fluide des données de terrain avec les analyses de laboratoire et offre la possibilité de retracer chaque échantillon jusqu’à sa source exacte de collecte, renforçant ainsi la fiabilité et la reproductibilité de l’étude.
+---
+Cette approche rigoureuse met en évidence l’importance de la précision dans la collecte des échantillons sur le terrain. Elle contribue à une meilleure compréhension de l’épidémiologie du BBTV et soutient les efforts visant à protéger les espèces de *Musa* contre cette menace virale dévastatrice.
+---
+## Références
+1. Wu RY, Su HJ. *Detection of banana bunchy top virus in diseased and symptomless banana plants with monoclonal antibody.* 1992.
+2. Robson JD, Wright MG, Almeida RPP. *Within-plant distribution and binomial sampling of Pentalonia nigronervosa (Hemiptera: Aphididae) on banana.* Journal of Economic Entomology. 2006;99:2185–90.
+3. Hooks CRR, Wang K-H, Pradhan NC, Manandhar R, Wright MG, Vorsino A. *Population Distribution and Density of Pentalonia nigronervosa (Hemiptera: Aphididae) Within Banana Mats: Influence of Plant Age and Height on Sampling and Management.* Journal of Economic Entomology. 2011;104:947–55.
+"""
         },
         'en_US': {
           // Surveys cassava
@@ -764,7 +889,52 @@ Survey check-list:
           'aphid_numbers_base_of_pseudostem_plant':
               'Aphid numbers base of pseudostem plant',
           'disease_monitoring': 'Disease Monitoring',
-          'collect_sample': 'Did you collect the sample ?'
+          'collect_sample': 'Did you collect the sample ?',
+          'protocole_bbtd_1': """
+PROPOSAL FOR MUSA LEAVES AND APHIDS COLLECTION ON THE FIELD
+
+Disclaimer:  This document was authored by Savi M. Koissi (Ph.D.), drawing inspiration from a presentation delivered by WAVE Benin under the guidance of Professors Ahanhanzo Corneille and Tatchin Martin. It is overseen by Professor Eni Angela, Tiendrebeogo Fidel and Pita Justin. It is the exclusive intellectual property of WAVE, and any duplication or reproduction in any form must include proper citation and acknowledgment of its source. Unauthorized use or distribution is strictly prohibited.
+Background
+Musa species play a dual role in combating hunger in Africa and serving as major cash crops for farmers. Therefore, an epidemic of Banana Bunchy Top Virus (BBTV) not only threatens food security but also endangers the livelihoods of millions of Africans. Surveillance for this epidemic is a critical tool to safeguard farmers' incomes and food supplies. Routine monitoring requires a standardized protocol for sampling Musa leaves, aphids (BBTV's primary vector), and tagging samples effectively. This chapter outlines the standard practices for sample collection and tagging.
+Collection of Musa Leaves
+Unlike cassava leaves, which can be entirely collected, Musa leaves are large and require a specific collection process. To ensure unbiased sampling and avoid targeting only diseased individuals, the surveyor should select a shoot in the center of the banana clump. This choice assumes that the central shoot is most representative of the clump and is likely to host or not host the virus vector. In the absence of disease, the central shoot is expected to be healthy.
+1.	Plant selection 
+Surveying should be conducted diagonally across a Musa farm, covering a maximum of three plants: the first, the center, and the last plants along the Northwest to Southeast axis. After sampling a Musa plant, surveyors should move to the fifth farm, maintaining a minimum distance of one kilometer between sampled farms.
+2.	Leaf Selection: 
+The second leaf from the apex is the target for collection. Studies indicate that BBTV is most concentrated in the leaves (blade and midrib), petioles, and sheaths of the second leaf from the apex [1]. This method ensures consistency and accuracy in detecting the virus.
+          """,
+          'protocole_bbtd_2': """
+Picture 1: Sampling of the Musa leave, the rectangular delineate where the leaves have to be cut for a good sampling  
+1.	 Sample Conservation
+Immediately after collection, leaves should be placed in sterilized bags containing silica gel to preserve the samples. Samples can then undergo PCR marker analysis or be expedited to headquarters for further BBTV detection.
+2.	 Tagging of Leaf Samples
+Proper tagging is essential for traceability and data integrity. Each tag should include detailed information, enabling analysts, lab technicians, and researchers to trace the sample's origin. The tagging convention is as follows:
+•	Country of Origin: Represented by the first three uppercase letters of the country name. For instance, "BEN" for Benin.
+•	Year of Collection: Denoted as "Y" followed by the last two digits of the year, e.g., "Y24" for 2024.
+•	Field ID: The preassigned field ID, preceded by "F," e.g., "F1024."
+•	Data Collector's Initials: The initials of the data collector, e.g., "KK" for Kouame Kouassi.
+•	Plant Number: A two-digit number preceded by "P," e.g., "P05" for the fifth plant.
+•	Sucker Number: A two-digit number preceded by "R," e.g., "R07" for the seventh sucker.
+•	PS: The identification of suckers begins with the sucker located at the eastern position, corresponding to 12 o’clock. The process proceeds in a systematic clockwise direction, moving concentrically from the outermost circle toward the innermost circle. This method ensures a consistent and accurate enumeration of suckers, aiding in data collection and analysis.
+ """,
+          'protocole_bbtd_3': """
+          Fig 1: Counting of suckers, one should start counting from 1 the green circle and then move to the blue circle.  
+Each component is separated by an underscore.
+Example:
+For a leaf collected from the seventh sucker of the fifth plant by Kouame Kouassi in field 1024, in 2024, in Benin, the tag would read:
+BEN_Y24_F1024_KK_P05_R07
+Collection of aphids 
+Suckers within the height range of 1.5 m to 2.5 m are selected for surveying, based on research indicating that young suckers are more likely to harbor colonies of aphids, which are critical to the spread of BBTV (Banana Bunchy Top Virus) [2, 3]. This focused approach ensures the collection of meaningful data while optimizing resource use during fieldwork.
+To collect the aphids, a soft-bristled brush will be used to carefully transfer them into two separate 1.5 ml Eppendorf tubes. Each tube will be pre-filled with a specific concentration of certified laboratory alcohol: one containing 70% alcohol for morphological analysis and the other containing 90% alcohol for DNA extraction. This dual-tube method ensures that samples are preserved appropriately for the intended analytical purposes, maintaining their integrity for both visual identification and molecular studies.
+For consistency and traceability, the labeling of the Eppendorf tubes will adhere to the standardized naming convention previously described. This includes detailed information such as the country of origin, year of collection, field ID, data collector initials, plant number, and sucker number, all separated by underscores. This systematic tagging ensures seamless integration of field data with laboratory analyses and allows researchers to trace samples back to their exact collection source, enhancing the reliability and reproducibility of the study.
+This meticulous approach underscores the importance of precision in field sample collection, contributing to a robust understanding of BBTV epidemiology and supporting efforts to safeguard Musa species from this devastating viral threat.
+References
+1. Wu RY, Su HJ. Detection of banana bunchy top virus in diseased and symptomless banana plants with monoclonal antibody. 1992.
+2. Robson JD, Wright MG, Almeida RPP. Within-plant distribution and binomial sampling of Pentalonia nigronervosa (Hemiptera: Aphididae) on banana. J Econ Entomol. 2006;99:2185–90.
+3. Hooks CRR, Wang K-H, Pradhan NC, Manandhar R, Wright MG, Vorsino A. Population Distribution and Density of Pentalonia nigronervosa (Hemiptera: Aphididae) Within Banana Mats: Influence of Plant Age and Height on Sampling and Management. Journal of Economic Entomology. 2011;104:947–55.
+
+          
+          """
         }
       };
 }

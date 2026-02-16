@@ -35,84 +35,86 @@ class AuthServices {
     },
   );
 
-Future<void> loginOfflineFirst(String email, String password) async {
-  isLoading.value = true;
-  SharedPreferences prefs = await SharedPreferences.getInstance();
+  Future<void> loginOfflineFirst(String email, String password) async {
+    isLoading.value = true;
+    SharedPreferences prefs = await SharedPreferences.getInstance();
 
-  try {
-    // 📦 Récupération des données en cache
-    final storedEmail = prefs.getString('user_email');
-    final storedPasswordEncrypted = prefs.getString('user_password');
+    try {
+      // 📦 Récupération des données en cache
+      final storedEmail = prefs.getString('user_email');
+      final storedPasswordEncrypted = prefs.getString('user_password');
 
-    if (storedEmail != null && storedPasswordEncrypted != null) {
-      final decryptedPassword = await CryptoHelper.decryptText(storedPasswordEncrypted);
+      if (storedEmail != null && storedPasswordEncrypted != null) {
+        final decryptedPassword =
+            await CryptoHelper.decryptText(storedPasswordEncrypted);
 
-      if (email == storedEmail && password == decryptedPassword) {
-        Get.snackbar('Succès', 'Connexion hors-ligne réussie');
-        Get.offAllNamed('/home');
-        return;
-      } else {
-        Get.snackbar('Erreur', 'Informations incorrectes (hors-ligne)');
-        return;
-      }
-    }
-
-    // 🌐 Connexion en ligne
-    final response = await dio.post(
-      '${Env.baseUrlApiMobile}/login',
-      data: {'email': email, 'password': password},
-      options: options,
-    );
-
-    if (response.statusCode == 200) {
-      final data = response.data is String ? jsonDecode(response.data) : response.data;
-
-      final token = data['token'];
-      final user = data['user'];
-
-      final encryptedPassword = await CryptoHelper.encryptText(password);
-
-      await prefs.setString('token', token);
-      await prefs.setInt('user_id', user['id']);
-      await prefs.setString('user_name', user['name']);
-      await prefs.setString('surname', user['surname'] ?? '');
-      await prefs.setString('user_email', user['email']);
-      await prefs.setString('host_institution', user['host_institution']);
-      await prefs.setString('country', user['country']);
-      await prefs.setString('user_password', encryptedPassword);
-
-      Get.snackbar('Succès', 'Connexion réussie (en ligne)');
-      Get.offAllNamed('/home');
-    } else {
-      Get.snackbar('Erreur', 'Échec de la connexion');
-    }
-  } on DioException catch (e) {
-    if (e.response != null) {
-      final responseData = e.response!.data;
-      String errorMessage;
-
-      if (responseData is String) {
-        try {
-          final decoded = jsonDecode(responseData);
-          errorMessage = decoded['message'] ?? 'Erreur inconnue';
-        } catch (_) {
-          errorMessage = responseData;
+        if (email == storedEmail && password == decryptedPassword) {
+          // Get.snackbar('Succès', 'Connexion hors-ligne réussie');
+          Get.offAllNamed('/home');
+          return;
+        } else {
+          Get.snackbar('Erreur', 'Informations incorrectes (hors-ligne)');
+          return;
         }
-      } else if (responseData is Map<String, dynamic>) {
-        errorMessage = responseData['message'] ?? 'Erreur inconnue';
-      } else {
-        errorMessage = 'Erreur inconnue';
       }
 
-      Get.snackbar('Erreur', errorMessage);
-    } else {
-      Get.snackbar('Erreur', 'Pas de connexion internet ou aucune donnée en cache');
-    }
-  } finally {
-    isLoading.value = false;
-  }
-}
+      // 🌐 Connexion en ligne
+      final response = await dio.post(
+        '${Env.baseUrlApiMobile}/login',
+        data: {'email': email, 'password': password},
+        options: options,
+      );
 
+      if (response.statusCode == 200) {
+        final data =
+            response.data is String ? jsonDecode(response.data) : response.data;
+
+        final token = data['token'];
+        final user = data['user'];
+
+        final encryptedPassword = await CryptoHelper.encryptText(password);
+
+        await prefs.setString('token', token);
+        await prefs.setInt('user_id', user['id']);
+        await prefs.setString('user_name', user['name']);
+        await prefs.setString('surname', user['surname'] ?? '');
+        await prefs.setString('user_email', user['email']);
+        await prefs.setString('host_institution', user['host_institution']);
+        await prefs.setString('country', user['country']);
+        await prefs.setString('user_password', encryptedPassword);
+
+        Get.snackbar('Succès', 'Connexion réussie (en ligne)');
+        Get.offAllNamed('/home');
+      } else {
+        Get.snackbar('Erreur', 'Échec de la connexion');
+      }
+    } on DioException catch (e) {
+      if (e.response != null) {
+        final responseData = e.response!.data;
+        String errorMessage;
+
+        if (responseData is String) {
+          try {
+            final decoded = jsonDecode(responseData);
+            errorMessage = decoded['message'] ?? 'Erreur inconnue';
+          } catch (_) {
+            errorMessage = responseData;
+          }
+        } else if (responseData is Map<String, dynamic>) {
+          errorMessage = responseData['message'] ?? 'Erreur inconnue';
+        } else {
+          errorMessage = 'Erreur inconnue';
+        }
+
+        Get.snackbar('Erreur', errorMessage);
+      } else {
+        Get.snackbar(
+            'Erreur', 'Pas de connexion internet ou aucune donnée en cache');
+      }
+    } finally {
+      isLoading.value = false;
+    }
+  }
 
   Future<void> register(String email, String password) async {
     isLoading.value = true;
@@ -147,7 +149,8 @@ Future<void> loginOfflineFirst(String email, String password) async {
         await prefs.setString('user_email', userEmail);
         await prefs.setString('host_institution', hostInstitution);
         await prefs.setString('country', country);
-        await prefs.setString('user_password', encryptedPassword); // ✅ ici seulement
+        await prefs.setString(
+            'user_password', encryptedPassword); // ✅ ici seulement
 
         Get.snackbar('Succès', 'Inscription réussie');
         Get.offAllNamed('/home');

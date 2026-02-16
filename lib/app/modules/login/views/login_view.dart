@@ -208,9 +208,6 @@ class _MyCustomLoginUIState extends State<LoginView>
                               } else {
                                 // Call the login function from the controller
                                 loginController.login(email, password);
-                                Fluttertoast.showToast(
-                                  msg: 'logged_in'.tr,
-                                );
                               }
                             },
                             child: Container(

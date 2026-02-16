@@ -2,9 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:get/get.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
+import 'package:wave_center/app/modules/surveys_banana_modules/protocol_bbtd/views/protocol_bbtd_view.dart';
 import '../../surveys_banana_modules/addSurveysBanana/views/add_surveys_banana_view.dart';
-
-import 'banana_bbtd_protocol_view.dart';
 
 class ItemsBananaDiseasesView extends GetView {
   const ItemsBananaDiseasesView({super.key});
@@ -22,7 +21,7 @@ class ItemsBananaDiseasesView extends GetView {
           {
             "text": "BBTD",
             "route": () => showProtocolModal(
-                  onReadProtocol: () => Get.to(() => BananaBbtdProtocolView()),
+                  onReadProtocol: () => Get.to(() => ProtocolBbtdView()),
                   onGoToForm: () =>
                       Get.to(() => AddSurveysBananaView()), // Ex. avec cropId
                 ),

@@ -3,9 +3,9 @@ import 'package:get/get.dart';
 import 'package:upgrader/upgrader.dart';
 import 'package:wave_center/app/data/constants/app_colors.dart';
 import 'package:wave_center/app/data/databases/Helpers/drawer.dart';
-import 'package:wave_center/app/modules/home/views/items_surveys_drafts_view.dart';
+import 'package:wave_center/app/modules/home/views/items_cassava_surveys_drafts_view.dart';
 import 'package:wave_center/app/modules/home/views/items_crops_view.dart';
-import 'items_surveys_online_view.dart';
+import 'items_cassava_surveys_online_view.dart';
 
 class HomeView extends StatelessWidget {
   final List<Map<String, dynamic>> stats = [
